@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:56:54.841Z",
+  "generated_at": "2026-11-28T21:35:44.504Z",
   "total_brands": 886,
   "brands": [
     {
@@ -105,7 +105,7 @@
     {
       "name": "Hermes",
       "slug": "hermes",
-      "count": 387,
+      "count": 386,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/herrr-resized-Photoroom.png?v=1795808747",
       "preview": [
         {
@@ -555,49 +555,49 @@
     {
       "name": "VERSACE",
       "slug": "versace",
-      "count": 288,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/crystal-resized-Photoroom_4a906fc2-cb2d-4402-a445-05cee74f102f.png?v=1787667039",
+      "count": 293,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/yelloww-resized-Photoroom.png?v=1795898844",
       "preview": [
+        {
+          "name": "Versace Yellow Diamond Gift Set For Women",
+          "handle": "versace-yellow-diamond-gift-set-for-women-8",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/yelloww-resized-Photoroom.png?v=1795898844",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men, By Versace",
+          "handle": "gift-set-for-men-by-versace-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/frachie-resized-Photoroom.png?v=1795898499",
+          "price": 325,
+          "badge": ""
+        },
+        {
+          "name": "Versace Eros Najim Pour Homme Gift Set, For Men",
+          "handle": "versace-eros-najim-pour-homme-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/najimm-resized-Photoroom.png?v=1795898096",
+          "price": 444,
+          "badge": ""
+        },
+        {
+          "name": "Versace Eros Gift Set For Men",
+          "handle": "versace-eros-gift-set-for-men-14",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/erosss-resized-Photoroom_753d2adc-0d81-4bae-94b4-74083065dc84.png?v=1795897511",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Versace Gift Set For Men",
+          "handle": "versace-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eros-resized-Photoroom_548e1bd9-fd90-4c8b-9c6c-a0aa10ef829d.png?v=1795896847",
+          "price": 288,
+          "badge": ""
+        },
         {
           "name": "Versace Crystal Emerald Pour Femme Eau de Parfum, Floral Fruity Fragrance For Women 50ml",
           "handle": "versace-crystal-emerald-pour-femme-eau-de-parfum-floral-fruity-fragrance-for-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/crystal-resized-Photoroom_4a906fc2-cb2d-4402-a445-05cee74f102f.png?v=1787667039",
           "price": 352,
-          "badge": ""
-        },
-        {
-          "name": "Versace Crystal Emerald Pour Femme Eau de Parfum, Floral Fruity Fragrance For Women 90ml",
-          "handle": "versace-crystal-emerald-pour-femme-eau-de-parfum-floral-fruity-fragrance-for-women-90ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/crystal-resized-Photoroom.png?v=1787666791",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Versace Dylan Blush Pour Femme Eau de Parfum, Floral Fruity Gourmand Fragrance For Women 100ml",
-          "handle": "versace-dylan-blush-pour-femme-eau-de-parfum-floral-fruity-gourmand-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dylaan-resized-Photoroom.png?v=1787666441",
-          "price": 396,
-          "badge": ""
-        },
-        {
-          "name": "Versace Dylan Blush Pour Femme Eau de Parfum, Floral Fruity Gourmand Fragrance For Women 50ml",
-          "handle": "versace-dylan-blush-pour-femme-eau-de-parfum-floral-fruity-gourmand-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/versacee-resized-Photoroom.png?v=1787665774",
-          "price": 352,
-          "badge": ""
-        },
-        {
-          "name": "Eros Energy By Versace Perfume For Men Edp 100ml",
-          "handle": "eros-energy-by-versace-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eros_Energy_By_Versace_Perfume_For_Men_Edp_100ml-Photoroom_1.png?v=1787666108",
-          "price": 311,
-          "badge": ""
-        },
-        {
-          "name": "Versace Gift Set For Women Fresh",
-          "handle": "versace-gift-set-for-women-fresh",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dylan.webp?v=1774698566",
-          "price": 358,
           "badge": ""
         }
       ]
@@ -655,7 +655,7 @@
     {
       "name": "Givenchy",
       "slug": "givenchy",
-      "count": 257,
+      "count": 256,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosee-resized-Photoroom_1.png?v=1787862838",
       "preview": [
         {
@@ -1353,6 +1353,56 @@
       ]
     },
     {
+      "name": "Mont Blanc",
+      "slug": "mont-blanc",
+      "count": 195,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
+      "preview": [
+        {
+          "name": "Montblanc Patchouli Ink Gift Set For Men",
+          "handle": "montblanc-patchouli-ink-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Extreme Leather Gift Set. For Men",
+          "handle": "montblanc-extreme-leather-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men By Montblanc",
+          "handle": "montblanc-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Gift Set For Men",
+          "handle": "montblanc-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mo-resized-Photoroom_79556894-9f12-48e4-8041-ea42ef0a15b8.png?v=1795813950",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Star Oud Eau de Parfum, Oriental Woody Fragrance For Men And Women 125ml",
+          "handle": "montblanc-star-oud-eau-de-parfum-for-men-and-women-woody-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/star-resized-Photoroom.png?v=1787567980",
+          "price": 407,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Gift Set For Men Woody",
+          "handle": "montblanc-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mont.png?v=1783967214",
+          "price": 311,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Guess",
       "slug": "guess",
       "count": 195,
@@ -1403,59 +1453,9 @@
       ]
     },
     {
-      "name": "Mont Blanc",
-      "slug": "mont-blanc",
-      "count": 194,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
-      "preview": [
-        {
-          "name": "Montblanc Extreme Leather Gift Set. For Men",
-          "handle": "montblanc-extreme-leather-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men By Montblanc",
-          "handle": "montblanc-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Gift Set For Men",
-          "handle": "montblanc-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mo-resized-Photoroom_79556894-9f12-48e4-8041-ea42ef0a15b8.png?v=1795813950",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Star Oud Eau de Parfum, Oriental Woody Fragrance For Men And Women 125ml",
-          "handle": "montblanc-star-oud-eau-de-parfum-for-men-and-women-woody-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/star-resized-Photoroom.png?v=1787567980",
-          "price": 407,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Gift Set For Men Woody",
-          "handle": "montblanc-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mont.png?v=1783967214",
-          "price": 311,
-          "badge": ""
-        },
-        {
-          "name": "Mont Blanc Legend Shower Gel For Men 100ml",
-          "handle": "mont-blanc-legend-shower-gel-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/51Um9OiBWDL.jpg?v=1778925835",
-          "price": 24,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Acqua Di Parma",
       "slug": "acqua-di-parma",
-      "count": 192,
+      "count": 191,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mitro-resized_1_-Photoroom.png?v=1787654822",
       "preview": [
         {
@@ -1555,7 +1555,7 @@
     {
       "name": "Gucci",
       "slug": "gucci",
-      "count": 187,
+      "count": 186,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Flora_Gorgeous_Orchid_Intense_Eau_de_Parfum_For_Women_Floral_100ml.png?v=1790945870",
       "preview": [
         {
@@ -1703,56 +1703,6 @@
       ]
     },
     {
-      "name": "Prada",
-      "slug": "prada",
-      "count": 173,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cq5dam.web.hebebed.2400.2400-Photoroom.png?v=1785770539",
-      "preview": [
-        {
-          "name": "Prada Paradigme Le Parfum For Men- Oriental Woody Perfume 100ml",
-          "handle": "prada-paradigme-m-le-parfum-for-men-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cq5dam.web.hebebed.2400.2400-Photoroom.png?v=1785770539",
-          "price": 640,
-          "badge": ""
-        },
-        {
-          "name": "Prada Les Infusions de Gingembre Eau de Parfum, HespÃ©ridÃ© Aromatique Fragrance For Men And Women 100ml",
-          "handle": "prada-les-infusions-de-gingembre-eau-de-parfum-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/para-removebg-preview.png?v=1784896477",
-          "price": 463,
-          "badge": ""
-        },
-        {
-          "name": "Prada Olfactories Soleil Au Zenith Eau De Parfum For Unisex - Oriental Spicy Perfume 100ml",
-          "handle": "prada-olfactories-soleil-au-zenith-eau-de-parfum-for-unisex-oriental-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/www-001013511321393-00.jpg?v=1772064742",
-          "price": 567,
-          "badge": ""
-        },
-        {
-          "name": "Prada Olfactories Miracle Of The Rose Eau De Parfum For Unisex - Oriental Floral Perfume 100ml",
-          "handle": "prada-olfactories-miracle-of-the-rose-eau-de-parfum-for-unisex-oriental-floral-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mi-resized-Photoroom.png?v=1787581853",
-          "price": 567,
-          "badge": ""
-        },
-        {
-          "name": "Prada Paradoxe Radical Essence Edp For Women Floral 50ml",
-          "handle": "prada-paradoxe-radical-essence-edp-for-women-floral-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/paradaaaa-resized-Photoroom.png?v=1793005937",
-          "price": 463,
-          "badge": ""
-        },
-        {
-          "name": "Prada Paradoxe Virtual Flower Eau De Parfum For Women - Floral Musky Perfume Recharge/Refill 100ml",
-          "handle": "prada-paradoxe-virtual-flower-eau-de-parfum-for-women-floral-musky-perfume-recharge-refill-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/539899.jpg?v=1766482219",
-          "price": 371,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Jean Paul Gaultier",
       "slug": "jean-paul-gaultier",
       "count": 172,
@@ -1798,6 +1748,56 @@
           "handle": "jean-paul-gaultier-gift-set-for-women-floral",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jean_Paul_Gaultier_Divine_Gift_Set_For_Women-resized-Photoroom.png?v=1787735708",
           "price": 492,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Prada",
+      "slug": "prada",
+      "count": 172,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cq5dam.web.hebebed.2400.2400-Photoroom.png?v=1785770539",
+      "preview": [
+        {
+          "name": "Prada Paradigme Le Parfum For Men- Oriental Woody Perfume 100ml",
+          "handle": "prada-paradigme-m-le-parfum-for-men-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cq5dam.web.hebebed.2400.2400-Photoroom.png?v=1785770539",
+          "price": 640,
+          "badge": ""
+        },
+        {
+          "name": "Prada Les Infusions de Gingembre Eau de Parfum, HespÃ©ridÃ© Aromatique Fragrance For Men And Women 100ml",
+          "handle": "prada-les-infusions-de-gingembre-eau-de-parfum-for-men-and-women-citrus-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/para-removebg-preview.png?v=1784896477",
+          "price": 463,
+          "badge": ""
+        },
+        {
+          "name": "Prada Olfactories Soleil Au Zenith Eau De Parfum For Unisex - Oriental Spicy Perfume 100ml",
+          "handle": "prada-olfactories-soleil-au-zenith-eau-de-parfum-for-unisex-oriental-spicy-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/www-001013511321393-00.jpg?v=1772064742",
+          "price": 567,
+          "badge": ""
+        },
+        {
+          "name": "Prada Olfactories Miracle Of The Rose Eau De Parfum For Unisex - Oriental Floral Perfume 100ml",
+          "handle": "prada-olfactories-miracle-of-the-rose-eau-de-parfum-for-unisex-oriental-floral-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mi-resized-Photoroom.png?v=1787581853",
+          "price": 567,
+          "badge": ""
+        },
+        {
+          "name": "Prada Paradoxe Radical Essence Edp For Women Floral 50ml",
+          "handle": "prada-paradoxe-radical-essence-edp-for-women-floral-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/paradaaaa-resized-Photoroom.png?v=1793005937",
+          "price": 463,
+          "badge": ""
+        },
+        {
+          "name": "Prada Paradoxe Virtual Flower Eau De Parfum For Women - Floral Musky Perfume Recharge/Refill 100ml",
+          "handle": "prada-paradoxe-virtual-flower-eau-de-parfum-for-women-floral-musky-perfume-recharge-refill-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/539899.jpg?v=1766482219",
+          "price": 371,
           "badge": ""
         }
       ]
@@ -3503,56 +3503,6 @@
       ]
     },
     {
-      "name": "Coach",
-      "slug": "coach",
-      "count": 93,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-resized-Photoroom.png?v=1787397614",
-      "preview": [
-        {
-          "name": "Coach Pure Platinum Parfum, Woody Aromatic Fragrance For Men 100ml",
-          "handle": "coach-pure-platinum-parfum-woody-aromatic-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-resized-Photoroom.png?v=1787397614",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Coach For Men All Over Shower Gel For Men 100ml",
-          "handle": "coach-for-men-all-over-shower-gel-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-for-men-all-over-shower-gel-perfume-cologne-926426-Photoroom.png?v=1790176490",
-          "price": 44,
-          "badge": ""
-        },
-        {
-          "name": "Coach Floral Body Lotion For Women 100ml",
-          "handle": "coach-floral-body-lotion-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/co-Photoroom_1810cb3b-03af-465d-a8fc-682599ef682b.png?v=1791276931",
-          "price": 24,
-          "badge": ""
-        },
-        {
-          "name": "Coach Gold Parfum For Women - Oriental Floral Perfume 50ml",
-          "handle": "coach-gold-parfum-for-women-oriental-floral-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coo-resized-Photoroom.png?v=1790709444",
-          "price": 209,
-          "badge": ""
-        },
-        {
-          "name": "Coach Green Gift Set For Men",
-          "handle": "coach-green-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/s-l1600_3191b750-3e51-43fd-85fc-5db64c11912d.webp?v=1763618662",
-          "price": 215,
-          "badge": "SALE"
-        },
-        {
-          "name": "Coach Blue Gift Set For Men",
-          "handle": "coach-blue-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Men_s-Blue-Gift-set-Set-By-Coach-For-Men-3-Pieces-73bda893.webp?v=1761914634",
-          "price": 251,
-          "badge": "SALE"
-        }
-      ]
-    },
-    {
       "name": "Penhaligon'S",
       "slug": "penhaligons",
       "count": 93,
@@ -3599,6 +3549,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/5056245035999-0_593c56b2-9ec0-4a63-8f12-4aa0b4027aed.jpg?v=1752322653",
           "price": 824,
           "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Coach",
+      "slug": "coach",
+      "count": 92,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-resized-Photoroom.png?v=1787397614",
+      "preview": [
+        {
+          "name": "Coach Pure Platinum Parfum, Woody Aromatic Fragrance For Men 100ml",
+          "handle": "coach-pure-platinum-parfum-woody-aromatic-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-resized-Photoroom.png?v=1787397614",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Coach For Men All Over Shower Gel For Men 100ml",
+          "handle": "coach-for-men-all-over-shower-gel-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-for-men-all-over-shower-gel-perfume-cologne-926426-Photoroom.png?v=1790176490",
+          "price": 44,
+          "badge": ""
+        },
+        {
+          "name": "Coach Floral Body Lotion For Women 100ml",
+          "handle": "coach-floral-body-lotion-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/co-Photoroom_1810cb3b-03af-465d-a8fc-682599ef682b.png?v=1791276931",
+          "price": 24,
+          "badge": ""
+        },
+        {
+          "name": "Coach Gold Parfum For Women - Oriental Floral Perfume 50ml",
+          "handle": "coach-gold-parfum-for-women-oriental-floral-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coo-resized-Photoroom.png?v=1790709444",
+          "price": 209,
+          "badge": ""
+        },
+        {
+          "name": "Coach Green Gift Set For Men",
+          "handle": "coach-green-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/s-l1600_3191b750-3e51-43fd-85fc-5db64c11912d.webp?v=1763618662",
+          "price": 215,
+          "badge": "SALE"
+        },
+        {
+          "name": "Coach Blue Gift Set For Men",
+          "handle": "coach-blue-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Men_s-Blue-Gift-set-Set-By-Coach-For-Men-3-Pieces-73bda893.webp?v=1761914634",
+          "price": 251,
+          "badge": "SALE"
         }
       ]
     },
@@ -3853,56 +3853,6 @@
       ]
     },
     {
-      "name": "Nina Ricci",
-      "slug": "nina-ricci",
-      "count": 88,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge_b1ac3d51-35b3-4d16-b5f2-ae654141eb1b-resized-Photoroom.png?v=1793018135",
-      "preview": [
-        {
-          "name": "Nina Ricci Nina Rouge Eau de Toilette For Women Fruity 80ml",
-          "handle": "nina-ricci-nina-rouge-eau-de-toilette-for-women-fruity-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge_b1ac3d51-35b3-4d16-b5f2-ae654141eb1b-resized-Photoroom.png?v=1793018135",
-          "price": 219,
-          "badge": ""
-        },
-        {
-          "name": "Nina Ricci Nina Rose Eau de Toilette For Women Fruity 80ml",
-          "handle": "nina-ricci-nina-rose-eau-de-toilette-for-women-fruity-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rose_ae85d134-d281-4b17-ba35-21cce22696ab-resized-Photoroom.png?v=1793018418",
-          "price": 219,
-          "badge": ""
-        },
-        {
-          "name": "Nina Ricci Nina Le Parfum Edp For Women Fruity 80ml",
-          "handle": "nina-ricci-nina-le-parfum-edp-for-women-fruity-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lee.avif?v=1772023952",
-          "price": 227,
-          "badge": ""
-        },
-        {
-          "name": "Nina Ricci Nina Illusion Edp For Women Fruity 80ml",
-          "handle": "nina-ricci-nina-illusion-edp-for-women-fruity-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Nina_Ricci_Nina_Illusion_Edp_For_Women_Fruity_80ml-Photoroom.png?v=1791804648",
-          "price": 227,
-          "badge": ""
-        },
-        {
-          "name": "Nina Ricci Nina Fleur Eau De Toilette For Women - Floral Fruity Perfume 80ml",
-          "handle": "nina-ricci-nina-fleur-eau-de-toilette-for-women-floral-fruity-perfume-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nina-resized-Photoroom.png?v=1792765672",
-          "price": 190,
-          "badge": ""
-        },
-        {
-          "name": "Nina Ricci Rose Eau De Toilette For Women - Floral Fruity Perfume 50ml",
-          "handle": "nina-ricci-rose-eau-de-toilette-for-women-floral-fruity-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/SNR-4287_65183374_NINA-ROSE-EDT-50ML.jpg?v=1758204333",
-          "price": 158,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Memo",
       "slug": "memo",
       "count": 88,
@@ -3948,6 +3898,56 @@
           "handle": "memo-les-echappees-inle-for-women-mini-edp-10ml-purse-spray-refill",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3700458618563_1.jpg?v=1738137665",
           "price": 125,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Nina Ricci",
+      "slug": "nina-ricci",
+      "count": 87,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge_b1ac3d51-35b3-4d16-b5f2-ae654141eb1b-resized-Photoroom.png?v=1793018135",
+      "preview": [
+        {
+          "name": "Nina Ricci Nina Rouge Eau de Toilette For Women Fruity 80ml",
+          "handle": "nina-ricci-nina-rouge-eau-de-toilette-for-women-fruity-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge_b1ac3d51-35b3-4d16-b5f2-ae654141eb1b-resized-Photoroom.png?v=1793018135",
+          "price": 219,
+          "badge": ""
+        },
+        {
+          "name": "Nina Ricci Nina Rose Eau de Toilette For Women Fruity 80ml",
+          "handle": "nina-ricci-nina-rose-eau-de-toilette-for-women-fruity-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rose_ae85d134-d281-4b17-ba35-21cce22696ab-resized-Photoroom.png?v=1793018418",
+          "price": 219,
+          "badge": ""
+        },
+        {
+          "name": "Nina Ricci Nina Le Parfum Edp For Women Fruity 80ml",
+          "handle": "nina-ricci-nina-le-parfum-edp-for-women-fruity-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lee.avif?v=1772023952",
+          "price": 227,
+          "badge": ""
+        },
+        {
+          "name": "Nina Ricci Nina Illusion Edp For Women Fruity 80ml",
+          "handle": "nina-ricci-nina-illusion-edp-for-women-fruity-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Nina_Ricci_Nina_Illusion_Edp_For_Women_Fruity_80ml-Photoroom.png?v=1791804648",
+          "price": 227,
+          "badge": ""
+        },
+        {
+          "name": "Nina Ricci Nina Fleur Eau De Toilette For Women - Floral Fruity Perfume 80ml",
+          "handle": "nina-ricci-nina-fleur-eau-de-toilette-for-women-floral-fruity-perfume-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nina-resized-Photoroom.png?v=1792765672",
+          "price": 190,
+          "badge": ""
+        },
+        {
+          "name": "Nina Ricci Rose Eau De Toilette For Women - Floral Fruity Perfume 50ml",
+          "handle": "nina-ricci-rose-eau-de-toilette-for-women-floral-fruity-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/SNR-4287_65183374_NINA-ROSE-EDT-50ML.jpg?v=1758204333",
+          "price": 158,
           "badge": ""
         }
       ]
@@ -4103,6 +4103,56 @@
       ]
     },
     {
+      "name": "VIKTOR & ROLF",
+      "slug": "viktor-rolf",
+      "count": 81,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/spice-resized-Photoroom_4a5500c1-84a5-4ad1-86bf-e077ae88a95f.png?v=1795899300",
+      "preview": [
+        {
+          "name": "Viktor And Rolf Gift Set For Men",
+          "handle": "viktor-and-rolf-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/spice-resized-Photoroom_4a5500c1-84a5-4ad1-86bf-e077ae88a95f.png?v=1795899300",
+          "price": 315,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf Spice bomb Metallic Musk Pour Homme Eau de Parfum, Oriental Spicy Fragrance For Men 50ml",
+          "handle": "viktor-and-rolf-spice-bomb-metallic-musk-pour-homme-eau-de-parfum-for-men-spicy-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_And_Rolf_Spice_bomb_Metallic_Musk_Pour_Homme_Eau_de_Parfum_Oriental_Spicy_Fragrance_For_Men_50ml-Photoroom.png?v=1787720154",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf  Flowerbomb Frozen Flower Limited Edition Eau de Parfum, Oriental Floral Fragrance For Women 100ml",
+          "handle": "viktor-and-rolf-flowerbomb-frozen-flower-limited-edition-eau-de-parfum-for-women-floral-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/frozen-removebg-preview.png?v=1784882631",
+          "price": 389,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf Flower bomb Eau de Parfum, For Women 30ml",
+          "handle": "viktor-and-rolf-flower-bomb-eau-de-parfum-for-women-floral-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/30-removebg-p.png?v=1786612535",
+          "price": 241,
+          "badge": ""
+        },
+        {
+          "name": "Viktor & Rolf Flowerbomb Pretty Peony Eau De Parfum For Women-  Floral Fruity Perfume 50ml",
+          "handle": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-for-women-floral-fruity-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/1771249285-53807800.jpg?v=1781629178",
+          "price": 296,
+          "badge": ""
+        },
+        {
+          "name": "Viktor & Rolf Flowerbomb Extreme Eau De Parfum Intense For Women-  Floral Fruity Perfume 50ml",
+          "handle": "viktor-rolf-flowerbomb-extreme-eau-de-parfum-intense-for-women-floral-fruity-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vikk-resized-Photoroom.png?v=1792264548",
+          "price": 333,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Diptyque",
       "slug": "diptyque",
       "count": 81,
@@ -4149,56 +4199,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/TREN-resized-Photoroom.png?v=1792758469",
           "price": 877,
           "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "VIKTOR & ROLF",
-      "slug": "viktor-rolf",
-      "count": 80,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_And_Rolf_Spice_bomb_Metallic_Musk_Pour_Homme_Eau_de_Parfum_Oriental_Spicy_Fragrance_For_Men_50ml-Photoroom.png?v=1787720154",
-      "preview": [
-        {
-          "name": "Viktor And Rolf Spice bomb Metallic Musk Pour Homme Eau de Parfum, Oriental Spicy Fragrance For Men 50ml",
-          "handle": "viktor-and-rolf-spice-bomb-metallic-musk-pour-homme-eau-de-parfum-for-men-spicy-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_And_Rolf_Spice_bomb_Metallic_Musk_Pour_Homme_Eau_de_Parfum_Oriental_Spicy_Fragrance_For_Men_50ml-Photoroom.png?v=1787720154",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf  Flowerbomb Frozen Flower Limited Edition Eau de Parfum, Oriental Floral Fragrance For Women 100ml",
-          "handle": "viktor-and-rolf-flowerbomb-frozen-flower-limited-edition-eau-de-parfum-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/frozen-removebg-preview.png?v=1784882631",
-          "price": 389,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf Flower bomb Eau de Parfum, For Women 30ml",
-          "handle": "viktor-and-rolf-flower-bomb-eau-de-parfum-for-women-floral-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/30-removebg-p.png?v=1786612535",
-          "price": 241,
-          "badge": ""
-        },
-        {
-          "name": "Viktor & Rolf Flowerbomb Pretty Peony Eau De Parfum For Women-  Floral Fruity Perfume 50ml",
-          "handle": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-for-women-floral-fruity-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/1771249285-53807800.jpg?v=1781629178",
-          "price": 296,
-          "badge": ""
-        },
-        {
-          "name": "Viktor & Rolf Flowerbomb Extreme Eau De Parfum Intense For Women-  Floral Fruity Perfume 50ml",
-          "handle": "viktor-rolf-flowerbomb-extreme-eau-de-parfum-intense-for-women-floral-fruity-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vikk-resized-Photoroom.png?v=1792264548",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Viktor & Rolf Good Fortune Eau De Parfum For Women - Oriental Floral Perfume 100ml Refill",
-          "handle": "viktor-rolf-good-fortune-eau-de-parfum-for-women-oriental-floral-perfume-100ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_Rolf_Good_Fortune_Eau_De_Parfum_For_Women_-_Oriental_Floral_Perfume_100ml_Refill-Photoroom.png?v=1791046841",
-          "price": 158,
-          "badge": "SALE"
         }
       ]
     },
@@ -6353,56 +6353,6 @@
       ]
     },
     {
-      "name": "Escada",
-      "slug": "escada",
-      "count": 43,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisaaaa-resized-Photoroom.png?v=1795731062",
-      "preview": [
-        {
-          "name": "Escada Brisa Cubana Limited Edition Eau de Toilette Rollerball, Fragrance For Women 10ml",
-          "handle": "escada-brisa-cubana-limited-edition-eau-de-toilette-rollerball-fragrance-for-women-10ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisaaaa-resized-Photoroom.png?v=1795731062",
-          "price": 48,
-          "badge": ""
-        },
-        {
-          "name": "Escada Brisa Cubana Limited Edition Eau de Toilette, Fragrance For Women 50ml",
-          "handle": "escada-brisa-cubana-limited-edition-eau-de-toilette-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisa-resized-Photoroom.png?v=1795730741",
-          "price": 98,
-          "badge": ""
-        },
-        {
-          "name": "Escada Chiffon Sorbet Limited Edition Eau De Toilette For Women - Fruityâ€‘floral Perfume 100ml",
-          "handle": "escada-chiffon-sorbet-limited-edition-eau-de-toilette-for-women-fruity-floral-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/caa-resized-Photoroom.png?v=1790706992",
-          "price": 125,
-          "badge": ""
-        },
-        {
-          "name": "Escada Brisa Cubana Limited Edition Perfume For Women EDT 100ml",
-          "handle": "escada-brisa-cubana-limited-edition-perfume-for-women-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/caa-resized_1_-Photoroom.png?v=1790763327",
-          "price": 140,
-          "badge": ""
-        },
-        {
-          "name": "Escada Santorini Sunrise Limited Edition Perfume For Women EDT 100ml",
-          "handle": "escada-santorini-sunrise-limited-edition-perfume-for-women-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616303456313.jpg?v=1746356793",
-          "price": 145,
-          "badge": ""
-        },
-        {
-          "name": "Escada Sorbetto Rosso Limited Edition Perfume For Women EDT 100ml",
-          "handle": "escada-sorbetto-rosso-limited-edition-perfume-for-women-edt-100ml-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/a832fc065d44d64f9dc957814c0774fe.webp?v=1746356197",
-          "price": 144,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "LIQUIDES IMAGINAIRES",
       "slug": "liquides-imaginaires",
       "count": 43,
@@ -6448,6 +6398,56 @@
           "handle": "liquides-imaginaires-fleuve-tendre-eau-imaginaire-eau-de-parfum-floral-fragrance-for-women-and-men-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/flue-resized-Photoroom.png?v=1787922453",
           "price": 296,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Escada",
+      "slug": "escada",
+      "count": 42,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisaaaa-resized-Photoroom.png?v=1795731062",
+      "preview": [
+        {
+          "name": "Escada Brisa Cubana Limited Edition Eau de Toilette Rollerball, Fragrance For Women 10ml",
+          "handle": "escada-brisa-cubana-limited-edition-eau-de-toilette-rollerball-fragrance-for-women-10ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisaaaa-resized-Photoroom.png?v=1795731062",
+          "price": 48,
+          "badge": ""
+        },
+        {
+          "name": "Escada Brisa Cubana Limited Edition Eau de Toilette, Fragrance For Women 50ml",
+          "handle": "escada-brisa-cubana-limited-edition-eau-de-toilette-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisa-resized-Photoroom.png?v=1795730741",
+          "price": 98,
+          "badge": ""
+        },
+        {
+          "name": "Escada Chiffon Sorbet Limited Edition Eau De Toilette For Women - Fruityâ€‘floral Perfume 100ml",
+          "handle": "escada-chiffon-sorbet-limited-edition-eau-de-toilette-for-women-fruity-floral-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/caa-resized-Photoroom.png?v=1790706992",
+          "price": 125,
+          "badge": ""
+        },
+        {
+          "name": "Escada Brisa Cubana Limited Edition Perfume For Women EDT 100ml",
+          "handle": "escada-brisa-cubana-limited-edition-perfume-for-women-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/caa-resized_1_-Photoroom.png?v=1790763327",
+          "price": 140,
+          "badge": ""
+        },
+        {
+          "name": "Escada Santorini Sunrise Limited Edition Perfume For Women EDT 100ml",
+          "handle": "escada-santorini-sunrise-limited-edition-perfume-for-women-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616303456313.jpg?v=1746356793",
+          "price": 145,
+          "badge": ""
+        },
+        {
+          "name": "Escada Sorbetto Rosso Limited Edition Perfume For Women EDT 100ml",
+          "handle": "escada-sorbetto-rosso-limited-edition-perfume-for-women-edt-100ml-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/a832fc065d44d64f9dc957814c0774fe.webp?v=1746356197",
+          "price": 144,
           "badge": ""
         }
       ]
@@ -9153,6 +9153,56 @@
       ]
     },
     {
+      "name": "THAMEEN",
+      "slug": "thameen",
+      "count": 27,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cora-resized-Photoroom.png?v=1795896268",
+      "preview": [
+        {
+          "name": "Thameen Gift Set For Men And Women",
+          "handle": "thameen-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cora-resized-Photoroom.png?v=1795896268",
+          "price": 613,
+          "badge": ""
+        },
+        {
+          "name": "Thameen The Britologne Collection Fanfare Cologne Elixir For Unisex -  Citrus Aromatic Perfume 100ml",
+          "handle": "thameen-the-britologne-collection-fanfare-cologne-elixir-for-unisex-citrus-aromatic-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thameen-resized-Photoroom.png?v=1792765208",
+          "price": 877,
+          "badge": ""
+        },
+        {
+          "name": "Thameen Florentine Diamond Extrait De Parfum For Unisex - Oriental Vanilla Perfume 100ml",
+          "handle": "thameen-florentine-diamond-extrait-de-parfum-for-unisex-oriental-vanilla-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tha-resized-Photoroom.png?v=1790328186",
+          "price": 558,
+          "badge": "SALE"
+        },
+        {
+          "name": "Thameen Blue Heart Extrait De Parfum For Unisex - Oriental Perfume 100ml",
+          "handle": "thameen-blue-heart-extrait-de-parfum-for-unisex-oriental-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thameen-unisex-blue-heart-extrait-de-parfum-spray-34-oz-fragrances-5060905833689.jpg?v=1761760479",
+          "price": 752,
+          "badge": ""
+        },
+        {
+          "name": "Thameen The Hope Extrait De Parfum For Unisex - Oriental Woody Perfume 50ml",
+          "handle": "thameen-the-hope-u-extrait-de-parfum-for-unisex-oriental-woody-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/724120129228.jpg?v=1758464908",
+          "price": 589,
+          "badge": ""
+        },
+        {
+          "name": "Thameen Regent Leather Extrait De Parfum For Unisex - Oriental Perfume 50ml",
+          "handle": "thameen-regent-leather-extrait-de-parfum-for-unisex-oriental-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/THAMEENRL_regent_leather_rgb_1800x1800_411847b2-89e3-4e5e-ac13-af2b6f701090.jpg?v=1758464576",
+          "price": 608,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Essential Parfums",
       "slug": "essential-parfums",
       "count": 27,
@@ -9348,56 +9398,6 @@
           "handle": "baldessarini-cool-force-gift-set-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BaldessariniCoolForce_M_SetEdt50Ml_ShowerGel200MlDe.jpg?v=1685428863",
           "price": 79,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "THAMEEN",
-      "slug": "thameen",
-      "count": 26,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thameen-resized-Photoroom.png?v=1792765208",
-      "preview": [
-        {
-          "name": "Thameen The Britologne Collection Fanfare Cologne Elixir For Unisex -  Citrus Aromatic Perfume 100ml",
-          "handle": "thameen-the-britologne-collection-fanfare-cologne-elixir-for-unisex-citrus-aromatic-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thameen-resized-Photoroom.png?v=1792765208",
-          "price": 877,
-          "badge": ""
-        },
-        {
-          "name": "Thameen Florentine Diamond Extrait De Parfum For Unisex - Oriental Vanilla Perfume 100ml",
-          "handle": "thameen-florentine-diamond-extrait-de-parfum-for-unisex-oriental-vanilla-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tha-resized-Photoroom.png?v=1790328186",
-          "price": 558,
-          "badge": "SALE"
-        },
-        {
-          "name": "Thameen Blue Heart Extrait De Parfum For Unisex - Oriental Perfume 100ml",
-          "handle": "thameen-blue-heart-extrait-de-parfum-for-unisex-oriental-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thameen-unisex-blue-heart-extrait-de-parfum-spray-34-oz-fragrances-5060905833689.jpg?v=1761760479",
-          "price": 752,
-          "badge": ""
-        },
-        {
-          "name": "Thameen The Hope Extrait De Parfum For Unisex - Oriental Woody Perfume 50ml",
-          "handle": "thameen-the-hope-u-extrait-de-parfum-for-unisex-oriental-woody-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/724120129228.jpg?v=1758464908",
-          "price": 589,
-          "badge": ""
-        },
-        {
-          "name": "Thameen Regent Leather Extrait De Parfum For Unisex - Oriental Perfume 50ml",
-          "handle": "thameen-regent-leather-extrait-de-parfum-for-unisex-oriental-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/THAMEENRL_regent_leather_rgb_1800x1800_411847b2-89e3-4e5e-ac13-af2b6f701090.jpg?v=1758464576",
-          "price": 608,
-          "badge": ""
-        },
-        {
-          "name": "Thameen Peregrina Extrait De Parfum For Unisex - Oriental Floral Perfume 50ml",
-          "handle": "thameen-peregrina-u-extrait-de-parfum-for-unisex-oriental-floral-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/e1c7f408f3756c11bc68d4fadea85b43.jpg?v=1758454252",
-          "price": 597,
           "badge": ""
         }
       ]
@@ -24176,7 +24176,7 @@
           "name": "Rave Now Perfume For Men EDP 100ml",
           "handle": "rave-now-perfume-for-men-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rave_Now_Perfume_For_Men_EDP_100ml-Photoroom.png?v=1788169777",
-          "price": 58,
+          "price": 48,
           "badge": "SALE"
         }
       ]
