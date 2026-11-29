@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:35:44.504Z",
+  "generated_at": "2026-11-29T02:52:02.536Z",
   "total_brands": 886,
   "brands": [
     {
@@ -155,7 +155,7 @@
     {
       "name": "Dolce & Gabbana",
       "slug": "dolce-gabbana",
-      "count": 365,
+      "count": 364,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/q-Photoroom.png?v=1795807744",
       "preview": [
         {
@@ -255,9 +255,16 @@
     {
       "name": "Bvlgari",
       "slug": "bvlgari",
-      "count": 348,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bv-resized-Photoroom_a9f7dcf2-36f9-4b2a-a75c-0bfb3340fe63.png?v=1795805188",
+      "count": 349,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/all-resized-Photoroom_b9baf476-669d-4ac4-8d8d-9dcf05d649d5.png?v=1795902929",
       "preview": [
+        {
+          "name": "Bvlgari Gift Set For Women",
+          "handle": "bvlgari-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/all-resized-Photoroom_b9baf476-669d-4ac4-8d8d-9dcf05d649d5.png?v=1795902929",
+          "price": 333,
+          "badge": ""
+        },
         {
           "name": "Bvlgari Gift Set For Men",
           "handle": "bvlgari-gift-set-for-men",
@@ -291,13 +298,6 @@
           "handle": "bvlgari-the-imperial-eau-de-toilette-fragrance-for-men-and-women-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/imperial-resized-Photoroom_7eb141cd-de01-41e7-b669-c0983b792507.png?v=1795349351",
           "price": 504,
-          "badge": ""
-        },
-        {
-          "name": "Bvlgari Omnia Crystalline Eau de Toilette, Floral Aquatic Fragrance For Women 30ml",
-          "handle": "bvlgari-omnia-crystalline-eau-de-toilette-for-women-floral-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/o-removebg-preview.png?v=1784470457",
-          "price": 259,
           "badge": ""
         }
       ]
@@ -353,56 +353,6 @@
       ]
     },
     {
-      "name": "Paco Rabanne",
-      "slug": "paco-rabanne",
-      "count": 332,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabane-resized-Photoroom.png?v=1787858897",
-      "preview": [
-        {
-          "name": "Paco Rabanne Phantom in Red Parfum Elixir, Oriental Woody Fragrance For Men 100ml",
-          "handle": "paco-rabanne-phantom-in-red-parfum-elixir-oriental-woody-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabane-resized-Photoroom.png?v=1787858897",
-          "price": 455,
-          "badge": ""
-        },
-        {
-          "name": "Paco Rabanne Fame The Couture Edition Limited Edition Eau de Parfum Refillable, Oriental Floral Fragrance For Women 80ml",
-          "handle": "paco-rabanne-fame-the-couture-edition-limited-edition-eau-de-parfum-refillable-oriental-floral-fragrance-for-women-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UNI-resized-Photoroom_a778e639-d2fb-4e32-b9b8-4493ab54c75b.png?v=1787858176",
-          "price": 389,
-          "badge": ""
-        },
-        {
-          "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
-          "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml.jpg?v=1787122008",
-          "price": 383,
-          "badge": "SALE"
-        },
-        {
-          "name": "Paco Rabanne Million Red Parfum, Oriental Vanilla Fragrance For Her 50ml",
-          "handle": "paco-rabanne-million-red-parfum-for-her-amber-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/0-resized_1_-Photoroom.png?v=1787736959",
-          "price": 463,
-          "badge": ""
-        },
-        {
-          "name": "Rabanne Olympea Elixir Eau de Parfum Intense For Women Amber 80ml",
-          "handle": "rabanne-olympea-elixir-eau-de-parfum-intense-for-women-amber-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pl.png?v=1783501300",
-          "price": 540,
-          "badge": ""
-        },
-        {
-          "name": "Rabanne Invictus Parfum Elixir For Men 100ml",
-          "handle": "rabanne-invictus-elixir-edp-for-men-amber-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/0000.png?v=1784355013",
-          "price": 559,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
       "count": 331,
@@ -453,11 +403,68 @@
       ]
     },
     {
+      "name": "Paco Rabanne",
+      "slug": "paco-rabanne",
+      "count": 330,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabane-resized-Photoroom.png?v=1787858897",
+      "preview": [
+        {
+          "name": "Paco Rabanne Phantom in Red Parfum Elixir, Oriental Woody Fragrance For Men 100ml",
+          "handle": "paco-rabanne-phantom-in-red-parfum-elixir-oriental-woody-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabane-resized-Photoroom.png?v=1787858897",
+          "price": 455,
+          "badge": ""
+        },
+        {
+          "name": "Paco Rabanne Fame The Couture Edition Limited Edition Eau de Parfum Refillable, Oriental Floral Fragrance For Women 80ml",
+          "handle": "paco-rabanne-fame-the-couture-edition-limited-edition-eau-de-parfum-refillable-oriental-floral-fragrance-for-women-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UNI-resized-Photoroom_a778e639-d2fb-4e32-b9b8-4493ab54c75b.png?v=1787858176",
+          "price": 389,
+          "badge": ""
+        },
+        {
+          "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
+          "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml.jpg?v=1787122008",
+          "price": 383,
+          "badge": "SALE"
+        },
+        {
+          "name": "Paco Rabanne Million Red Parfum, Oriental Vanilla Fragrance For Her 50ml",
+          "handle": "paco-rabanne-million-red-parfum-for-her-amber-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/0-resized_1_-Photoroom.png?v=1787736959",
+          "price": 463,
+          "badge": ""
+        },
+        {
+          "name": "Rabanne Olympea Elixir Eau de Parfum Intense For Women Amber 80ml",
+          "handle": "rabanne-olympea-elixir-eau-de-parfum-intense-for-women-amber-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pl.png?v=1783501300",
+          "price": 540,
+          "badge": ""
+        },
+        {
+          "name": "Rabanne Invictus Parfum Elixir For Men 100ml",
+          "handle": "rabanne-invictus-elixir-edp-for-men-amber-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/0000.png?v=1784355013",
+          "price": 559,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Chanel",
       "slug": "chanel",
-      "count": 328,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/no-resized-Photoroom_8ddcdb04-8873-47ea-9bb8-d04147119ff7.png?v=1795798369",
+      "count": 329,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/chanel-resized-Photoroom_a6750f09-db86-44db-a205-f2023e083a2d.png?v=1795903936",
       "preview": [
+        {
+          "name": "Chanel Bleu de Chanel Aftershave Lotion, For Men 100ml",
+          "handle": "chanel-bleu-de-chanel-aftershave-lotion-for-men-100ml-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/chanel-resized-Photoroom_a6750f09-db86-44db-a205-f2023e083a2d.png?v=1795903936",
+          "price": 288,
+          "badge": ""
+        },
         {
           "name": "Chanel N°5 The Body Oil, For Women 250ml",
           "handle": "chanel-n-5-the-body-oil-for-women-250ml",
@@ -491,13 +498,6 @@
           "handle": "chanel-bleu-de-chanel-hair-care-fragrance-for-men-90ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bluee-resized-Photoroom_6f7d7f4f-6429-4f10-b998-906799f89c9a.png?v=1795552549",
           "price": 567,
-          "badge": ""
-        },
-        {
-          "name": "Chanel Chance Eau Splendide Eau de Parfum, Floral Fruity Fragrance For Women 35ml",
-          "handle": "chanel-chance-eau-splendide-eau-de-parfum-floral-fruity-fragrance-for-women-35ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Chanel_Chance_Eau_Splendide_Eau_de_Parfum.png?v=1795779220",
-          "price": 540,
           "badge": ""
         }
       ]
@@ -655,7 +655,7 @@
     {
       "name": "Givenchy",
       "slug": "givenchy",
-      "count": 256,
+      "count": 255,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosee-resized-Photoroom_1.png?v=1787862838",
       "preview": [
         {
@@ -1205,7 +1205,7 @@
     {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
-      "count": 206,
+      "count": 205,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boss-bottled-edt-200ml-deo-stick-75ml-36993-Photoroom.png?v=1792134076",
       "preview": [
         {
@@ -1455,9 +1455,16 @@
     {
       "name": "Acqua Di Parma",
       "slug": "acqua-di-parma",
-      "count": 191,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mitro-resized_1_-Photoroom.png?v=1787654822",
+      "count": 192,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/acqua-di-parma-colonia-c.l.u.b.-deluxe-set-2217-333-0000_2-resized-Photoroom.png?v=1795905510",
       "preview": [
+        {
+          "name": "Acqua di Parma Gift Set For Men And Women",
+          "handle": "acqua-di-parma-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/acqua-di-parma-colonia-c.l.u.b.-deluxe-set-2217-333-0000_2-resized-Photoroom.png?v=1795905510",
+          "price": 527,
+          "badge": ""
+        },
         {
           "name": "Acqua di Parma Blu Mediterraneo Mirto di Panarea La Riserva Eau de Parfum, Woody Aromatic Fragrance For Women And Men 100ml",
           "handle": "acqua-di-parma-blu-mediterraneo-mirto-di-panarea-la-riserva-eau-de-parfum-woody-aromatic-fragrance-for-women-and-men-100ml",
@@ -1491,13 +1498,6 @@
           "handle": "acqua-di-parma-gelsomino-a-freddo-edp-for-men-and-women-floral-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/abc.jpg?v=1777374025",
           "price": 686,
-          "badge": ""
-        },
-        {
-          "name": "Acqua Di Parma Blu Mediterraneo Mandarino Di Sicilia Eau De Toilette For Unisex - Citrus Aromatic Perfume 180ml",
-          "handle": "acqua-di-parma-blu-mediterraneo-mandarino-di-sicilia-eau-de-toilette-for-unisex-citrus-aromatic-perfume-180ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/diii-resized-Photoroom.png?v=1790432288",
-          "price": 567,
           "badge": ""
         }
       ]
@@ -1855,7 +1855,7 @@
     {
       "name": "Narciso Rodriguez",
       "slug": "narciso-rodriguez",
-      "count": 155,
+      "count": 154,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/musc-resized-Photoroom.png?v=1787437721",
       "preview": [
         {
@@ -2403,6 +2403,56 @@
       ]
     },
     {
+      "name": "Chloe",
+      "slug": "chloe",
+      "count": 130,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedd-resized-Photoroom.png?v=1795904585",
+      "preview": [
+        {
+          "name": "Chloé Atelier des Fleurs Cedrus Perfumed Body Lotion, Fragrance For Men And Women 300ml",
+          "handle": "chloe-atelier-des-fleurs-cedrus-perfumed-body-lotion-fragrance-for-men-and-women-300ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedd-resized-Photoroom.png?v=1795904585",
+          "price": 311,
+          "badge": ""
+        },
+        {
+          "name": "Chloé Atelier des Fleurs Nuit d'Oranger Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "chloe-atelier-des-fleurs-nuit-doranger-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nuit-resized-Photoroom.png?v=1795554073",
+          "price": 418,
+          "badge": ""
+        },
+        {
+          "name": "Chloé Atelier des Fleurs Cedrus Limited Edition Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "chloe-atelier-des-fleurs-cedrus-limited-edition-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedrusss.png?v=1795553914",
+          "price": 522,
+          "badge": ""
+        },
+        {
+          "name": "Chloé Atelier des Fleurs Cedrus Intense Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "chloe-atelier-des-fleurs-cedrus-intense-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedrus-resized_1_-Photoroom.png?v=1795553431",
+          "price": 504,
+          "badge": ""
+        },
+        {
+          "name": "Chloe Nomade Lumiere D'Egypte Eau De Parfum For Women - Floral Amber Perfume 30ml",
+          "handle": "chloe-nomade-lumiere-degypte-eau-de-parfum-for-women-floral-amber-perfume-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/250305104845_7089116_A1-Photoroom.png?v=1785657749",
+          "price": 185,
+          "badge": ""
+        },
+        {
+          "name": "Chloe Nomade Jardin D'Egypte Eau De Parfum For Women - Oriental Woody Perfume 75ml",
+          "handle": "chloe-nomade-jardin-degypte-eau-de-parfum-for-women-oriental-woody-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305943019_02.jpg?v=1781084468",
+          "price": 278,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Issey Miyake",
       "slug": "issey-miyake",
       "count": 129,
@@ -2448,56 +2498,6 @@
           "handle": "issey-miyake-noir-ambre-eau-de-parfum-for-men-oriental-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/poo-resized-Photoroom.png?v=1790795942",
           "price": 328,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Chloe",
-      "slug": "chloe",
-      "count": 129,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nuit-resized-Photoroom.png?v=1795554073",
-      "preview": [
-        {
-          "name": "Chloé Atelier des Fleurs Nuit d'Oranger Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "chloe-atelier-des-fleurs-nuit-doranger-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nuit-resized-Photoroom.png?v=1795554073",
-          "price": 418,
-          "badge": ""
-        },
-        {
-          "name": "Chloé Atelier des Fleurs Cedrus Limited Edition Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "chloe-atelier-des-fleurs-cedrus-limited-edition-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedrusss.png?v=1795553914",
-          "price": 522,
-          "badge": ""
-        },
-        {
-          "name": "Chloé Atelier des Fleurs Cedrus Intense Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "chloe-atelier-des-fleurs-cedrus-intense-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cedrus-resized_1_-Photoroom.png?v=1795553431",
-          "price": 504,
-          "badge": ""
-        },
-        {
-          "name": "Chloe Nomade Lumiere D'Egypte Eau De Parfum For Women - Floral Amber Perfume 30ml",
-          "handle": "chloe-nomade-lumiere-degypte-eau-de-parfum-for-women-floral-amber-perfume-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/250305104845_7089116_A1-Photoroom.png?v=1785657749",
-          "price": 185,
-          "badge": ""
-        },
-        {
-          "name": "Chloe Nomade Jardin D'Egypte Eau De Parfum For Women - Oriental Woody Perfume 75ml",
-          "handle": "chloe-nomade-jardin-degypte-eau-de-parfum-for-women-oriental-woody-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305943019_02.jpg?v=1781084468",
-          "price": 278,
-          "badge": ""
-        },
-        {
-          "name": "Chloe Nomade Jardin D'Egypte Eau De Parfum For Women- Oriental Woody Perfume 50ml",
-          "handle": "chloe-nomade-jardin-degypte-eau-de-parfum-for-women-oriental-woody-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305942982-21_PNG.png?v=1781077607",
-          "price": 222,
           "badge": ""
         }
       ]
@@ -2653,56 +2653,6 @@
       ]
     },
     {
-      "name": "Valentino",
-      "slug": "valentino",
-      "count": 121,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UMO-resized-Photoroom_ea6cd04f-ed88-4f8c-a1b1-4fb6ea10081a.png?v=1794234253",
-      "preview": [
-        {
-          "name": "Valentino Uomo Vendetta Eau de Parfum, Fragrance For Men 90ml",
-          "handle": "valentino-uomo-vendetta-eau-de-parfum-fragrance-for-men-90ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UMO-resized-Photoroom_ea6cd04f-ed88-4f8c-a1b1-4fb6ea10081a.png?v=1794234253",
-          "price": 549,
-          "badge": ""
-        },
-        {
-          "name": "Valentino Vendetta Donna Eau de Parfum, Fragrance For Women 90ml",
-          "handle": "valentino-vendetta-donna-eau-de-parfum-fragrance-for-women-90ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vv-resized-Photoroom_eaecfe33-317d-418a-88ce-d9cf9bd68963.png?v=1794233854",
-          "price": 640,
-          "badge": ""
-        },
-        {
-          "name": "Valentino Donna Born in Roma Intense Eau de Parfum Intense, Oriental Floral Fragrance For Women 30ml",
-          "handle": "valentino-donna-born-in-roma-intense-eau-de-parfum-intense-oriental-floral-fragrance-for-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/valentino-resized-Photoroom_bbf194ff-493e-440a-94ef-7a13b4ed5b14.png?v=1787667591",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Valentino Valentina Eau de Parfum, Oriental Floral Fragrance For Women 50ml",
-          "handle": "valentino-valentina-eau-de-parfum-oriental-floral-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/valentino-resized-Photoroom.png?v=1787443633",
-          "price": 278,
-          "badge": ""
-        },
-        {
-          "name": "Valentino Donna Born In Roma Purple Melancholia Eau De Parfum For Women- Floral Fruity Perfume 100ml",
-          "handle": "valentino-donna-born-in-roma-purple-melancholia-eau-de-parfum-for-women-floral-fruity-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Born-In-Roma-Purple-Melancholia-Eau-De-Parfum-100Ml-Photoroom.png?v=1785905466",
-          "price": 540,
-          "badge": ""
-        },
-        {
-          "name": "Valentino Uomo Born in Roma Intense Eau De Parfum For Men-Oriental Vanilla Perfume 50ml",
-          "handle": "valentino-uomo-born-in-roma-intense-eau-de-parfum-for-men-oriental-vanilla-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/R5kNXzS_ZR-1-Photoroom.png?v=1785215673",
-          "price": 379,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "ANNICK GOUTAL",
       "slug": "annick-goutal",
       "count": 120,
@@ -2748,6 +2698,56 @@
           "handle": "goutal-un-matin-d-orage-eau-de-parfum-for-women-floral-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shop-pf-03879-01-un-matin-dorange-edp---100ml--1.jpg?v=1771073340",
           "price": 404,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Valentino",
+      "slug": "valentino",
+      "count": 120,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UMO-resized-Photoroom_ea6cd04f-ed88-4f8c-a1b1-4fb6ea10081a.png?v=1794234253",
+      "preview": [
+        {
+          "name": "Valentino Uomo Vendetta Eau de Parfum, Fragrance For Men 90ml",
+          "handle": "valentino-uomo-vendetta-eau-de-parfum-fragrance-for-men-90ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UMO-resized-Photoroom_ea6cd04f-ed88-4f8c-a1b1-4fb6ea10081a.png?v=1794234253",
+          "price": 549,
+          "badge": ""
+        },
+        {
+          "name": "Valentino Vendetta Donna Eau de Parfum, Fragrance For Women 90ml",
+          "handle": "valentino-vendetta-donna-eau-de-parfum-fragrance-for-women-90ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vv-resized-Photoroom_eaecfe33-317d-418a-88ce-d9cf9bd68963.png?v=1794233854",
+          "price": 640,
+          "badge": ""
+        },
+        {
+          "name": "Valentino Donna Born in Roma Intense Eau de Parfum Intense, Oriental Floral Fragrance For Women 30ml",
+          "handle": "valentino-donna-born-in-roma-intense-eau-de-parfum-intense-oriental-floral-fragrance-for-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/valentino-resized-Photoroom_bbf194ff-493e-440a-94ef-7a13b4ed5b14.png?v=1787667591",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Valentino Valentina Eau de Parfum, Oriental Floral Fragrance For Women 50ml",
+          "handle": "valentino-valentina-eau-de-parfum-oriental-floral-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/valentino-resized-Photoroom.png?v=1787443633",
+          "price": 278,
+          "badge": ""
+        },
+        {
+          "name": "Valentino Donna Born In Roma Purple Melancholia Eau De Parfum For Women- Floral Fruity Perfume 100ml",
+          "handle": "valentino-donna-born-in-roma-purple-melancholia-eau-de-parfum-for-women-floral-fruity-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Born-In-Roma-Purple-Melancholia-Eau-De-Parfum-100Ml-Photoroom.png?v=1785905466",
+          "price": 540,
+          "badge": ""
+        },
+        {
+          "name": "Valentino Uomo Born in Roma Intense Eau De Parfum For Men-Oriental Vanilla Perfume 50ml",
+          "handle": "valentino-uomo-born-in-roma-intense-eau-de-parfum-for-men-oriental-vanilla-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/R5kNXzS_ZR-1-Photoroom.png?v=1785215673",
+          "price": 379,
           "badge": ""
         }
       ]
@@ -4655,7 +4655,7 @@
     {
       "name": "Lalique",
       "slug": "lalique",
-      "count": 71,
+      "count": 70,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/7640171194837-_1__1.jpg?v=1757655157",
       "preview": [
         {
@@ -8303,6 +8303,56 @@
       ]
     },
     {
+      "name": "ARIANA GRANDE",
+      "slug": "ariana-grande",
+      "count": 32,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cloudd-resized-Photoroom.png?v=1795907129",
+      "preview": [
+        {
+          "name": "Ariana Grande Cloud Pink Gift Set, For Women",
+          "handle": "ariana-grande-cloud-pink-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cloudd-resized-Photoroom.png?v=1795907129",
+          "price": 343,
+          "badge": ""
+        },
+        {
+          "name": "Ariana Grande Cloud Gift Set, For Women",
+          "handle": "ariana-grande-cloud-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/a-resized-Photoroom_8257f697-669f-4d14-949c-9f5ff59ad48e.png?v=1795906300",
+          "price": 343,
+          "badge": ""
+        },
+        {
+          "name": "Ariana Grande Gift Set For Women",
+          "handle": "ariana-grande-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/next-resized-Photoroom.png?v=1795804793",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Ariana Grande Ari Edp For Women Sweet 30ml",
+          "handle": "ariana-grande-ari-edp-for-women-sweet-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ariana.webp?v=1776526217",
+          "price": 113,
+          "badge": ""
+        },
+        {
+          "name": "Ariana Grande Gift Set For Women floral",
+          "handle": "ariana-grande-gift-set-for-women-floral",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ariana_Grande_Gift_Set_For_Women_floral-Photoroom.png?v=1791265820",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Ariana Grande Thank U Next 2.0 Eau De Parfum For Women - Floral Fruity Perfume 100ml",
+          "handle": "ariana-grande-thank-u-next-2-0-eau-de-parfum-for-women-floral-fruity-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thn-resized_1.png?v=1790691127",
+          "price": 296,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Carner Barcelona",
       "slug": "carner-barcelona",
       "count": 32,
@@ -8498,56 +8548,6 @@
           "handle": "no-4711-acqua-colonia-white-peach-coriander-eau-de-cologne-for-unisex-aromatic-fruity-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/4711-acqua-colonia-balancing-white-peach-coriander-edc-100-ml-unisex-parfum-27721-Photoroom.png?v=1791205378",
           "price": 67,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "ARIANA GRANDE",
-      "slug": "ariana-grande",
-      "count": 30,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/next-resized-Photoroom.png?v=1795804793",
-      "preview": [
-        {
-          "name": "Ariana Grande Gift Set For Women",
-          "handle": "ariana-grande-gift-set-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/next-resized-Photoroom.png?v=1795804793",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Ariana Grande Ari Edp For Women Sweet 30ml",
-          "handle": "ariana-grande-ari-edp-for-women-sweet-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ariana.webp?v=1776526217",
-          "price": 113,
-          "badge": ""
-        },
-        {
-          "name": "Ariana Grande Gift Set For Women floral",
-          "handle": "ariana-grande-gift-set-for-women-floral",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ariana_Grande_Gift_Set_For_Women_floral-Photoroom.png?v=1791265820",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Ariana Grande Thank U Next 2.0 Eau De Parfum For Women - Floral Fruity Perfume 100ml",
-          "handle": "ariana-grande-thank-u-next-2-0-eau-de-parfum-for-women-floral-fruity-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/thn-resized_1.png?v=1790691127",
-          "price": 296,
-          "badge": ""
-        },
-        {
-          "name": "Ariana Grande Thank U Next 2.0 Body Mist For Women - Floral Fruity 236ml",
-          "handle": "ariana-grande-thank-u-next-2-0-body-mist-for-women-floral-fruity-236ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uu-resized-Photoroom_648346fb-2cc4-471d-8994-45334677f09c.png?v=1790720809",
-          "price": 64,
-          "badge": ""
-        },
-        {
-          "name": "Ariana Grande Cloud Pink Eau De Parfum For Women - Oriental Vanilla Perfume 100ml",
-          "handle": "ariana-grande-cloud-pink-eau-de-parfum-for-women-oriental-vanilla-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GRA-resized-Photoroom.png?v=1790113280",
-          "price": 253,
           "badge": ""
         }
       ]
@@ -12203,6 +12203,56 @@
       ]
     },
     {
+      "name": "EIGHT & BOB",
+      "slug": "eight-bob",
+      "count": 19,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ann-resized-Photoroom_9b6b0914-a083-4fd6-b767-58e4df560a86.png?v=1795903630",
+      "preview": [
+        {
+          "name": "Eight And Bob Annicke Discovery Set Pour Femme Gift Set, For Women",
+          "handle": "eight-and-bob-annicke-discovery-set-pour-femme-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ann-resized-Photoroom_9b6b0914-a083-4fd6-b767-58e4df560a86.png?v=1795903630",
+          "price": 67,
+          "badge": ""
+        },
+        {
+          "name": "Eight And Bob Gift Set For Men And Women",
+          "handle": "eight-and-bob-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eight-resized-Photoroom.png?v=1795903289",
+          "price": 67,
+          "badge": ""
+        },
+        {
+          "name": "Eight & Bob Memoires De Mustique Perfume For Unisex EDP 100ml",
+          "handle": "eight-bob-memoires-de-mustique-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobMemoiresDeMustique_U_Edp100Ml.webp?v=1691822102",
+          "price": 393,
+          "badge": ""
+        },
+        {
+          "name": "Eight & Bob Egypt Perfume For Unisex EDP 100ml",
+          "handle": "eight-bob-egypt-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobEgypt_U_Edp100Ml.webp?v=1691821823",
+          "price": 438,
+          "badge": ""
+        },
+        {
+          "name": "Eight & Bob Cap D'Antibes Perfume For Men EDP 100ml",
+          "handle": "eight-bob-cap-dantibes-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobCapD_Antibes_M_Edp100Ml.webp?v=1691821332",
+          "price": 393,
+          "badge": ""
+        },
+        {
+          "name": "Eight & Bob Annicke 6 Pour Femme Perfume For Women EDP 100ml",
+          "handle": "eight-bob-annicke-6-pour-femme-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobAnnicke6PourFemme_W_Edp100Ml-resized-Photoroom.png?v=1792164223",
+          "price": 343,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "KAYALI",
       "slug": "kayali",
       "count": 19,
@@ -13998,56 +14048,6 @@
           "handle": "rance-1795-sharisme-insense-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/Rance1795SharismeInsense_U_Edp100Ml.jpg?v=1656405722",
           "price": 292,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "EIGHT & BOB",
-      "slug": "eight-bob",
-      "count": 17,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobMemoiresDeMustique_U_Edp100Ml.webp?v=1691822102",
-      "preview": [
-        {
-          "name": "Eight & Bob Memoires De Mustique Perfume For Unisex EDP 100ml",
-          "handle": "eight-bob-memoires-de-mustique-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobMemoiresDeMustique_U_Edp100Ml.webp?v=1691822102",
-          "price": 393,
-          "badge": ""
-        },
-        {
-          "name": "Eight & Bob Egypt Perfume For Unisex EDP 100ml",
-          "handle": "eight-bob-egypt-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobEgypt_U_Edp100Ml.webp?v=1691821823",
-          "price": 438,
-          "badge": ""
-        },
-        {
-          "name": "Eight & Bob Cap D'Antibes Perfume For Men EDP 100ml",
-          "handle": "eight-bob-cap-dantibes-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobCapD_Antibes_M_Edp100Ml.webp?v=1691821332",
-          "price": 393,
-          "badge": ""
-        },
-        {
-          "name": "Eight & Bob Annicke 6 Pour Femme Perfume For Women EDP 100ml",
-          "handle": "eight-bob-annicke-6-pour-femme-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobAnnicke6PourFemme_W_Edp100Ml-resized-Photoroom.png?v=1792164223",
-          "price": 343,
-          "badge": ""
-        },
-        {
-          "name": "Eight & Bob Annicke 5 Pour Femme Perfume For Women EDP 100ml",
-          "handle": "eight-bob-annicke-5-pour-femme-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobAnnicke5PourFemme_W_Edp100Ml.webp?v=1691820605",
-          "price": 438,
-          "badge": ""
-        },
-        {
-          "name": "Eight & Bob Annicke 4 Pour Femme Perfume For Women EDP 100ml",
-          "handle": "eight-bob-annicke-4-pour-femme-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Eight_BobAnnicke4PourFemme_W_Edp100Ml.jpg?v=1691820204",
-          "price": 372,
           "badge": ""
         }
       ]
