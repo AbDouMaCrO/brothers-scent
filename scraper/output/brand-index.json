@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T02:52:02.536Z",
-  "total_brands": 886,
+  "generated_at": "2026-11-29T11:33:31.746Z",
+  "total_brands": 887,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -755,7 +755,7 @@
     {
       "name": "Guerlain",
       "slug": "guerlain",
-      "count": 251,
+      "count": 250,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bbaff643352c84f65c36edbdde41f5db.jpg?v=1781590252",
       "preview": [
         {
@@ -1353,56 +1353,6 @@
       ]
     },
     {
-      "name": "Mont Blanc",
-      "slug": "mont-blanc",
-      "count": 195,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
-      "preview": [
-        {
-          "name": "Montblanc Patchouli Ink Gift Set For Men",
-          "handle": "montblanc-patchouli-ink-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Extreme Leather Gift Set. For Men",
-          "handle": "montblanc-extreme-leather-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men By Montblanc",
-          "handle": "montblanc-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Gift Set For Men",
-          "handle": "montblanc-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mo-resized-Photoroom_79556894-9f12-48e4-8041-ea42ef0a15b8.png?v=1795813950",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Star Oud Eau de Parfum, Oriental Woody Fragrance For Men And Women 125ml",
-          "handle": "montblanc-star-oud-eau-de-parfum-for-men-and-women-woody-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/star-resized-Photoroom.png?v=1787567980",
-          "price": 407,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Gift Set For Men Woody",
-          "handle": "montblanc-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mont.png?v=1783967214",
-          "price": 311,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Guess",
       "slug": "guess",
       "count": 195,
@@ -1448,6 +1398,56 @@
           "handle": "guess-gift-set-for-men-woody",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/19811.png?v=1783542601",
           "price": 140,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Mont Blanc",
+      "slug": "mont-blanc",
+      "count": 194,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
+      "preview": [
+        {
+          "name": "Montblanc Patchouli Ink Gift Set For Men",
+          "handle": "montblanc-patchouli-ink-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Extreme Leather Gift Set. For Men",
+          "handle": "montblanc-extreme-leather-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men By Montblanc",
+          "handle": "montblanc-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Gift Set For Men",
+          "handle": "montblanc-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mo-resized-Photoroom_79556894-9f12-48e4-8041-ea42ef0a15b8.png?v=1795813950",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Star Oud Eau de Parfum, Oriental Woody Fragrance For Men And Women 125ml",
+          "handle": "montblanc-star-oud-eau-de-parfum-for-men-and-women-woody-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/star-resized-Photoroom.png?v=1787567980",
+          "price": 407,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Gift Set For Men Woody",
+          "handle": "montblanc-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mont.png?v=1783967214",
+          "price": 311,
           "badge": ""
         }
       ]
@@ -29394,6 +29394,28 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/sahwat-jawad.jpg?v=1624408874",
           "price": 17,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Fueguia 1833",
+      "slug": "fueguia-1833",
+      "count": 2,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mill_-resized-Photoroom.png?v=1795950647",
+      "preview": [
+        {
+          "name": "Fueguia 1833 Milonga Verde Perfume, Fragrance For Men And Women 100ml",
+          "handle": "fueguia-1833-milonga-verde-perfume-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mill_-resized-Photoroom.png?v=1795950647",
+          "price": 1631,
+          "badge": ""
+        },
+        {
+          "name": "Fueguia 1833 Land of Champions Perfume, Fragrance For Men And Women 100ml",
+          "handle": "fueguia-1833-land-of-champions-perfume-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/laqnd-resized-Photoroom.png?v=1795949923",
+          "price": 1460,
+          "badge": ""
         }
       ]
     },
