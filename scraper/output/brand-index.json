@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:50:18.382Z",
+  "generated_at": "2026-12-04T09:10:18.564Z",
   "total_brands": 892,
   "brands": [
     {
@@ -25,7 +25,7 @@
         {
           "name": "Amazing Creation Gift Set For Men 3Pcs x 30ml",
           "handle": "amazing-creation-gift-set-for-men-3pcs-x-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Men_gift-set-3_jpg-Photoroom.png?v=1795435960",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Gift_Set_For_Men_3Pcs_x_30ml.jpg?v=1796362271",
           "price": 95,
           "badge": "SALE"
         },
@@ -432,8 +432,8 @@
         {
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml.jpg?v=1787122008",
-          "price": 385,
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
+          "price": 387,
           "badge": "SALE"
         },
         {
@@ -3332,7 +3332,7 @@
         {
           "name": "Clive Christian Original Collection 1872 Masculine Perfume Spray, Citrus Aromatic Fragrance For Men 50ml",
           "handle": "clive-christian-original-collection-1872-masculine-perfume-spray-citrus-aromatic-fragrance-for-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/original-resized-Photoroom.png?v=1787397980",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Clive_Christian_Original_Collection_1872_Masculine_Perfume_Spray_Citrus_Aromatic_Fragrance_For_Men_50ml.jpg?v=1796363277",
           "price": 1120,
           "badge": ""
         },
@@ -4819,7 +4819,7 @@
           "name": "Swiss Arabian Shaghaf Nectar Blush Eau De Parfum For Unisex - Floral Fruity Perfume 75ml",
           "handle": "swiss-arabian-shaghaf-nectar-blush-eau-de-parfum-for-unisex-floral-fruity-perfume-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sh-resized-Photoroom.png?v=1788273932",
-          "price": 181.88,
+          "price": 191,
           "badge": ""
         },
         {
@@ -5153,6 +5153,56 @@
       ]
     },
     {
+      "name": "Diesel",
+      "slug": "diesel",
+      "count": 57,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+      "preview": [
+        {
+          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
+          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+          "price": 208,
+          "badge": ""
+        },
+        {
+          "name": "Diesel D Red Perfume For Men EDP 100ml",
+          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
+          "price": 158,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
+          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
+          "price": 237,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
+          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
+          "price": 75,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
+          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
+          "price": 84,
+          "badge": "SALE"
+        },
+        {
+          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
+          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
+          "price": 117,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "VILHELM PARFUMERIE",
       "slug": "vilhelm-parfumerie",
       "count": 57,
@@ -5248,56 +5298,6 @@
           "handle": "juliette-has-a-gun-lust-for-sun-eau-de-parfum-for-men-and-women-floral-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lust-removebg-preview.png?v=1784885562",
           "price": 315,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Diesel",
-      "slug": "diesel",
-      "count": 56,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-      "preview": [
-        {
-          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
-          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-          "price": 208,
-          "badge": ""
-        },
-        {
-          "name": "Diesel D Red Perfume For Men EDP 100ml",
-          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
-          "price": 158,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
-          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
-          "price": 237,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
-          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
-          "price": 75,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
-          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
-          "price": 84,
-          "badge": "SALE"
-        },
-        {
-          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
-          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
-          "price": 117,
           "badge": ""
         }
       ]
@@ -6203,56 +6203,6 @@
       ]
     },
     {
-      "name": "Scent Magic",
-      "slug": "scent-magic",
-      "count": 45,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Mystic_Moss_EDP_For_Unisex_100ml-Photoroom.png?v=1788152950",
-      "preview": [
-        {
-          "name": "Scent Magic Mystic Moss EDP For Unisex 100ml",
-          "handle": "scent-magic-mystic-moss-edp-for-unisex-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Mystic_Moss_EDP_For_Unisex_100ml-Photoroom.png?v=1788152950",
-          "price": 15,
-          "badge": "SALE"
-        },
-        {
-          "name": "Scent Magic Killer Oud EDP For Unisex 100ml",
-          "handle": "scent-magic-killer-oud-edp-for-unisex-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Killer_Oud_EDP_For_Unisex_100ml.jpg?v=1776853529",
-          "price": 15,
-          "badge": "SALE"
-        },
-        {
-          "name": "Scent Magic Fire EDP For Unisex 100ml",
-          "handle": "scent-magic-fire-edp-for-unisex-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Fire_EDP_For_Unisex_100ml.jpg?v=1776847167",
-          "price": 15,
-          "badge": "SALE"
-        },
-        {
-          "name": "Scent Magic Hunter EDP For Unisex 100ml",
-          "handle": "scent-magic-hunter-edp-for-unisex-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Hunter_EDP_For_Unisex_100ml.jpg?v=1776845682",
-          "price": 15,
-          "badge": "SALE"
-        },
-        {
-          "name": "Scent Magic Sabaya EDP For Unisex 50ml",
-          "handle": "scent-magic-sabaya-edp-for-unisex-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Sabaya_d2b94c98-46be-44e2-8ac1-73721c2824a0-resized-Photoroom.png?v=1792005030",
-          "price": 15,
-          "badge": "SALE"
-        },
-        {
-          "name": "Scent Magic Amber Oud EDP For Unisex 50ml",
-          "handle": "scent-magic-amber-oud-edp-for-unisex-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amber-Oud_8a66370d-0419-4508-a596-47390666b22d-resized-Photoroom.png?v=1792005360",
-          "price": 15,
-          "badge": "SALE"
-        }
-      ]
-    },
-    {
       "name": "ORMONDE JAYNE",
       "slug": "ormonde-jayne",
       "count": 45,
@@ -6399,6 +6349,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UPYY-resized-Photoroom_594e0374-5685-4440-b300-21c525d350b6.png?v=1787925146",
           "price": 426,
           "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Scent Magic",
+      "slug": "scent-magic",
+      "count": 44,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Mystic_Moss_EDP_For_Unisex_100ml-Photoroom.png?v=1788152950",
+      "preview": [
+        {
+          "name": "Scent Magic Mystic Moss EDP For Unisex 100ml",
+          "handle": "scent-magic-mystic-moss-edp-for-unisex-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Mystic_Moss_EDP_For_Unisex_100ml-Photoroom.png?v=1788152950",
+          "price": 15,
+          "badge": "SALE"
+        },
+        {
+          "name": "Scent Magic Killer Oud EDP For Unisex 100ml",
+          "handle": "scent-magic-killer-oud-edp-for-unisex-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Killer_Oud_EDP_For_Unisex_100ml.jpg?v=1776853529",
+          "price": 15,
+          "badge": "SALE"
+        },
+        {
+          "name": "Scent Magic Fire EDP For Unisex 100ml",
+          "handle": "scent-magic-fire-edp-for-unisex-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Fire_EDP_For_Unisex_100ml.jpg?v=1776847167",
+          "price": 15,
+          "badge": "SALE"
+        },
+        {
+          "name": "Scent Magic Hunter EDP For Unisex 100ml",
+          "handle": "scent-magic-hunter-edp-for-unisex-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Scent_Magic_Hunter_EDP_For_Unisex_100ml.jpg?v=1776845682",
+          "price": 15,
+          "badge": "SALE"
+        },
+        {
+          "name": "Scent Magic Sabaya EDP For Unisex 50ml",
+          "handle": "scent-magic-sabaya-edp-for-unisex-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Sabaya_d2b94c98-46be-44e2-8ac1-73721c2824a0-resized-Photoroom.png?v=1792005030",
+          "price": 15,
+          "badge": "SALE"
+        },
+        {
+          "name": "Scent Magic Amber Oud EDP For Unisex 50ml",
+          "handle": "scent-magic-amber-oud-edp-for-unisex-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amber-Oud_8a66370d-0419-4508-a596-47390666b22d-resized-Photoroom.png?v=1792005360",
+          "price": 15,
+          "badge": "SALE"
         }
       ]
     },
@@ -10026,7 +10026,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 32,
+          "price": 41,
           "badge": "SALE"
         },
         {
@@ -22983,7 +22983,7 @@
           "name": "Sculpture RÃªverie By Nikos Perfume For Men And Women Edp 100ml",
           "handle": "sculpture-reverie-by-nikos-perfume-for-men-and-women-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/revive_1-resized-Photoroom.png?v=1789580401",
-          "price": 85,
+          "price": 227,
           "badge": "SALE"
         },
         {
