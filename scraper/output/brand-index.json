@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T20:05:51.842Z",
+  "generated_at": "2026-12-08T06:54:04.948Z",
   "total_brands": 892,
   "brands": [
     {
       "name": "Amazing Creation",
       "slug": "amazing-creation",
-      "count": 1146,
+      "count": 1147,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Customized_gift-set-1_jpg-Photoroom.png?v=1795510396",
       "preview": [
         {
@@ -433,7 +433,7 @@
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
-          "price": 378,
+          "price": 404,
           "badge": "SALE"
         },
         {
@@ -1297,7 +1297,7 @@
           "name": "Rasasi Hawas Gold Digger For Men EDP 100ml",
           "handle": "rasasi-hawas-gold-digger-for-men-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Gold_Digger_For_Men_EDP_100ml_1.png?v=1790949546",
-          "price": 102,
+          "price": 91,
           "badge": ""
         }
       ]
@@ -5012,7 +5012,7 @@
           "name": "French Avenue Jasmere EDP For Unisex 100ml",
           "handle": "french-avenue-jasmere-extrait-de-parfum-for-unisex-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/French_Avenue_Jasmere_EDP_For_Unisex_100ml.png?v=1796464602",
-          "price": 178,
+          "price": 118,
           "badge": "SALE"
         },
         {
@@ -5153,6 +5153,56 @@
       ]
     },
     {
+      "name": "Diesel",
+      "slug": "diesel",
+      "count": 57,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+      "preview": [
+        {
+          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
+          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+          "price": 208,
+          "badge": ""
+        },
+        {
+          "name": "Diesel D Red Perfume For Men EDP 100ml",
+          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
+          "price": 158,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
+          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
+          "price": 237,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
+          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
+          "price": 75,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
+          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
+          "price": 84,
+          "badge": "SALE"
+        },
+        {
+          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
+          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
+          "price": 117,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "VILHELM PARFUMERIE",
       "slug": "vilhelm-parfumerie",
       "count": 57,
@@ -5248,56 +5298,6 @@
           "handle": "juliette-has-a-gun-lust-for-sun-eau-de-parfum-for-men-and-women-floral-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lust-removebg-preview.png?v=1784885562",
           "price": 315,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Diesel",
-      "slug": "diesel",
-      "count": 56,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-      "preview": [
-        {
-          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
-          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-          "price": 208,
-          "badge": ""
-        },
-        {
-          "name": "Diesel D Red Perfume For Men EDP 100ml",
-          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
-          "price": 158,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
-          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
-          "price": 237,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
-          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
-          "price": 75,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
-          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
-          "price": 84,
-          "badge": "SALE"
-        },
-        {
-          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
-          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
-          "price": 117,
           "badge": ""
         }
       ]
