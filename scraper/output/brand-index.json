@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:54:04.948Z",
+  "generated_at": "2026-12-08T19:22:25.926Z",
   "total_brands": 892,
   "brands": [
     {
@@ -55,7 +55,7 @@
     {
       "name": "Victoria'S Secret",
       "slug": "victorias-secret",
-      "count": 449,
+      "count": 450,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/creme-resized-Photoroom.png?v=1796076590",
       "preview": [
         {
@@ -205,9 +205,16 @@
     {
       "name": "Giorgio Armani",
       "slug": "giorgio-armani",
-      "count": 349,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/armani-resized-Photoroom.png?v=1787430406",
+      "count": 350,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nu-Photoroom.png?v=1795953702",
       "preview": [
+        {
+          "name": "Giorgio Armani Cuir Nu Eau de Parfum Intense, Fragrance For Men And Women 100ml",
+          "handle": "giorgio-armani-cuir-nu-eau-de-parfum-intense-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nu-Photoroom.png?v=1795953702",
+          "price": 1039,
+          "badge": ""
+        },
         {
           "name": "Giorgio Armani SÃ¬ Passione Red Musk Eau de Parfum, Floral FruitÃ© Pour Femme For Women 50ml",
           "handle": "giorgio-armani-si-passione-red-musk-eau-de-parfum-floral-fruite-pour-femme-for-women-50ml",
@@ -241,13 +248,6 @@
           "handle": "giorgio-armani-si-nude-bloom-eau-de-parfum-chypre-fruity-fragrance-for-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/si-resized-Photoroom.png?v=1787427303",
           "price": 480,
-          "badge": ""
-        },
-        {
-          "name": "Giorgio Armani Armani PrivÃ© Cuir DorÃ© Eau de Parfum Intense, Leather Fragrance For Women And Men 100ml",
-          "handle": "giorgio-armani-armani-prive-cuir-dore-eau-de-parfum-intense-leather-fragrance-for-women-and-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cuir-resized-Photoroom.png?v=1787402516",
-          "price": 1366,
           "badge": ""
         }
       ]
@@ -353,32 +353,11 @@
       ]
     },
     {
-      "name": "samawa perfumes ",
+      "name": "samawa perfumes",
       "slug": "samawa-perfumes",
-      "count": 333,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
+      "count": 330,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Gissah_imperial_valley_PFB-277_-1KG-Photoroom.png?v=1792416340",
       "preview": [
-        {
-          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
-          "price": 241,
-          "badge": ""
-        },
-        {
-          "name": "Giorgio Armani Cuir Nu Eau de Parfum Intense, Fragrance For Men And Women 100ml",
-          "handle": "giorgio-armani-cuir-nu-eau-de-parfum-intense-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nu-Photoroom.png?v=1795953702",
-          "price": 1039,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 565–248 – Ode to the Mandarin Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "alustre-spectre-565-248-ode-to-the-mandarin-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/odeeee-resized-Photoroom.png?v=1795187326",
-          "price": 426,
-          "badge": ""
-        },
         {
           "name": "Samawa Fragrance Oil Inspired By Gissah imperial valley PFB-277 -1KG",
           "handle": "samawa-fragrance-oil-inspired-by-gissah-imperial-valley-pfb-277-1kg",
@@ -398,6 +377,27 @@
           "handle": "samawa-fragrance-oil-inspired-by-ysl-supreme-bouquet-pfb-72-1kg",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_YSL_SUPREME_BOUQUET_PFB-72_-1KG-Photoroom.png?v=1793643058",
           "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Hugo boss oud saffron PFB-71 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-hugo-boss-oud-saffron-pfb-71-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Hugo_boss_oud_saffron_PFB-71_-1KG-Photoroom.png?v=1793899132",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Creed Aventus PFB-64 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-creed-aventus-pfb-64-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Creed_Aventus_PFB-64_-1KG-Photoroom.png?v=1792405941",
+          "price": 525,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Louis Vuitton Imagination PFB-276 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-louis-vuitton-imagination-pfb-276-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Louis_Vuitton_Imagination_PFB-276_-1KG-Photoroom.png?v=1792255987",
+          "price": 625,
           "badge": ""
         }
       ]
@@ -669,7 +669,7 @@
           "name": "Givenchy Gentleman Society Sport Eau de Parfum, Fragrance For Men 100ml",
           "handle": "givenchy-gentleman-society-sport-eau-de-parfum-fragrance-for-men-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sport-resized-Photoroom.png?v=1795958629",
-          "price": 504,
+          "price": 478,
           "badge": ""
         },
         {
@@ -1406,8 +1406,15 @@
       "name": "Gucci",
       "slug": "gucci",
       "count": 193,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/of-resized-Photoroom_32f13f0a-3385-4e1a-9b22-8f5a29a0f27a.png?v=1795965895",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
       "preview": [
+        {
+          "name": "Gucci Guilty Pour Homme Gift Set For Men EDP 90ml + Shower Gel 50ml + Deodorant Stick 75ml",
+          "handle": "gucci-guilty-pour-homme-gift-set-for-men-edp90ml-shower-gel-50ml-deodorant-stick-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
+          "price": 370,
+          "badge": "SALE"
+        },
         {
           "name": "Gucci The Voice of the Snake Eau de Parfum, Fragrance For Men And Women 50ml",
           "handle": "gucci-the-voice-of-the-snake-eau-de-parfum-fragrance-for-men-and-women-50ml",
@@ -1441,13 +1448,6 @@
           "handle": "gucci-muschio-mineralis-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mus-resized-Photoroom.png?v=1795963647",
           "price": 885,
-          "badge": ""
-        },
-        {
-          "name": "Gucci Lignum Idealis Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "gucci-lignum-idealis-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ling-resized-Photoroom.png?v=1795963082",
-          "price": 939,
           "badge": ""
         }
       ]
@@ -2355,7 +2355,7 @@
     {
       "name": "Victoria Secret",
       "slug": "victoria-secret",
-      "count": 134,
+      "count": 133,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tease-resized-Photoroom_0189d33b-32a9-49e6-b379-2d7a42fa8ff7.png?v=1796076240",
       "preview": [
         {
@@ -2363,13 +2363,6 @@
           "handle": "victoria-s-secret-tease-candy-noir-eau-de-parfum-fragrance-for-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tease-resized-Photoroom_0189d33b-32a9-49e6-b379-2d7a42fa8ff7.png?v=1796076240",
           "price": 185,
-          "badge": ""
-        },
-        {
-          "name": "Victoria’s Secret Bombshell Bouquet Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "victoria-s-secret-bombshell-bouquet-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boo-resized-Photoroom_868d7c63-1282-4dfc-9dc1-8b83f55e2b49.png?v=1796073146",
-          "price": 241,
           "badge": ""
         },
         {
@@ -2399,15 +2392,29 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tease-rebel___191218.webp?v=1765658838",
           "price": 227,
           "badge": ""
+        },
+        {
+          "name": "Gift Set By Victoria Secret For Women And Men",
+          "handle": "gift-set-by-victoria-secret-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/victoria-resized-Photoroom.png?v=1790793111",
+          "price": 114,
+          "badge": "SALE"
         }
       ]
     },
     {
       "name": "Issey Miyake",
       "slug": "issey-miyake",
-      "count": 132,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_7054716b-0459-44ec-be18-2d5c2fbcb731.png?v=1795979657",
+      "count": 133,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
       "preview": [
+        {
+          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
+          "price": 241,
+          "badge": ""
+        },
         {
           "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 100ml",
           "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-100ml",
@@ -2441,13 +2448,6 @@
           "handle": "issey-miyake-gift-set-for-women",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/duo-Photoroom.png?v=1795811475",
           "price": 269,
-          "badge": ""
-        },
-        {
-          "name": "Issey Miyake Gift Set, For Men",
-          "handle": "issey-miyake-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/issey-resized-Photoroom_8e6aaeab-55ee-46b8-a39d-21afd747807d.png?v=1794132447",
-          "price": 210,
           "badge": ""
         }
       ]
@@ -2819,7 +2819,7 @@
           "name": "Roja Parfums Elysium Noir Pour Homme Eau De Parfum For Men - Aromatic Fougere Perfume 100ml",
           "handle": "roja-parfums-elysium-noir-pour-homme-eau-de-parfum-for-men-aromatic-fougere-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ell-resized_1_-Photoroom.png?v=1793033331",
-          "price": 931,
+          "price": 895,
           "badge": ""
         },
         {
@@ -3153,6 +3153,56 @@
       ]
     },
     {
+      "name": "Kilian",
+      "slug": "kilian",
+      "count": 108,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
+      "preview": [
+        {
+          "name": "Kilian Smoking Hot Eau de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-smoking-hot-eau-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
+          "price": 658,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Black Phantom Memento Mori Eau de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-black-phantom-memento-mori-eau-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bll-resized-Photoroom.png?v=1796039522",
+          "price": 714,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Angels' Share Paradis Extrait de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-angels-share-paradis-extrait-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angell-resized-Photoroom_401864ce-356f-4dbc-9c12-9afc2e245505.png?v=1796039185",
+          "price": 885,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men And Women By Kilian",
+          "handle": "kilian-gift-set-for-men-and-women-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kill-Photoroom.png?v=1795812926",
+          "price": 640,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Paris Good Girl Gone Bad Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "kilian-paris-good-girl-gone-bad-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killll-resized-Photoroom.png?v=1794405828",
+          "price": 1482,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Paris Angels' Share Paradis Extrait De Parfum, Fragrance For Women And Men 50ml",
+          "handle": "kilian-paris-angels-share-paradis-extrait-de-parfum-fragrance-for-women-and-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/share-resized-Photoroom.png?v=1794166988",
+          "price": 1362,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "NISHANE",
       "slug": "nishane",
       "count": 108,
@@ -3198,56 +3248,6 @@
           "handle": "nishane-tunisian-fleur-doranger-home-diffuser-200ml-refill",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tui-Photoroom.png?v=1790421061",
           "price": 148,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Kilian",
-      "slug": "kilian",
-      "count": 107,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bll-resized-Photoroom.png?v=1796039522",
-      "preview": [
-        {
-          "name": "Kilian Black Phantom Memento Mori Eau de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-black-phantom-memento-mori-eau-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bll-resized-Photoroom.png?v=1796039522",
-          "price": 714,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Angels' Share Paradis Extrait de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-angels-share-paradis-extrait-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angell-resized-Photoroom_401864ce-356f-4dbc-9c12-9afc2e245505.png?v=1796039185",
-          "price": 885,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men And Women By Kilian",
-          "handle": "kilian-gift-set-for-men-and-women-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kill-Photoroom.png?v=1795812926",
-          "price": 640,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Paris Good Girl Gone Bad Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "kilian-paris-good-girl-gone-bad-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killll-resized-Photoroom.png?v=1794405828",
-          "price": 1482,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Paris Angels' Share Paradis Extrait De Parfum, Fragrance For Women And Men 50ml",
-          "handle": "kilian-paris-angels-share-paradis-extrait-de-parfum-fragrance-for-women-and-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/share-resized-Photoroom.png?v=1794166988",
-          "price": 1362,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Paris Angels' Share On The Rocks Eau de Parfum, Fragrance For Women And Men 50ml",
-          "handle": "kilian-paris-angels-share-on-the-rocks-eau-de-parfum-fragrance-for-women-and-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killian-resized-Photoroom.png?v=1794166660",
-          "price": 1141,
           "badge": ""
         }
       ]
@@ -5153,56 +5153,6 @@
       ]
     },
     {
-      "name": "Diesel",
-      "slug": "diesel",
-      "count": 57,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-      "preview": [
-        {
-          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
-          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
-          "price": 208,
-          "badge": ""
-        },
-        {
-          "name": "Diesel D Red Perfume For Men EDP 100ml",
-          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
-          "price": 158,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
-          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
-          "price": 237,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
-          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
-          "price": 75,
-          "badge": ""
-        },
-        {
-          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
-          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
-          "price": 84,
-          "badge": "SALE"
-        },
-        {
-          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
-          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
-          "price": 117,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "VILHELM PARFUMERIE",
       "slug": "vilhelm-parfumerie",
       "count": 57,
@@ -5298,6 +5248,56 @@
           "handle": "juliette-has-a-gun-lust-for-sun-eau-de-parfum-for-men-and-women-floral-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lust-removebg-preview.png?v=1784885562",
           "price": 315,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Diesel",
+      "slug": "diesel",
+      "count": 56,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+      "preview": [
+        {
+          "name": "Diesel Only The Brave Pour Homme Eau De Parfum For Men - Oriental Woody Perfume 125ml",
+          "handle": "diesel-only-the-brave-pour-homme-eau-de-parfum-for-men-oriental-woody-perfume-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274139365_20250407181002.jpg?v=1772034958",
+          "price": 208,
+          "badge": ""
+        },
+        {
+          "name": "Diesel D Red Perfume For Men EDP 100ml",
+          "handle": "diesel-d-red-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red-resized-Photoroom_357aa8bc-6c0a-4a95-8770-60c015940f33.png?v=1792751705",
+          "price": 158,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Spirit Of The Brave Pour Homme For Men EDT 200ml",
+          "handle": "diesel-spirit-of-the-brave-pour-homme-for-men-edt-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614272975736_1.jpg?v=1728502727",
+          "price": 237,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Zero Plus Feminine Special Travel Edition Women Set EDT 75ml + Plus Plus EDT 30ml +Body Lotion 100ml For Women",
+          "handle": "diesel-zero-plus-feminine-special-travel-edition-women-set-edt-75ml-plus-plus-edt-30ml-body-lotion-100ml-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/647643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711157910",
+          "price": 75,
+          "badge": ""
+        },
+        {
+          "name": "Diesel Plus Plus Feminine Special Travel Edition Women  Set EDT 75ml + EDT 30ml + Body Lotion 100ml For Women",
+          "handle": "diesel-plus-plus-feminine-special-travel-edition-women-set-edt-75-ml-edt-30ml-body-lotion-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/637643be57-4d87-4fa0-9151-fb38724fa2c6.jpg?v=1711074892",
+          "price": 84,
+          "badge": "SALE"
+        },
+        {
+          "name": "Diesel Sound Of The Brave Pour Homme Perfume For Men EDT 50ml",
+          "handle": "diesel-sound-of-the-brave-pour-homme-perfume-for-men-edt-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DieselSoundOfTheBravePourHomme_M_Edt50Ml.jpg?v=1706542293",
+          "price": 117,
           "badge": ""
         }
       ]
@@ -6226,7 +6226,7 @@
           "name": "Ormonde Jayne Babylonia Eau De Parfum For Unisex - Floral Gourmand Perfume 50ml",
           "handle": "ormonde-jayne-babylonia-eau-de-parfum-for-unisex-floral-gourmand-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jane-resized-Photoroom.png?v=1793010221",
-          "price": 444,
+          "price": 416,
           "badge": ""
         },
         {
@@ -6590,14 +6590,14 @@
           "name": "V Canto Arkano Della Fortuna Extrait De Parfum For Unisex - Citrus Aromatic Perfume 100ml",
           "handle": "v-canto-arkano-della-fortuna-extrait-de-parfum-for-unisex-citrus-aromatic-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vv-resized-Photoroom.png?v=1790718932",
-          "price": 362,
+          "price": 352,
           "badge": ""
         },
         {
           "name": "V Canto Arkano Del Sole Extrait De Parfum For Unisex - leather Perfume 100ml",
           "handle": "v-canto-arkano-del-sole-extrait-de-parfum-for-unisex-leather-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/canto-resized-Photoroom.png?v=1787741136",
-          "price": 362,
+          "price": 352,
           "badge": ""
         }
       ]
@@ -7047,7 +7047,7 @@
           "name": "Lolita Lempicka Mon Petit For Women Scented Water-Alcohol-Free 80ml",
           "handle": "lolita-lempicka-mon-petit-for-women-scented-water-alcohol-free-80ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pit-resized-Photoroom.png?v=1790335289",
-          "price": 125,
+          "price": 136,
           "badge": ""
         }
       ]
@@ -9176,7 +9176,7 @@
           "name": "Thameen Florentine Diamond Extrait De Parfum For Unisex - Oriental Vanilla Perfume 100ml",
           "handle": "thameen-florentine-diamond-extrait-de-parfum-for-unisex-oriental-vanilla-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tha-resized-Photoroom.png?v=1790328186",
-          "price": 764,
+          "price": 696,
           "badge": "SALE"
         },
         {
@@ -9190,14 +9190,14 @@
           "name": "Thameen The Hope Extrait De Parfum For Unisex - Oriental Woody Perfume 50ml",
           "handle": "thameen-the-hope-u-extrait-de-parfum-for-unisex-oriental-woody-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/724120129228.jpg?v=1758464908",
-          "price": 589,
+          "price": 585,
           "badge": ""
         },
         {
           "name": "Thameen Regent Leather Extrait De Parfum For Unisex - Oriental Perfume 50ml",
           "handle": "thameen-regent-leather-extrait-de-parfum-for-unisex-oriental-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/THAMEENRL_regent_leather_rgb_1800x1800_411847b2-89e3-4e5e-ac13-af2b6f701090.jpg?v=1758464576",
-          "price": 608,
+          "price": 722,
           "badge": ""
         }
       ]
@@ -9976,7 +9976,7 @@
           "name": "Zadig & Voltaire This Is Him! Vibes Of Freedom Pour Lui For Men EDT 50ml",
           "handle": "zadig-voltaire-this-is-him-vibes-of-freedom-pour-lui-for-men-edt-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/zadig-resized-Photoroom.png?v=1790000555",
-          "price": 148,
+          "price": 140,
           "badge": ""
         },
         {
@@ -11769,21 +11769,21 @@
           "name": "Goldfield & Banks Pacific Rock Flower Eau de Parfum, Fragrance For Men And Women 100ml",
           "handle": "goldfield-banks-pacific-rock-flower-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/flo-resized-Photoroom_2ca00b7e-c26f-4007-af45-87677351ba81.png?v=1795959844",
-          "price": 622,
+          "price": 567,
           "badge": ""
         },
         {
           "name": "Goldfield & Banks Ingenious Ginger Eau de Parfum, Fragrance For Men And Women 50ml",
           "handle": "goldfield-banks-ingenious-ginger-eau-de-parfum-fragrance-for-men-and-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inn-resized-Photoroom.png?v=1795959520",
-          "price": 463,
+          "price": 426,
           "badge": ""
         },
         {
           "name": "Goldfield & Banks Desert Rosewood Eau de Parfum, Fragrance For Men And Women 100ml",
           "handle": "goldfield-banks-desert-rosewood-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/desert-resized-Photoroom.png?v=1795959205",
-          "price": 567,
+          "price": 540,
           "badge": ""
         },
         {
@@ -12419,7 +12419,7 @@
           "name": "Alghabra Wonders Of Russia Kaliningrad Mystery Perfume For Unisex Extrait De Parfum 50ml",
           "handle": "alghabra-wonders-of-russia-kaliningrad-mystery-perfume-for-unisex-extrait-de-parfum-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Alghabra_Wonders_Of_Russia_Kaliningrad_Mystery_Perfume_For_Unisex_Extrait_De_Parfum_50ml-resized-Photoroom.png?v=1789569824",
-          "price": 428,
+          "price": 407,
           "badge": "SALE"
         },
         {
@@ -13747,7 +13747,7 @@
           "name": "Riiffs Freeze In Flames Extrait de Parfum For Men And Women 100ml",
           "handle": "riiffs-freeze-in-flames-extrait-de-parfum-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Riiffs_Freeze_In_Flames_Extrait_de_Parfum_For_Men_And_Women_100ml.png?v=1792474083",
-          "price": 158,
+          "price": 148,
           "badge": "SALE"
         }
       ]
@@ -13812,7 +13812,7 @@
           "name": "StÃ©phane Humbert Lucas The Queen and the Viper Edp For Men And Women Oriental 50ml",
           "handle": "stephane-humbert-lucas-the-queen-and-the-viper-edp-for-men-and-women-oriental-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Stephane_Humbert_Lucas_The_Queen_and_the_Viper_Edp_For_Men_And_Women_Oriental_50ml-Photoroom.png?v=1791382641",
-          "price": 750,
+          "price": 741,
           "badge": ""
         },
         {
@@ -13826,7 +13826,7 @@
           "name": "StÃ©phane Humbert Lucas Sand Dance Edp For Men And Women Woody 50ml",
           "handle": "stephane-humbert-lucas-sand-dance-edp-for-men-and-women-woody-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sanddance-resized-Photoroom.png?v=1793010595",
-          "price": 732,
+          "price": 741,
           "badge": ""
         },
         {
@@ -13847,7 +13847,7 @@
           "name": "Stephane Humbert Lucas Sea My Love Eau De Parfum For Unisex - Woody Aquatic Perfume 50ml",
           "handle": "stephane-humbert-lucas-sea-my-love-eau-de-parfum-for-unisex-woody-aquatic-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Packshot-site-SML-face.png?v=1763303885",
-          "price": 759,
+          "price": 741,
           "badge": ""
         }
       ]
@@ -14353,6 +14353,56 @@
       ]
     },
     {
+      "name": "ALUSTRE",
+      "slug": "alustre",
+      "count": 16,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosommmmmm.png?v=1795255309",
+      "preview": [
+        {
+          "name": "Alûstre Spectre 925–069 – The Blossom of Blanche Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "alustre-spectre-925-069-the-blossom-of-blanche-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosommmmmm.png?v=1795255309",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Alûstre Spectre 925–069 – The Blossom of Blanche Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "alustre-spectre-925-069-the-blossom-of-blanche-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosom.png?v=1795254913",
+          "price": 686,
+          "badge": ""
+        },
+        {
+          "name": "Alûstre Spectre 596–154 A Sensual Portrait of Darkened Spice Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "alustre-spectre-596-154-a-sensual-portrait-of-darkened-spice-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/darkkkkkkk.png?v=1795254028",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Alûstre Spectre 596–154 A Sensual Portrait of Darkened Spice  Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "alustre-spectre-596-154-a-sensual-portrait-of-darkened-spice-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dark-resized-Photoroom_13be2d67-65d8-492a-a3fc-b772d0224c47.png?v=1795253285",
+          "price": 686,
+          "badge": ""
+        },
+        {
+          "name": "Alûstre Spectre 590–899 – A Wash of Chilled Vetiver Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "alustre-spectre-590-899-a-wash-of-chilled-vetiver-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/chilll.png?v=1795252988",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Alûstre Spectre 590–899 – A Wash of Chilled Vetiver Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "alustre-spectre-590-899-a-wash-of-chilled-vetiver-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wash.png?v=1795194933",
+          "price": 686,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Comme Des Gracon",
       "slug": "comme-des-gracon",
       "count": 16,
@@ -14853,56 +14903,6 @@
       ]
     },
     {
-      "name": "ALUSTRE",
-      "slug": "alustre",
-      "count": 15,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosommmmmm.png?v=1795255309",
-      "preview": [
-        {
-          "name": "Alûstre Spectre 925–069 – The Blossom of Blanche Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "alustre-spectre-925-069-the-blossom-of-blanche-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosommmmmm.png?v=1795255309",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 925–069 – The Blossom of Blanche Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "alustre-spectre-925-069-the-blossom-of-blanche-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blosom.png?v=1795254913",
-          "price": 686,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 596–154 A Sensual Portrait of Darkened Spice Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "alustre-spectre-596-154-a-sensual-portrait-of-darkened-spice-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/darkkkkkkk.png?v=1795254028",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 596–154 A Sensual Portrait of Darkened Spice  Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "alustre-spectre-596-154-a-sensual-portrait-of-darkened-spice-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dark-resized-Photoroom_13be2d67-65d8-492a-a3fc-b772d0224c47.png?v=1795253285",
-          "price": 686,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 590–899 – A Wash of Chilled Vetiver Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "alustre-spectre-590-899-a-wash-of-chilled-vetiver-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/chilll.png?v=1795252988",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Alûstre Spectre 590–899 – A Wash of Chilled Vetiver Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "alustre-spectre-590-899-a-wash-of-chilled-vetiver-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wash.png?v=1795194933",
-          "price": 686,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Ojar",
       "slug": "ojar",
       "count": 15,
@@ -15348,6 +15348,56 @@
           "handle": "100-bon-gingembre-vetiver-sensuel-perfumes-for-unisex-eau-concentree-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3760263373194.jpg?v=1633428251",
           "price": 92,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "DETAILLE",
+      "slug": "detaille",
+      "count": 14,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/omose-resized-Photoroom.png?v=1795718942",
+      "preview": [
+        {
+          "name": "Detaille Prestige Osmose Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "detaille-prestige-osmose-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/omose-resized-Photoroom.png?v=1795718942",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Detaille Prestige Yachting Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "detaille-prestige-yachting-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/yach-resized-Photoroom.png?v=1795723170",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Detaille Prestige Sheliane Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "detaille-prestige-sheliane-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shee-resized-Photoroom.png?v=1795722806",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Detaille Prestige Miles Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "detaille-prestige-miles-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/miles.png?v=1795714596",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Detaille Prestige Jump Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "detaille-prestige-jump-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jumpp-resized-Photoroom.png?v=1795713221",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Detaille Prestige Escrimeur Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "detaille-prestige-escrimeur-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/esc-resized_1_1_-Photoroom.png?v=1795712703",
+          "price": 288,
           "badge": ""
         }
       ]
@@ -15903,56 +15953,6 @@
       ]
     },
     {
-      "name": "DETAILLE",
-      "slug": "detaille",
-      "count": 13,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/yach-resized-Photoroom.png?v=1795723170",
-      "preview": [
-        {
-          "name": "Detaille Prestige Yachting Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "detaille-prestige-yachting-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/yach-resized-Photoroom.png?v=1795723170",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Detaille Prestige Sheliane Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "detaille-prestige-sheliane-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shee-resized-Photoroom.png?v=1795722806",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Detaille Prestige Miles Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "detaille-prestige-miles-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/miles.png?v=1795714596",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Detaille Prestige Jump Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "detaille-prestige-jump-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jumpp-resized-Photoroom.png?v=1795713221",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Detaille Prestige Escrimeur Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "detaille-prestige-escrimeur-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/esc-resized_1_1_-Photoroom.png?v=1795712703",
-          "price": 288,
-          "badge": ""
-        },
-        {
-          "name": "Detaille Prestige Dolcia Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "detaille-prestige-dolcia-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dolcia-resized-Photoroom.png?v=1795641516",
-          "price": 288,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Aramis",
       "slug": "aramis",
       "count": 13,
@@ -16476,7 +16476,7 @@
           "name": "Parisis Perfumes Lively Intense  EDT  100ml Spray For Men",
           "handle": "parisis-perfumes-lively-intense-edt-100ml-spray-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/livelyy-resized-Photoroom.png?v=1789659012",
-          "price": 49,
+          "price": 50,
           "badge": ""
         },
         {
@@ -18576,7 +18576,7 @@
           "name": "Marc Antoine Barrois Aldebaran Eau De Parfum For Unisex - Floral Perfume 100ml",
           "handle": "marc-antoine-barrois-aldebaran-eau-de-parfum-for-unisex-floral-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alde-resized-Photoroom.png?v=1792755686",
-          "price": 921,
+          "price": 895,
           "badge": ""
         },
         {
@@ -21353,56 +21353,6 @@
       ]
     },
     {
-      "name": "24",
-      "slug": "24",
-      "count": 7,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
-      "preview": [
-        {
-          "name": "Kilian Smoking Hot Eau de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-smoking-hot-eau-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
-          "price": 658,
-          "badge": ""
-        },
-        {
-          "name": "24 Platinum For Unisex EDT 50ml",
-          "handle": "24-platinum-for-unisex-edt-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3760048937092.jpg?v=1741722962",
-          "price": 83,
-          "badge": ""
-        },
-        {
-          "name": "24 PLATINUM FOR MEN EDT 100ML",
-          "handle": "24-platinum-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-platinum-eau-de-toilette-100-ml_1.jpg?v=1633574419",
-          "price": 109,
-          "badge": ""
-        },
-        {
-          "name": "24 ELIXIR RISE OF THE SUPERB FOR  UNISEX  EDP 100ML",
-          "handle": "24-elixir-rise-of-the-superb-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-elixir-rise-of-the-superb-eau-de-parfum-100-ml_1.jpg?v=1624499479",
-          "price": 106,
-          "badge": ""
-        },
-        {
-          "name": "24 ELIXIR NEROLI FOR UNISEX EDP 100ML",
-          "handle": "24-elixir-neroli-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/24-elixir-neroli-eau-de-parfum-100-ml-resized-Photoroom.png?v=1791197477",
-          "price": 104,
-          "badge": ""
-        },
-        {
-          "name": "24 ELIXIR AMBROSIA FOR UNISEX  EDP 100ML",
-          "handle": "24-elixir-ambrosia-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-elixir-ambrosia-eau-de-parfum-100-ml_1.jpg?v=1633428267",
-          "price": 109,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "carven",
       "slug": "carven",
       "count": 7,
@@ -22618,14 +22568,14 @@
         {
           "name": "Kilian Good Girl Gone Bad Scented Body Lotion, For Women 250ml Refill",
           "handle": "kilian-good-girl-gone-bad-scented-body-lotion-for-women-250ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/good-resized-Photoroom_3f15ae4d-1fff-4495-beae-bf0c3a610dd4.png?v=1795780533",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/good-resized-Photoroom_896ff323-0e8c-4ca4-936a-693fddd05a70.png?v=1796749445",
           "price": 306,
           "badge": ""
         },
         {
           "name": "Kilian Angels' Share Scented Body Lotion, For Men And Women 250ml Refill",
           "handle": "kilian-angels-share-scented-body-lotion-for-men-and-women-250ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angel.png?v=1795780327",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ang-resized-Photoroom.png?v=1796748969",
           "price": 306,
           "badge": ""
         },
@@ -23098,6 +23048,56 @@
           "handle": "zirh-ikon-for-men-edt-125ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/zirh_ikon_for_men_edt_125ml..jpg?v=1633348118",
           "price": 79,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "24",
+      "slug": "24",
+      "count": 6,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3760048937092.jpg?v=1741722962",
+      "preview": [
+        {
+          "name": "24 Platinum For Unisex EDT 50ml",
+          "handle": "24-platinum-for-unisex-edt-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3760048937092.jpg?v=1741722962",
+          "price": 83,
+          "badge": ""
+        },
+        {
+          "name": "24 PLATINUM FOR MEN EDT 100ML",
+          "handle": "24-platinum-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-platinum-eau-de-toilette-100-ml_1.jpg?v=1633574419",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "24 ELIXIR RISE OF THE SUPERB FOR  UNISEX  EDP 100ML",
+          "handle": "24-elixir-rise-of-the-superb-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-elixir-rise-of-the-superb-eau-de-parfum-100-ml_1.jpg?v=1624499479",
+          "price": 106,
+          "badge": ""
+        },
+        {
+          "name": "24 ELIXIR NEROLI FOR UNISEX EDP 100ML",
+          "handle": "24-elixir-neroli-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/24-elixir-neroli-eau-de-parfum-100-ml-resized-Photoroom.png?v=1791197477",
+          "price": 104,
+          "badge": ""
+        },
+        {
+          "name": "24 ELIXIR AMBROSIA FOR UNISEX  EDP 100ML",
+          "handle": "24-elixir-ambrosia-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/24-elixir-ambrosia-eau-de-parfum-100-ml_1.jpg?v=1633428267",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "24 PLATINUM (M) EDT 50ML",
+          "handle": "24-platinum-m-edt-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/4c1297217b643f3abf11b76d9fba859221d32561_24_perfume_002.jpg?v=1624454595",
+          "price": 69,
           "badge": ""
         }
       ]
@@ -26393,7 +26393,7 @@
           "name": "Jessica Mcclintock For Women Set EDP 100ml + Perfumed Body Lotion 148ml",
           "handle": "jessica-mcclintock-for-women-set-edp-100ml-perfumed-body-lotion-148ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jess-resized-Photoroom.png?v=1789583590",
-          "price": 130,
+          "price": 148,
           "badge": ""
         },
         {
@@ -29676,7 +29676,7 @@
           "name": "Scentologia Dark Opulence Extrait De Parfum For Unisex - leather Perfume 100ml",
           "handle": "scentologia-dark-opulence-extrait-de-parfum-for-unisex-leather-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dark_opulence_2_1800x1800_b712cc0f-6c68-4b95-807e-127503483e3f-Photoroom.png?v=1793012505",
-          "price": 650,
+          "price": 640,
           "badge": ""
         }
       ]
