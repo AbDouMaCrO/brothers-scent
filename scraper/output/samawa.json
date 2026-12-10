@@ -1,8 +1,32 @@
 {
-  "scraped_at": "2026-12-09T18:16:20.492Z",
+  "scraped_at": "2026-12-10T07:51:06.725Z",
   "source": "https://samawa.ae",
   "count": 25100,
   "products": [
+    {
+      "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
+      "brand": "samawa perfumes ",
+      "category_slug": "homme",
+      "size": "100ml",
+      "price_retail": 300,
+      "price_gros": 132,
+      "stock": 999,
+      "badge": "SALE",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zubair_Sarookh_Perfume_Combo_Pack_EDP_2_x_100ml.jpg?v=1796884734",
+      "active": true,
+      "_handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1",
+      "_sku": "Zubair_Sarookh",
+      "_tags": [
+        "badge_Use Code HALAWALLAH",
+        "EDP",
+        "Fragrance",
+        "Gift set",
+        "Men",
+        "Women"
+      ],
+      "_product_type": "Gift Set",
+      "_url": "https://samawa.ae/products/zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1"
+    },
     {
       "name": "Detaille Prestige Osmose Eau de Parfum, Fragrance For Men And Women 100ml",
       "brand": "DETAILLE",
@@ -463,7 +487,7 @@
       "_sku": "6287036280826",
       "_tags": [
         "100ml",
-        "Branded Perfumes",
+        "Arabic Perfume",
         "Fragrance",
         "Men",
         "Parfum",
@@ -4991,7 +5015,7 @@
     },
     {
       "name": "Kilian Good Girl Gone Bad Scented Body Lotion, For Women 250ml Refill",
-      "brand": "killian",
+      "brand": "Kilian",
       "category_slug": "homme",
       "size": "250ml",
       "price_retail": 306,
@@ -5014,7 +5038,7 @@
     },
     {
       "name": "Kilian Angels' Share Scented Body Lotion, For Men And Women 250ml Refill",
-      "brand": "killian",
+      "brand": "Kilian",
       "category_slug": "homme",
       "size": "250ml",
       "price_retail": 306,
@@ -6491,7 +6515,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-customized-gift-set-3pcs-x-30ml"
     },
     {
@@ -6514,7 +6538,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-gift-set-for-women-3pcs-x-30ml"
     },
     {
@@ -6539,7 +6563,7 @@
         "Samawa Collection",
         "Trending"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-gift-set-for-men-3pcs-x-30ml"
     },
     {
@@ -6585,7 +6609,7 @@
         "Men",
         "Women"
       ],
-      "_product_type": "",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-his-hers-perfume-duo"
     },
     {
@@ -6632,7 +6656,7 @@
         "Men",
         "Women"
       ],
-      "_product_type": "",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-premium-his-hers-duo"
     },
     {
@@ -6703,7 +6727,7 @@
         "Gift set",
         "Men"
       ],
-      "_product_type": "",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/mens-top-3-bestsellers-bundle"
     },
     {
@@ -7558,7 +7582,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-essence-of-dubai-perfume-oil-gift-set-5pcs-x-10ml"
     },
     {
@@ -7583,7 +7607,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-essence-of-dubai-spray-gift-set-5pcs-x-10ml"
     },
     {
@@ -8771,8 +8795,8 @@
       "brand": "Khadlaj",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 82.5,
-      "price_gros": 82.5,
+      "price_retail": 93,
+      "price_gros": 93,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cream-resized-Photoroom.png?v=1794148295",
@@ -10262,8 +10286,8 @@
       "brand": "Rasasi",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 91,
-      "price_gros": 91,
+      "price_retail": 86,
+      "price_gros": 86,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Gold_Digger_For_Men_EDP_100ml_1.png?v=1790949546",
@@ -10334,7 +10358,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 105,
-      "price_gros": 88,
+      "price_gros": 86,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Riiffs_Fareed_For_Men_Eau_De_Parfum_100ml_1.png?v=1791446224",
@@ -10581,7 +10605,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 165,
-      "price_gros": 104,
+      "price_gros": 105,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Nautilus_For_Men_EDP_100ml_1.png?v=1789035706",
@@ -15110,7 +15134,7 @@
       "_sku": "6287036280925",
       "_tags": [
         "100ml",
-        "Branded Perfumes",
+        "Arabic Perfume",
         "Fragrance",
         "Men",
         "unisex",
@@ -21043,7 +21067,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 225,
-      "price_gros": 179,
+      "price_gros": 128,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/French_Avenue_Marmara_Perfume_For_Unisex_EDP_100ml..jpg?v=1787123123",
@@ -30194,8 +30218,8 @@
       "brand": "Lattafa",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 156,
-      "price_gros": 156,
+      "price_retail": 157,
+      "price_gros": 157,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/5-resized-Photoroom.png?v=1787753840",
@@ -31447,8 +31471,8 @@
       "brand": "RiiFFS",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 120,
-      "price_gros": 120,
+      "price_retail": 108,
+      "price_gros": 108,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Riiffs_Momento_Edp_For_Men_And_Women_Sweet_100ml-Photoroom.png?v=1787483971",
@@ -33680,7 +33704,7 @@
       "_sku": "6287036286880",
       "_tags": [
         "150ml",
-        "Branded Perfumes",
+        "Arabic Perfume",
         "EDP",
         "Fragrance",
         "Women"
@@ -33952,7 +33976,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-premium-gift-set-1x120ml-3x10ml-1xatomizer-1"
     },
     {
@@ -42582,8 +42606,8 @@
       "brand": "Dolce & Gabbana",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 211,
-      "price_gros": 211,
+      "price_retail": 210,
+      "price_gros": 210,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Dolce_Gabbana_The_One_Pour_Homme_EDP_100ml-resized-Photoroom_edbf31c9-22d6-4394-aa17-0e61964406e9.png?v=1793023196",
@@ -49506,8 +49530,8 @@
       "brand": "Reef",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 219,
-      "price_gros": 219,
+      "price_retail": 157.63,
+      "price_gros": 157.63,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/33-Photoroom.png?v=1791212145",
@@ -61649,7 +61673,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 223,
-      "price_gros": 117,
+      "price_gros": 116,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Viper_for_Him_EDP_100ml-Photoroom.png?v=1787482466",
@@ -63562,7 +63586,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 135,
-      "price_gros": 72,
+      "price_gros": 73,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vibe-resized-Photoroom.png?v=1787750186",
@@ -73434,7 +73458,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 94,
-      "price_gros": 98,
+      "price_gros": 70.33,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Maison_AlHambra_Delilah_Blanc_Eau_de_Parfum_for_Women_100ml-Photoroom.png?v=1787671555",
@@ -76140,7 +76164,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 154,
-      "price_gros": 102,
+      "price_gros": 100,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Hawas_Pink_By_Rasasi_Perfume_For_Her_EDP_100ml-Photoroom.png?v=1787463362",
@@ -97827,7 +97851,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 135,
-      "price_gros": 117,
+      "price_gros": 128,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Kaaf_By_Ahmed_Al_Maghribi_Perfume_For_Men_And_Women_EDP_100ml_Spy-Photoroom.png?v=1787463966",
@@ -112274,7 +112298,7 @@
         "Samawa Collection",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-discovery-kit-black-regular-items-3ml-x-20-edp"
     },
     {
@@ -112298,7 +112322,7 @@
         "Men",
         "Women"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/amazing-creation-discovery-kit-red-inspirational-3ml-x-20-edp"
     },
     {
@@ -131187,7 +131211,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 221,
-      "price_gros": 112.5,
+      "price_gros": 124,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Fire_for_Him_EDP_100ml-Photoroom.png?v=1787666318",
@@ -205025,7 +205049,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 77,
-      "price_gros": 77,
+      "price_gros": 76,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Ice_For_Him_EDP_100ml.png?v=1787126060",
@@ -228975,7 +228999,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 185,
-      "price_gros": 105,
+      "price_gros": 106,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/musam-resized-Photoroom.png?v=1787743634",
@@ -242975,7 +242999,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 199,
-      "price_gros": 109,
+      "price_gros": 107,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rr-Photoroom.png?v=1787760137",
@@ -249107,7 +249131,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 81,
-      "price_gros": 57,
+      "price_gros": 52,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Maison_AlHambra_Delilah_Pour_Femme_Perfume_For_Women_EDP_100ml-Photoroom.png?v=1787649709",
@@ -274979,32 +275003,6 @@
       "_url": "https://samawa.ae/products/gucci-guilty-eau-pour-homme-perfume-for-men-edt-50ml"
     },
     {
-      "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
-      "brand": "Zubair Sarookh",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 300,
-      "price_gros": 132,
-      "stock": 999,
-      "badge": "SALE",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/Drift_Halawallah-Combo.jpg?v=1660311097",
-      "active": true,
-      "_handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml",
-      "_sku": "Zubair_Sarookh",
-      "_tags": [
-        "100ml",
-        "Arabic Perfume",
-        "autopostr_instagram_54761",
-        "badge_Use Code HALAWALLAH",
-        "EDP",
-        "Fragrance",
-        "Men",
-        "Women"
-      ],
-      "_product_type": "",
-      "_url": "https://samawa.ae/products/zubair-sarookh-perfume-combo-pack-edp-2-x-100ml"
-    },
-    {
       "name": "Mont Blanc Signature Scented Candle 140g",
       "brand": "Mont Blanc",
       "category_slug": "oriental",
@@ -275304,7 +275302,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 150,
-      "price_gros": 60,
+      "price_gros": 75,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Hala-Wallah-Bottle-resized-Photoroom.png?v=1788605604",
@@ -275329,7 +275327,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 150,
-      "price_gros": 60,
+      "price_gros": 75,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Drift_-bottle-resized-Photoroom.png?v=1788281219",
@@ -275975,7 +275973,7 @@
       "category_slug": "homme",
       "size": "110ml",
       "price_retail": 216,
-      "price_gros": 197,
+      "price_gros": 194,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Kenzo_Homme_Perfume_For_Men_EDP_110ml.png?v=1786625374",
@@ -383150,7 +383148,7 @@
       "category_slug": "homme",
       "size": "20ml",
       "price_retail": 49,
-      "price_gros": 31,
+      "price_gros": 27.89,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Afnan_Dehn_al_Oudh_Abiyad_perfume_oil_Attar_for_men_and_women_20ML-Photoroom_93682ba7-ca8a-465a-a73c-3e05ef4523e5.png?v=1788765687",
@@ -388025,8 +388023,8 @@
       "brand": "Yves Saint Laurent",
       "category_slug": "homme",
       "size": "50ml",
-      "price_retail": 352,
-      "price_gros": 352,
+      "price_retail": 351,
+      "price_gros": 351,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/liii-resized-Photoroom.png?v=1790369259",
@@ -414524,7 +414522,7 @@
         "Gift set",
         "Samawa Collection"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/ramadan-eid-gift-set-by-amazing-creation-for-men"
     },
     {
@@ -414548,7 +414546,7 @@
         "Gift set",
         "Samawa Collection"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/ramadan-eid-gift-set-by-amazing-creation-for-women"
     },
     {
@@ -414572,7 +414570,7 @@
         "Gift set",
         "Samawa Collection"
       ],
-      "_product_type": "Fragrance",
+      "_product_type": "Gift Set",
       "_url": "https://samawa.ae/products/ramadan-eid-gift-set-by-amazing-creation-for-unisex"
     },
     {
@@ -423364,7 +423362,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 799,
-      "price_gros": 531.25,
+      "price_gros": 542,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wu-Photoroom.png?v=1790802430",
@@ -555937,8 +555935,8 @@
       "brand": "versace",
       "category_slug": "homme",
       "size": "200ml",
-      "price_retail": 337,
-      "price_gros": 337,
+      "price_retail": 250,
+      "price_gros": 250,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eros-resized_1_-Photoroom.png?v=1789457220",
@@ -562279,7 +562277,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 381,
-      "price_gros": 398,
+      "price_gros": 447,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ysl-la-nuit-de-lhomme-edt-resized-Photoroom.png?v=1788123023",
@@ -571362,7 +571360,7 @@
       "category_slug": "homme",
       "size": "50ml",
       "price_retail": 579,
-      "price_gros": 564,
+      "price_gros": 579,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/CHANEL_ALLURE_SENSUELLE_FOR_WOMEN_EDP_50_ml-Photoroom.png?v=1789456252",
