@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:08:09.163Z",
+  "generated_at": "2026-12-11T16:57:52.415Z",
   "total_brands": 892,
   "brands": [
     {
@@ -12,21 +12,21 @@
           "name": "Amazing Creation Customized Gift Set 3Pcs x 30ml",
           "handle": "amazing-creation-customized-gift-set-3pcs-x-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Customized_gift-set-1_jpg-Photoroom.png?v=1795510396",
-          "price": 95,
+          "price": 76,
           "badge": "SALE"
         },
         {
           "name": "Amazing Creation Women's Bestseller Trio – Luxury Perfume Gift Set (3 × 30ml)",
           "handle": "amazing-creation-gift-set-for-women-3pcs-x-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Women_gift-set-03_jpg-Photoroom.png?v=1795436279",
-          "price": 95,
+          "price": 76,
           "badge": "SALE"
         },
         {
           "name": "Amazing Creation Men's Bestseller Trio – Luxury Perfume Gift Set (3 × 30ml)",
           "handle": "amazing-creation-gift-set-for-men-3pcs-x-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Gift_Set_For_Men_3Pcs_x_30ml.jpg?v=1796362271",
-          "price": 95,
+          "price": 76,
           "badge": "SALE"
         },
         {
@@ -655,7 +655,7 @@
     {
       "name": "Givenchy",
       "slug": "givenchy",
-      "count": 254,
+      "count": 253,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
       "preview": [
         {
@@ -853,6 +853,56 @@
       ]
     },
     {
+      "name": "Armaf",
+      "slug": "armaf",
+      "count": 240,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ARF32122332-Photoroom.png?v=1796996462",
+      "preview": [
+        {
+          "name": "Armaf Club de Nuit Intenso Fuego Eau de Parfum For Men 105ml",
+          "handle": "armaf-club-de-nuit-intenso-fuego-eau-de-parfum-for-men-105ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ARF32122332-Photoroom.png?v=1796996462",
+          "price": 202,
+          "badge": "SALE"
+        },
+        {
+          "name": "Armaf SHK I by Saoud Alkaabi Eau de Parfum, Fragrance For Men And Women 60ml",
+          "handle": "armaf-shk-i-by-saoud-alkaabi-eau-de-parfum-fragrance-for-men-and-women-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shk-resized-Photoroom.png?v=1795282144",
+          "price": 167,
+          "badge": ""
+        },
+        {
+          "name": "Armaf Originals Space Age Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "armaf-originals-space-age-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/space-resized-Photoroom.png?v=1795281219",
+          "price": 123,
+          "badge": ""
+        },
+        {
+          "name": "Armaf Odyssey Soda Pop Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "armaf-odyssey-soda-pop-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/soda-resized-Photoroom.png?v=1795280564",
+          "price": 91,
+          "badge": ""
+        },
+        {
+          "name": "Armaf Odyssey Li'chi Lush Gourmand Fruity Edition Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "armaf-odyssey-lichi-lush-gourmand-fruity-edition-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lichi-resized-Photoroom.png?v=1795280177",
+          "price": 91,
+          "badge": ""
+        },
+        {
+          "name": "Armaf Odyssey French Kiss Limited Edition Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "armaf-odyssey-french-kiss-limited-edition-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/french-resized-Photoroom_0d025423-0bdd-4d59-a45f-50e7d8175463.png?v=1795279712",
+          "price": 91,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Guerlain",
       "slug": "guerlain",
       "count": 239,
@@ -898,56 +948,6 @@
           "handle": "guerlain-la-petite-robe-noire-eau-de-parfum-intense-for-women-floral-fruity-gourmand-perfume-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/robeeee-resized-Photoroom.png?v=1793012077",
           "price": 259,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Armaf",
-      "slug": "armaf",
-      "count": 239,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shk-resized-Photoroom.png?v=1795282144",
-      "preview": [
-        {
-          "name": "Armaf SHK I by Saoud Alkaabi Eau de Parfum, Fragrance For Men And Women 60ml",
-          "handle": "armaf-shk-i-by-saoud-alkaabi-eau-de-parfum-fragrance-for-men-and-women-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shk-resized-Photoroom.png?v=1795282144",
-          "price": 167,
-          "badge": ""
-        },
-        {
-          "name": "Armaf Originals Space Age Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "armaf-originals-space-age-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/space-resized-Photoroom.png?v=1795281219",
-          "price": 123,
-          "badge": ""
-        },
-        {
-          "name": "Armaf Odyssey Soda Pop Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "armaf-odyssey-soda-pop-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/soda-resized-Photoroom.png?v=1795280564",
-          "price": 91,
-          "badge": ""
-        },
-        {
-          "name": "Armaf Odyssey Li'chi Lush Gourmand Fruity Edition Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "armaf-odyssey-lichi-lush-gourmand-fruity-edition-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lichi-resized-Photoroom.png?v=1795280177",
-          "price": 91,
-          "badge": ""
-        },
-        {
-          "name": "Armaf Odyssey French Kiss Limited Edition Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "armaf-odyssey-french-kiss-limited-edition-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/french-resized-Photoroom_0d025423-0bdd-4d59-a45f-50e7d8175463.png?v=1795279712",
-          "price": 91,
-          "badge": ""
-        },
-        {
-          "name": "Armaf Aura Fresh Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "armaf-aura-fresh-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/auraaa-resized-Photoroom.png?v=1795279205",
-          "price": 108,
           "badge": ""
         }
       ]
@@ -1176,8 +1176,8 @@
           "name": "Tom Ford Tobacco Vanille Conditioning Beard Oil, For Men 30ml",
           "handle": "tom-ford-tobacco-vanille-conditioning-beard-oil-for-men-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tom-resized-Photoroom_0146d822-96a3-45d1-bfb2-0b2f6155da92.png?v=1795799591",
-          "price": 278,
-          "badge": ""
+          "price": 249,
+          "badge": "SALE"
         },
         {
           "name": "Tom Ford Soleil Brûlant Shimmering Body Oil, For Men And Women 100ml",
@@ -1412,7 +1412,7 @@
           "name": "Gucci Guilty Pour Homme Gift Set For Men EDP 90ml + Shower Gel 50ml + Deodorant Stick 75ml",
           "handle": "gucci-guilty-pour-homme-gift-set-for-men-edp90ml-shower-gel-50ml-deodorant-stick-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
-          "price": 370,
+          "price": 330,
           "badge": "SALE"
         },
         {
@@ -1712,7 +1712,7 @@
           "name": "Jean Paul Gaultier Le Male Elixir 125ml Parfum + 75ml Shower Gel, Gift Set For Men",
           "handle": "jean-paul-gaultier-le-male-elixir-125ml-parfum-75ml-all-over-shower-gel-gift-set-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jean_Paul_Gaultier_Le_Male_Elixir_125ml_Parfum_75ml_Shower_Gel_Gift_Set_For_Men.png?v=1796103792",
-          "price": 488,
+          "price": 439,
           "badge": "SALE"
         },
         {
@@ -5862,8 +5862,8 @@
           "name": "Alexandre J Gift Set For, Men And Women",
           "handle": "alexandre-j-gift-set-for-men-and-women",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_f3fe9e60-9b37-45f8-8a3d-f33c8427652d.png?v=1794063140",
-          "price": 497,
-          "badge": ""
+          "price": 444,
+          "badge": "SALE"
         },
         {
           "name": "Alexandre J TC Morning Muscs Gift Set For Unisex",
@@ -8862,8 +8862,8 @@
           "name": "2 Piece Gift Set By Signature Edp 100ml+15ml",
           "handle": "2-piece-gift-set-by-signature-edp-100ml-15ml-1",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/santal-removebg-preview-resized-Photoroom.png?v=1788437971",
-          "price": 309,
-          "badge": ""
+          "price": 279,
+          "badge": "SALE"
         },
         {
           "name": "2 Piece GIft Set Signature Edp 100ml+15ml",
@@ -31368,7 +31368,7 @@
           "name": "Hersh Lahab Eau De Parfum For Unisex - Aromatic Perfume 100ml",
           "handle": "hersh-lahab-eau-de-parfum-for-unisex-aromatic-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hersh-resized-Photoroom.png?v=1787740549",
-          "price": 154,
+          "price": 153,
           "badge": "SALE"
         }
       ]
