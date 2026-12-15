@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:11:58.761Z",
-  "total_brands": 892,
+  "generated_at": "2026-12-15T17:01:01.484Z",
+  "total_brands": 891,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -853,6 +853,56 @@
       ]
     },
     {
+      "name": "Lattafa",
+      "slug": "lattafa",
+      "count": 240,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Yara_Elixir_Perfume_For_Women_EDP_100ml.png?v=1797320416",
+      "preview": [
+        {
+          "name": "Lattafa Yara Elixir Perfume For Women EDP 100ml",
+          "handle": "lattafa-yara-elixir-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Yara_Elixir_Perfume_For_Women_EDP_100ml.png?v=1797320416",
+          "price": 101,
+          "badge": "SALE"
+        },
+        {
+          "name": "Lattafa Khamrah Waha Perfume For Unisex EDP 100ml",
+          "handle": "lattafa-khamrah-waha-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Khamrah_Waha_Perfume_For_Unisex_EDP_100ml.png?v=1794386875",
+          "price": 210,
+          "badge": "SALE"
+        },
+        {
+          "name": "Lattafa Art of Nature II Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "lattafa-art-of-nature-ii-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/art-resized-Photoroom_5d27b663-8a19-481f-89d9-1acb02f8699d.png?v=1794168543",
+          "price": 194,
+          "badge": ""
+        },
+        {
+          "name": "Lattafa Habik Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "lattafa-habik-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/habik-resized-Photoroom.png?v=1794168200",
+          "price": 120,
+          "badge": ""
+        },
+        {
+          "name": "Lattafa Asad Elixir, Fragrance For Men 100ml",
+          "handle": "lattafa-asad-elixir-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/asad-resized-Photoroom.png?v=1794167881",
+          "price": 118,
+          "badge": ""
+        },
+        {
+          "name": "Lattafa Najdia Intense Perfumes for Men EDP 100ml",
+          "handle": "lattafa-najdia-intense-perfumes-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Najdia_Intense_Perfumes_for_Men_EDP_100ml_1.1.png?v=1788337594",
+          "price": 49,
+          "badge": "SALE"
+        }
+      ]
+    },
+    {
       "name": "Armaf",
       "slug": "armaf",
       "count": 240,
@@ -862,7 +912,7 @@
           "name": "Armaf Club de Nuit Intenso Fuego Eau de Parfum For Men 105ml",
           "handle": "armaf-club-de-nuit-intenso-fuego-eau-de-parfum-for-men-105ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ARF32122332-Photoroom.png?v=1796996462",
-          "price": 202,
+          "price": 195,
           "badge": "SALE"
         },
         {
@@ -949,56 +999,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/robeeee-resized-Photoroom.png?v=1793012077",
           "price": 259,
           "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Lattafa",
-      "slug": "lattafa",
-      "count": 239,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Khamrah_Waha_Perfume_For_Unisex_EDP_100ml.png?v=1794386875",
-      "preview": [
-        {
-          "name": "Lattafa Khamrah Waha Perfume For Unisex EDP 100ml",
-          "handle": "lattafa-khamrah-waha-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Khamrah_Waha_Perfume_For_Unisex_EDP_100ml.png?v=1794386875",
-          "price": 210,
-          "badge": "SALE"
-        },
-        {
-          "name": "Lattafa Art of Nature II Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "lattafa-art-of-nature-ii-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/art-resized-Photoroom_5d27b663-8a19-481f-89d9-1acb02f8699d.png?v=1794168543",
-          "price": 194,
-          "badge": ""
-        },
-        {
-          "name": "Lattafa Habik Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "lattafa-habik-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/habik-resized-Photoroom.png?v=1794168200",
-          "price": 120,
-          "badge": ""
-        },
-        {
-          "name": "Lattafa Asad Elixir, Fragrance For Men 100ml",
-          "handle": "lattafa-asad-elixir-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/asad-resized-Photoroom.png?v=1794167881",
-          "price": 118,
-          "badge": ""
-        },
-        {
-          "name": "Lattafa Najdia Intense Perfumes for Men EDP 100ml",
-          "handle": "lattafa-najdia-intense-perfumes-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Najdia_Intense_Perfumes_for_Men_EDP_100ml_1.1.png?v=1788337594",
-          "price": 49,
-          "badge": "SALE"
-        },
-        {
-          "name": "Lattafa Maahir Honor For Unisex EDP 100ml",
-          "handle": "lattafa-maahir-honor-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Maahir_Honor.png?v=1786522827",
-          "price": 136,
-          "badge": "SALE"
         }
       ]
     },
@@ -2305,7 +2305,7 @@
     {
       "name": "Byredo Perfume",
       "slug": "byredo-perfume",
-      "count": 138,
+      "count": 137,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ghost-resized-Photoroom.png?v=1793041936",
       "preview": [
         {
@@ -2383,7 +2383,7 @@
           "name": "Victoriaâ€™s Secret Bombshell Wild Flower Body Lotion For Women fruity 250ml",
           "handle": "victoria-s-secret-bombshell-wild-flower-body-lotion-for-women-fruity-250ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Victoria_s_Secret_Bombshell_Wild_Flower_Body_Lotion_For_Women_fruity_250ml-Photoroom.png?v=1791462193",
-          "price": 73,
+          "price": 69,
           "badge": ""
         },
         {
@@ -2440,7 +2440,7 @@
           "name": "Issey Miyake Gift Set For Women",
           "handle": "issey-miyake-gift-set-for-women-1",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/luu-resized-Photoroom.png?v=1795811915",
-          "price": 407,
+          "price": 399,
           "badge": ""
         },
         {
@@ -2619,7 +2619,7 @@
           "name": "Elie Saab Le Parfum Edp For Women Floral 90 ml",
           "handle": "elie-saab-le-parfum-edp-for-women-floral-90-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/elie-saab-elie-saab-eau-de-parfum-spray-420x420-resized-Photoroom.png?v=1792768362",
-          "price": 261,
+          "price": 193.75,
           "badge": ""
         },
         {
@@ -3003,6 +3003,56 @@
       ]
     },
     {
+      "name": "Kilian",
+      "slug": "kilian",
+      "count": 114,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
+      "preview": [
+        {
+          "name": "Kilian Smoking Hot Eau de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-smoking-hot-eau-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
+          "price": 603,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Black Phantom Memento Mori Eau de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-black-phantom-memento-mori-eau-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bll-resized-Photoroom.png?v=1796039522",
+          "price": 714,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Angels' Share Paradis Extrait de Parfum, Fragrance For Men And Women 30ml",
+          "handle": "kilian-angels-share-paradis-extrait-de-parfum-fragrance-for-men-and-women-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angell-resized-Photoroom_401864ce-356f-4dbc-9c12-9afc2e245505.png?v=1796039185",
+          "price": 885,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men And Women By Kilian",
+          "handle": "kilian-gift-set-for-men-and-women-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kill-Photoroom.png?v=1795812926",
+          "price": 640,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Gift Set For Men And Women",
+          "handle": "kilian-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kil-resized-Photoroom.png?v=1795812492",
+          "price": 640,
+          "badge": ""
+        },
+        {
+          "name": "Kilian Good Girl Gone Bad Scented Body Lotion, For Women 250ml Refill",
+          "handle": "kilian-good-girl-gone-bad-scented-body-lotion-for-women-250ml-refill",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Kilian_Good_Girl_Gone_Bad_Scented_Body_Lotion_For_Women_250ml_Refill.png?v=1797322645",
+          "price": 306,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Maison AlHambra",
       "slug": "maison-alhambra",
       "count": 114,
@@ -3148,56 +3198,6 @@
           "handle": "samawa-perfumes-gift-card",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Gift_Card.png?v=1765432873",
           "price": 100,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Kilian",
-      "slug": "kilian",
-      "count": 110,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
-      "preview": [
-        {
-          "name": "Kilian Smoking Hot Eau de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-smoking-hot-eau-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/killl-resized-Photoroom.png?v=1796039958",
-          "price": 658,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Black Phantom Memento Mori Eau de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-black-phantom-memento-mori-eau-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bll-resized-Photoroom.png?v=1796039522",
-          "price": 714,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Angels' Share Paradis Extrait de Parfum, Fragrance For Men And Women 30ml",
-          "handle": "kilian-angels-share-paradis-extrait-de-parfum-fragrance-for-men-and-women-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angell-resized-Photoroom_401864ce-356f-4dbc-9c12-9afc2e245505.png?v=1796039185",
-          "price": 885,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men And Women By Kilian",
-          "handle": "kilian-gift-set-for-men-and-women-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kill-Photoroom.png?v=1795812926",
-          "price": 640,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Good Girl Gone Bad Scented Body Lotion, For Women 250ml Refill",
-          "handle": "kilian-good-girl-gone-bad-scented-body-lotion-for-women-250ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/good-resized-Photoroom_896ff323-0e8c-4ca4-936a-693fddd05a70.png?v=1796749445",
-          "price": 306,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Angels' Share Scented Body Lotion, For Men And Women 250ml Refill",
-          "handle": "kilian-angels-share-scented-body-lotion-for-men-and-women-250ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ang-resized-Photoroom.png?v=1796748969",
-          "price": 306,
           "badge": ""
         }
       ]
@@ -8240,7 +8240,7 @@
           "name": "Ramon Monegal Bravo Eau De Parfum For Unisex - Leather Perfume 50ml",
           "handle": "ramon-monegal-bravo-eau-de-parfum-for-unisex-leather-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BRAVO.png?v=1767805098",
-          "price": 473,
+          "price": 481,
           "badge": ""
         },
         {
@@ -8819,7 +8819,7 @@
           "name": "Arabiyat Prestige Mahid Al Dhahab Extrait De Parfum For Men And Women 60ml",
           "handle": "arabiyat-prestige-mahid-al-dhahab-extrait-de-parfum-for-men-and-women-60ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Arabiyat_Prestige_Mahid_Al_Dhahab_Extrait_De_Parfum_For_Men_And_Women_60ml.png?v=1792589999",
-          "price": 227,
+          "price": 185,
           "badge": ""
         },
         {
@@ -9683,7 +9683,7 @@
           "name": "John Varvatos XX Intense For Men EDP 125ml",
           "handle": "john-varvatos-xx-intense-for-men-edp-125ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/xxxxx-resized_1_-Photoroom.png?v=1790710521",
-          "price": 146,
+          "price": 195,
           "badge": ""
         },
         {
@@ -10026,7 +10026,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 44,
+          "price": 46,
           "badge": "SALE"
         },
         {
@@ -14419,35 +14419,35 @@
           "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In The Futureâ€¦ Eau de Toilette For Men And Women Citrus 100ml",
           "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-the-future-eau-de-toilette-for-men-and-women-citrus-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inthefuture.webp?v=1772551993",
-          "price": 318,
+          "price": 259,
           "badge": ""
         },
         {
           "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In Fifteen Minutes Everybody Will Be Famous Eau de Toilette For Men And Women Citrus 100ml",
           "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-fifteen-minutes-everybody-will-be-famous-eau-de-toilette-for-men-and-women-citrus-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fifteen.jpg?v=1772551767",
-          "price": 318,
+          "price": 259,
           "badge": ""
         },
         {
           "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: If Everybody Is Not A Beauty, Then Nobody Is Eau de Toilette For Men And Women Citrus 100ml",
           "handle": "comme-des-garcons-andy-warhol-s-you-re-in-if-everybody-is-not-a-beauty-then-nobody-is-eau-de-toilette-for-men-and-women-citrus-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/everybody.webp?v=1772551544",
-          "price": 318,
+          "price": 259,
           "badge": ""
         },
         {
           "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: I Never Read, I Just Look At Pictures Eau de Toilette For Men And Women Citrus 100ml",
           "handle": "comme-des-garcons-andy-warhol-s-you-re-in-i-never-read-i-just-look-at-pictures-eau-de-toilette-for-men-and-women-citrus-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/read.webp?v=1772551323",
-          "price": 296,
+          "price": 259,
           "badge": ""
         },
         {
           "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: I Never Fall Apartâ€¦ Eau de Toilette For Men And Women Citrus 100ml",
           "handle": "comme-des-garcons-andy-warhol-s-you-re-in-i-never-fall-apart-eau-de-toilette-for-men-and-women-citrus-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/never-removebg-preview.png?v=1772551049",
-          "price": 318,
+          "price": 259,
           "badge": ""
         }
       ]
@@ -16833,7 +16833,7 @@
           "name": "Reef 29 Parfum For Unisex-Amber Floral Perfume 100ml",
           "handle": "reef-29-parfum-for-unisex-amber-floral-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shopping-Photoroom.png?v=1785781151",
-          "price": 196,
+          "price": 202,
           "badge": ""
         },
         {
@@ -19112,7 +19112,7 @@
           "name": "Sean John Unforgivable Perfume For Men EDT 125ml",
           "handle": "sean-john-unforgivable-perfume-for-men-edt-125ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/SeanJohnUnforgivable_M_Edt125Ml-resized-Photoroom.png?v=1789812390",
-          "price": 146,
+          "price": 143,
           "badge": "SALE"
         },
         {
@@ -24212,7 +24212,7 @@
           "name": "Rave Now White Perfume For Unisex EDP 100ml",
           "handle": "rave-now-white-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rave_Now_White_Perfume_For_Unisex_EDP_100ml-Photoroom.png?v=1788581830",
-          "price": 59,
+          "price": 52,
           "badge": "SALE"
         },
         {
@@ -25897,42 +25897,6 @@
           "handle": "latelier-parfum-opus-1-exquise-tentation-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/opus-resized-Photoroom.png?v=1796041507",
           "price": 418,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "killian",
-      "slug": "killian",
-      "count": 4,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kil-resized-Photoroom.png?v=1795812492",
-      "preview": [
-        {
-          "name": "Kilian Gift Set For Men And Women",
-          "handle": "kilian-gift-set-for-men-and-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kil-resized-Photoroom.png?v=1795812492",
-          "price": 640,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Paris Gift Set For Men And Women",
-          "handle": "kilian-paris-gift-set-for-men-and-women-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/old-removebg.png?v=1784795067",
-          "price": 1048,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Paris Love Don't Be Shy Eau de Parfum For Women Floral 100ml",
-          "handle": "kilian-paris-love-dont-be-shy-eau-de-parfum-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kil.png?v=1783499037",
-          "price": 1401,
-          "badge": ""
-        },
-        {
-          "name": "Kilian Old Fashioned Eau De Parfum For Unisex - Oriental Fougere Perfume 100ml",
-          "handle": "kilian-old-fashioned-eau-de-parfum-for-unisex-oriental-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/old-resized-Photoroom_1ff16776-2e15-439c-84d2-2f6c00fc42f3.png?v=1792838461",
-          "price": 1223,
           "badge": ""
         }
       ]
@@ -28913,7 +28877,7 @@
           "name": "The Arabian Attars Beauty in Black Oud Green Edp 75ml",
           "handle": "the-arabian-attars-beauty-in-black-oud-green-edp-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/s-l400afh_1-resized-Photoroom.png?v=1789384432",
-          "price": 90,
+          "price": 93,
           "badge": ""
         },
         {
