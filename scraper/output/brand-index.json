@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:56:15.422Z",
+  "generated_at": "2026-12-16T18:43:48.584Z",
   "total_brands": 891,
   "brands": [
     {
@@ -455,7 +455,7 @@
     {
       "name": "Chanel",
       "slug": "chanel",
-      "count": 325,
+      "count": 324,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/chanel-resized-Photoroom_a6750f09-db86-44db-a205-f2023e083a2d.png?v=1795903936",
       "preview": [
         {
@@ -1205,7 +1205,7 @@
     {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
-      "count": 203,
+      "count": 202,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boss-resized-Photoroom_49519ec5-32ea-46d1-919a-b694afd475e5.png?v=1795971615",
       "preview": [
         {
@@ -2305,7 +2305,7 @@
     {
       "name": "Byredo Perfume",
       "slug": "byredo-perfume",
-      "count": 137,
+      "count": 135,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ghost-resized-Photoroom.png?v=1793041936",
       "preview": [
         {
@@ -8033,7 +8033,7 @@
           "name": "Dolce Melodia By Sospiro Perfume For Men And Women 100ml",
           "handle": "dolce-melodia-by-sospiro-perfume-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dolce_bc026a26-7c42-4a7c-a491-6c73cc75aa6f-resized-Photoroom.png?v=1788131812",
-          "price": 668,
+          "price": 647,
           "badge": "SALE"
         },
         {
@@ -10026,7 +10026,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 46,
+          "price": 47,
           "badge": "SALE"
         },
         {
@@ -14853,6 +14853,56 @@
       ]
     },
     {
+      "name": "Ahmed Al Maghribi",
+      "slug": "ahmed-al-maghribi",
+      "count": 15,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
+      "preview": [
+        {
+          "name": "Ahmed Al Maghribi La Rosee Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-la-rosee-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
+          "price": 143,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Garnet Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-garnet-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/garnet-resized-Photoroom.png?v=1797417955",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Ctrine Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-ctrine-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ctrinee-resized-Photoroom.png?v=1797415808",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Kaaf Pink Extrait De Parfum For Unisex-Floral Fruity Perfume 100ml",
+          "handle": "ahmed-al-maghribi-kaaf-pink-extrait-de-parfum-for-unisex-floral-fruity-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/IMG-1796-Photoroom.png?v=1785077698",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
+          "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
+          "price": 111,
+          "badge": "SALE"
+        },
+        {
+          "name": "Ahmed Al Maghribi Rawdha Eau De Parfum For Unisex- Oriental Woody Perfume 50ml",
+          "handle": "ahmed-al-maghribi-rawdha-eau-de-parfum-for-unisex-oriental-woody-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rawdha-by-ahmed-Photoroom.png?v=1784964678",
+          "price": 216,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Giardini di Toscana",
       "slug": "giardini-di-toscana",
       "count": 15,
@@ -16848,56 +16898,6 @@
           "handle": "reef-lady-reef-eau-de-parfum-for-women-floral-150ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Reef_Lady_Reef_Eau_de_Parfum_For_Women_Floral_150ml-Photoroom.png?v=1790530890",
           "price": 229,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Ahmed Al Maghribi",
-      "slug": "ahmed-al-maghribi",
-      "count": 12,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/IMG-1796-Photoroom.png?v=1785077698",
-      "preview": [
-        {
-          "name": "Ahmed Al Maghribi Kaaf Pink Extrait De Parfum For Unisex-Floral Fruity Perfume 100ml",
-          "handle": "ahmed-al-maghribi-kaaf-pink-extrait-de-parfum-for-unisex-floral-fruity-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/IMG-1796-Photoroom.png?v=1785077698",
-          "price": 135,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
-          "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
-          "price": 111,
-          "badge": "SALE"
-        },
-        {
-          "name": "Ahmed Al Maghribi Rawdha Eau De Parfum For Unisex- Oriental Woody Perfume 50ml",
-          "handle": "ahmed-al-maghribi-rawdha-eau-de-parfum-for-unisex-oriental-woody-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rawdha-by-ahmed-Photoroom.png?v=1784964678",
-          "price": 216,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Summer Oud Eau De Parfum For Unisex -Oriental Woody Perfume 60ml",
-          "handle": "ahmed-al-maghribi-summer-oud-eau-de-parfum-for-unisex-oriental-woody-perfume-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Maghribi_Summer_Oud_Eau_De_Parfum_For_Unisex_-Oriental_Woody_Perfume_60ml-Photoroom.png?v=1789798360",
-          "price": 185,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Ignite Rose Eau De Parfum For Unisex - Aromatic Fougere Perfume 60ml",
-          "handle": "ahmed-al-maghribi-ignite-rose-eau-de-parfum-for-unisex-aromatic-fougere-perfume-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Maghribi_Ignite_Rose_Eau_De_Parfum_For_Unisex_-_Aromatic_Fougere_Perfume_60ml-Photoroom.png?v=1790309298",
-          "price": 185,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Matcha Edp For Men And Women Fresh 100ml",
-          "handle": "ahmed-al-maghribi-matcha-edp-for-men-and-women-fresh-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/AhmedAlMaghribiMatchaEdpForMenAndWomenFresh100ml-Photoroom.png?v=1789460532",
-          "price": 109,
           "badge": ""
         }
       ]
@@ -21203,56 +21203,6 @@
       ]
     },
     {
-      "name": "Beyonce",
-      "slug": "beyonce",
-      "count": 8,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-nyc-pour-femme-eau-de-parfum-100ml.jpg?v=1633533656",
-      "preview": [
-        {
-          "name": "Beyonce Pulse Nyc for Women  Edp 100ml",
-          "handle": "beyonce-pulse-nyc-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-nyc-pour-femme-eau-de-parfum-100ml.jpg?v=1633533656",
-          "price": 64,
-          "badge": ""
-        },
-        {
-          "name": "Beyonce Midnight Heat Perfume For Women, EDP, 100ML",
-          "handle": "beyonce-midnight-heat-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3607340605154.jpg?v=1624490995",
-          "price": 64,
-          "badge": ""
-        },
-        {
-          "name": "BEYONCE PULSE SPARKLING BODY MIST  125ml",
-          "handle": "beyonce-pulse-sparkling-body-mist-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/d12dfc4a-6806-4451-a19b-cd68dbeb9b52_1.3ebd906c82c71c9ffbaf91aa0b21b233.jpg?v=1624485935",
-          "price": 41,
-          "badge": ""
-        },
-        {
-          "name": "BEYONCE HEAT EDP 15ML+ RISE EDP 30ML+ HEAT RUSH EDT 15ML SET",
-          "handle": "beyonce-heat-edp-15ml-rise-edp-30ml-heat-rush-edt-15ml-set",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-heat-edp-15ml-rise-edp-30ml-heat-rush-edt-15ml-set.jpg?v=1624458467",
-          "price": 81,
-          "badge": ""
-        },
-        {
-          "name": "BEYONCE PULSE FOR WOMEN DEODORANT 75ML",
-          "handle": "beyonce-pulse-for-women-deodorant-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-deodorant-75ml.jpg?v=1624456693",
-          "price": 42,
-          "badge": ""
-        },
-        {
-          "name": "BEYONCE PULSE FOR WOMEN EDP 100 ml",
-          "handle": "beyonce-pulse-for-women-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3607344971385.jpg?v=1624424752",
-          "price": 64,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Lamuse",
       "slug": "lamuse",
       "count": 8,
@@ -22349,6 +22299,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/zippo-fragrances-stardust-75ml-resized-Photoroom.png?v=1791648626",
           "price": 64,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Beyonce",
+      "slug": "beyonce",
+      "count": 7,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-nyc-pour-femme-eau-de-parfum-100ml.jpg?v=1633533656",
+      "preview": [
+        {
+          "name": "Beyonce Pulse Nyc for Women  Edp 100ml",
+          "handle": "beyonce-pulse-nyc-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-nyc-pour-femme-eau-de-parfum-100ml.jpg?v=1633533656",
+          "price": 64,
+          "badge": ""
+        },
+        {
+          "name": "Beyonce Midnight Heat Perfume For Women, EDP, 100ML",
+          "handle": "beyonce-midnight-heat-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3607340605154.jpg?v=1624490995",
+          "price": 64,
+          "badge": ""
+        },
+        {
+          "name": "BEYONCE PULSE SPARKLING BODY MIST  125ml",
+          "handle": "beyonce-pulse-sparkling-body-mist-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/d12dfc4a-6806-4451-a19b-cd68dbeb9b52_1.3ebd906c82c71c9ffbaf91aa0b21b233.jpg?v=1624485935",
+          "price": 41,
+          "badge": ""
+        },
+        {
+          "name": "BEYONCE HEAT EDP 15ML+ RISE EDP 30ML+ HEAT RUSH EDT 15ML SET",
+          "handle": "beyonce-heat-edp-15ml-rise-edp-30ml-heat-rush-edt-15ml-set",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-heat-edp-15ml-rise-edp-30ml-heat-rush-edt-15ml-set.jpg?v=1624458467",
+          "price": 81,
+          "badge": ""
+        },
+        {
+          "name": "BEYONCE PULSE FOR WOMEN DEODORANT 75ML",
+          "handle": "beyonce-pulse-for-women-deodorant-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/beyonce-pulse-deodorant-75ml.jpg?v=1624456693",
+          "price": 42,
+          "badge": ""
+        },
+        {
+          "name": "BEYONCE PULSE FOR WOMEN EDP 100 ml",
+          "handle": "beyonce-pulse-for-women-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3607344971385.jpg?v=1624424752",
+          "price": 64,
+          "badge": ""
         }
       ]
     },
@@ -24212,7 +24212,7 @@
           "name": "Rave Now White Perfume For Unisex EDP 100ml",
           "handle": "rave-now-white-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rave_Now_White_Perfume_For_Unisex_EDP_100ml-Photoroom.png?v=1788581830",
-          "price": 52,
+          "price": 58,
           "badge": "SALE"
         },
         {
@@ -25861,6 +25861,42 @@
           "handle": "starck-peau-dailleurs-for-men-women-edp-90-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l300_4.jpg?v=1624434505",
           "price": 408,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Amaran",
+      "slug": "amaran",
+      "count": 4,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rush-resized-Photoroom_bbf7844b-915a-4e7e-ac5e-e416cd0f6464.png?v=1797439329",
+      "preview": [
+        {
+          "name": "Amaran Sugar Rush It's Bliss Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "amaran-sugar-rush-its-bliss-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rush-resized-Photoroom_bbf7844b-915a-4e7e-ac5e-e416cd0f6464.png?v=1797439329",
+          "price": 91,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Gelato Very Berry Strawberry Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "amaran-gelato-very-berry-strawberry-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gelato-resized-Photoroom.png?v=1797438401",
+          "price": 84,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Kafu Eau De Parfum For Men - Woody Spicy Perfume 100ml",
+          "handle": "amaran-kafu-eau-de-parfum-for-men-woody-spicy-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amaran_Kafu_Eau_De_Parfum_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1787640536",
+          "price": 108,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Oxana Black Perfume For Women EDP 100ml",
+          "handle": "amaran-oxana-black-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AmaranOxanaBlackWEdp100mlSpy.jpg?v=1676204922",
+          "price": 78,
           "badge": ""
         }
       ]
@@ -29554,28 +29590,6 @@
           "handle": "halloween-blossom-edt-100ml-for-women",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/30AAAjesus_del_pozo_halloween_blossom_w_edt_100ml.jpg?v=1713274066",
           "price": 143,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Amaran",
-      "slug": "amaran",
-      "count": 2,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amaran_Kafu_Eau_De_Parfum_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1787640536",
-      "preview": [
-        {
-          "name": "Amaran Kafu Eau De Parfum For Men - Woody Spicy Perfume 100ml",
-          "handle": "amaran-kafu-eau-de-parfum-for-men-woody-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amaran_Kafu_Eau_De_Parfum_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1787640536",
-          "price": 108,
-          "badge": ""
-        },
-        {
-          "name": "Amaran Oxana Black Perfume For Women EDP 100ml",
-          "handle": "amaran-oxana-black-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AmaranOxanaBlackWEdp100mlSpy.jpg?v=1676204922",
-          "price": 78,
           "badge": ""
         }
       ]
