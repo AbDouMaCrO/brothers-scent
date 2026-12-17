@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:56:40.535Z",
-  "total_brands": 891,
+  "generated_at": "2026-12-17T14:02:37.607Z",
+  "total_brands": 890,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -155,9 +155,16 @@
     {
       "name": "Dolce & Gabbana",
       "slug": "dolce-gabbana",
-      "count": 361,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/q-Photoroom.png?v=1795807744",
+      "count": 362,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kinggg-resized-Photoroom.png?v=1792745731",
       "preview": [
+        {
+          "name": "King By Dolce & Gabbana Perfume For Men Edp 100 ml",
+          "handle": "king-by-dolce-gabbana-perfume-for-men-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kinggg-resized-Photoroom.png?v=1792745731",
+          "price": 269,
+          "badge": ""
+        },
         {
           "name": "Dolce And Gabbana Gift Set For Women",
           "handle": "dolce-and-gabbana-gift-set-for-women",
@@ -191,13 +198,6 @@
           "handle": "dolce-and-gabbana-gift-set-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/k-Photoroom.png?v=1795806142",
           "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Dolce & Gabbana Velvet Passion Oud Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "dolce-gabbana-velvet-passion-oud-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/velvet-resized-Photoroom_89972e87-c6ab-43f8-a34e-6979d5ca0f0a.png?v=1795725146",
-          "price": 1084,
           "badge": ""
         }
       ]
@@ -7453,56 +7453,6 @@
       ]
     },
     {
-      "name": "Van Cleef & Arpels",
-      "slug": "van-cleef-arpels",
-      "count": 35,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-resized-Photoroom_b88f5a8a-ae53-485a-a391-034d1860e2e3.png?v=1796070577",
-      "preview": [
-        {
-          "name": "Van Cleef & Arpels Collection Extraordinaire Fleur de Nuit Eau de Parfum, Fragrance For Women 75ml",
-          "handle": "van-cleef-arpels-collection-extraordinaire-fleur-de-nuit-eau-de-parfum-fragrance-for-women-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-resized-Photoroom_b88f5a8a-ae53-485a-a391-034d1860e2e3.png?v=1796070577",
-          "price": 678,
-          "badge": ""
-        },
-        {
-          "name": "Van Cleef And Arpels Collection Extraordinaire Ambre ImpÃ©rial Le Parfum, Oriental For Men And Women 75ml",
-          "handle": "van-cleef-and-arpels-collection-extraordinaire-ambre-imperial-le-parfum-for-men-and-women-amber-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-removebg-preview.png?v=1784839572",
-          "price": 704,
-          "badge": ""
-        },
-        {
-          "name": "Van Cleef & Arpels Coll Extraordinaire Moonlight Patchouli Le Parfum For Unisex - Woody Chypre Perfume 75ml",
-          "handle": "van-cleef-arpels-coll-extraordinaire-moonlight-patchouli-le-parfum-for-unisex-woody-chypre-perfume-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cle-Photoroom.png?v=1793039084",
-          "price": 678,
-          "badge": ""
-        },
-        {
-          "name": "Van Cleef & Arpels Coll Extraordinaire Musc De Soie Perfume For Unisex EDP 75ml",
-          "handle": "van-cleef-arpels-coll-extraordinaire-musc-de-soie-perfume-for-unisex-edp-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cl-resized_2_-Photoroom.png?v=1791269869",
-          "price": 603,
-          "badge": ""
-        },
-        {
-          "name": "Van Cleef & Arpels Coll Extraordinaire Precious Oud For Women Mini EDP 7.5ml",
-          "handle": "van-cleef-arpels-coll-extraordinaire-precious-oud-for-women-mini-edp-7-5ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460136693_3429a5d3-6036-40b2-9365-d8f8b6dd49ad.jpg?v=1736403912",
-          "price": 44,
-          "badge": ""
-        },
-        {
-          "name": "Van Cleef & Arpels Coll Extraordinaire Bois D'Amande For Unisex Mini EDP 7.5ml",
-          "handle": "van-cleef-arpels-coll-extraordinaire-bois-damande-for-unisex-mini-edp-7-5ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-Photoroom_255fbd11-d8b2-42b2-aea3-8e7021b67df1.png?v=1791305753",
-          "price": 40,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Britney Spears",
       "slug": "britney-spears",
       "count": 35,
@@ -7798,6 +7748,56 @@
           "handle": "reebok-inspire-your-mind-gift-set-for-women-1",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/ReebokInspireYourMind2PcsW_50mlEDT_250mlHair_BodyShowerGel_Set.jpg?v=1664432658",
           "price": 47,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Van Cleef & Arpels",
+      "slug": "van-cleef-arpels",
+      "count": 34,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-resized-Photoroom_b88f5a8a-ae53-485a-a391-034d1860e2e3.png?v=1796070577",
+      "preview": [
+        {
+          "name": "Van Cleef & Arpels Collection Extraordinaire Fleur de Nuit Eau de Parfum, Fragrance For Women 75ml",
+          "handle": "van-cleef-arpels-collection-extraordinaire-fleur-de-nuit-eau-de-parfum-fragrance-for-women-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-resized-Photoroom_b88f5a8a-ae53-485a-a391-034d1860e2e3.png?v=1796070577",
+          "price": 678,
+          "badge": ""
+        },
+        {
+          "name": "Van Cleef And Arpels Collection Extraordinaire Ambre ImpÃ©rial Le Parfum, Oriental For Men And Women 75ml",
+          "handle": "van-cleef-and-arpels-collection-extraordinaire-ambre-imperial-le-parfum-for-men-and-women-amber-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-removebg-preview.png?v=1784839572",
+          "price": 704,
+          "badge": ""
+        },
+        {
+          "name": "Van Cleef & Arpels Coll Extraordinaire Moonlight Patchouli Le Parfum For Unisex - Woody Chypre Perfume 75ml",
+          "handle": "van-cleef-arpels-coll-extraordinaire-moonlight-patchouli-le-parfum-for-unisex-woody-chypre-perfume-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cle-Photoroom.png?v=1793039084",
+          "price": 678,
+          "badge": ""
+        },
+        {
+          "name": "Van Cleef & Arpels Coll Extraordinaire Musc De Soie Perfume For Unisex EDP 75ml",
+          "handle": "van-cleef-arpels-coll-extraordinaire-musc-de-soie-perfume-for-unisex-edp-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cl-resized_2_-Photoroom.png?v=1791269869",
+          "price": 603,
+          "badge": ""
+        },
+        {
+          "name": "Van Cleef & Arpels Coll Extraordinaire Precious Oud For Women Mini EDP 7.5ml",
+          "handle": "van-cleef-arpels-coll-extraordinaire-precious-oud-for-women-mini-edp-7-5ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460136693_3429a5d3-6036-40b2-9365-d8f8b6dd49ad.jpg?v=1736403912",
+          "price": 44,
+          "badge": ""
+        },
+        {
+          "name": "Van Cleef & Arpels Coll Extraordinaire Bois D'Amande For Unisex Mini EDP 7.5ml",
+          "handle": "van-cleef-arpels-coll-extraordinaire-bois-damande-for-unisex-mini-edp-7-5ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/van-Photoroom_255fbd11-d8b2-42b2-aea3-8e7021b67df1.png?v=1791305753",
+          "price": 40,
           "badge": ""
         }
       ]
@@ -10026,7 +10026,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 46,
+          "price": 47,
           "badge": "SALE"
         },
         {
@@ -24103,6 +24103,49 @@
       ]
     },
     {
+      "name": "Amaran",
+      "slug": "amaran",
+      "count": 5,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/taraf-resized-Photoroom.png?v=1797512053",
+      "preview": [
+        {
+          "name": "Amaran Taraf Rouge Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "amaran-taraf-rouge-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/taraf-resized-Photoroom.png?v=1797512053",
+          "price": 108,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Sugar Rush It's Bliss Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "amaran-sugar-rush-its-bliss-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rush-resized-Photoroom_bbf7844b-915a-4e7e-ac5e-e416cd0f6464.png?v=1797439329",
+          "price": 91,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Gelato Very Berry Strawberry Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "amaran-gelato-very-berry-strawberry-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gelato-resized-Photoroom.png?v=1797438401",
+          "price": 84,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Kafu Eau De Parfum For Men - Woody Spicy Perfume 100ml",
+          "handle": "amaran-kafu-eau-de-parfum-for-men-woody-spicy-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amaran_Kafu_Eau_De_Parfum_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1787640536",
+          "price": 108,
+          "badge": ""
+        },
+        {
+          "name": "Amaran Oxana Black Perfume For Women EDP 100ml",
+          "handle": "amaran-oxana-black-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AmaranOxanaBlackWEdp100mlSpy.jpg?v=1676204922",
+          "price": 78,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "CAVE",
       "slug": "cave",
       "count": 5,
@@ -25861,42 +25904,6 @@
           "handle": "starck-peau-dailleurs-for-men-women-edp-90-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l300_4.jpg?v=1624434505",
           "price": 408,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Amaran",
-      "slug": "amaran",
-      "count": 4,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rush-resized-Photoroom_bbf7844b-915a-4e7e-ac5e-e416cd0f6464.png?v=1797439329",
-      "preview": [
-        {
-          "name": "Amaran Sugar Rush It's Bliss Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "amaran-sugar-rush-its-bliss-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rush-resized-Photoroom_bbf7844b-915a-4e7e-ac5e-e416cd0f6464.png?v=1797439329",
-          "price": 91,
-          "badge": ""
-        },
-        {
-          "name": "Amaran Gelato Very Berry Strawberry Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "amaran-gelato-very-berry-strawberry-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gelato-resized-Photoroom.png?v=1797438401",
-          "price": 84,
-          "badge": ""
-        },
-        {
-          "name": "Amaran Kafu Eau De Parfum For Men - Woody Spicy Perfume 100ml",
-          "handle": "amaran-kafu-eau-de-parfum-for-men-woody-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amaran_Kafu_Eau_De_Parfum_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1787640536",
-          "price": 108,
-          "badge": ""
-        },
-        {
-          "name": "Amaran Oxana Black Perfume For Women EDP 100ml",
-          "handle": "amaran-oxana-black-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AmaranOxanaBlackWEdp100mlSpy.jpg?v=1676204922",
-          "price": 78,
           "badge": ""
         }
       ]
@@ -33837,21 +33844,6 @@
           "handle": "brown-orchid-for-men-edp-80-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l640.png?v=1624405103",
           "price": 31,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Gilda",
-      "slug": "gilda",
-      "count": 1,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gilda-Photoroom.png?v=1789224060",
-      "preview": [
-        {
-          "name": "Gilda Parfums  for Women Edp 100Ml",
-          "handle": "gilda-parfums-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gilda-Photoroom.png?v=1789224060",
-          "price": 60,
           "badge": ""
         }
       ]
