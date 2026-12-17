@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:02:37.607Z",
-  "total_brands": 890,
+  "generated_at": "2026-12-17T18:58:13.459Z",
+  "total_brands": 892,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -305,7 +305,7 @@
     {
       "name": "Christian Dior",
       "slug": "christian-dior",
-      "count": 340,
+      "count": 339,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/suaa-resized-Photoroom.png?v=1787445790",
       "preview": [
         {
@@ -433,7 +433,7 @@
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
-          "price": 385,
+          "price": 404,
           "badge": "SALE"
         },
         {
@@ -1205,7 +1205,7 @@
     {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
-      "count": 202,
+      "count": 201,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boss-resized-Photoroom_49519ec5-32ea-46d1-919a-b694afd475e5.png?v=1795971615",
       "preview": [
         {
@@ -2305,7 +2305,7 @@
     {
       "name": "Byredo Perfume",
       "slug": "byredo-perfume",
-      "count": 135,
+      "count": 134,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ghost-resized-Photoroom.png?v=1793041936",
       "preview": [
         {
@@ -5403,56 +5403,6 @@
       ]
     },
     {
-      "name": "Abercrombie & Fitch",
-      "slug": "abercrombie-fitch",
-      "count": 55,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mp-937311-fierce-eau-de-cologne-spray-for-men-6-7-oz-200-ml-m.jpg?v=1766597388",
-      "preview": [
-        {
-          "name": "Abercrombie & Fitch Fierce Eau De Cologne For Men - Woody Aromatic Perfume 200ml",
-          "handle": "abercrombie-fitch-fierce-eau-de-cologne-for-men-woody-aromatic-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mp-937311-fierce-eau-de-cologne-spray-for-men-6-7-oz-200-ml-m.jpg?v=1766597388",
-          "price": 349,
-          "badge": ""
-        },
-        {
-          "name": "Abercrombie & Fitch Away Weekend Man Eau De Toilette For Men - Aromatic Fougere Perfume 30ml",
-          "handle": "abercrombie-fitch-away-weekend-man-eau-de-toilette-for-men-aromatic-fougere-perfume-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fitchhhh-resized-Photoroom.png?v=1793007338",
-          "price": 69,
-          "badge": ""
-        },
-        {
-          "name": "Abercrombie & Fitch Away Man Eau De Toilette For Men - Woody Aromatic Perfume 50ml",
-          "handle": "abercrombie-fitch-away-man-eau-de-toilette-for-men-woody-aromatic-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/s-l1600_c16439fd-e3df-4279-8560-d67027e660db.webp?v=1766596008",
-          "price": 87,
-          "badge": ""
-        },
-        {
-          "name": "Abercrombie & Fitch Authentic Woman Eau De Parfum For Women - Floral Woody Musk Perfume 50ml",
-          "handle": "abercrombie-fitch-authentic-woman-eau-de-parfum-for-women-floral-woody-musk-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/c00857t15166524o_-1.webp?v=1766595378",
-          "price": 93,
-          "badge": ""
-        },
-        {
-          "name": "Abercrombie & Fitch Authentic Self Man Eau De Toilette For Men - FougÃ¨reâ€‘Amber Perfume 30ml",
-          "handle": "abercrombie-fitch-authentic-self-man-eau-de-toilette-for-men-fougere-amber-perfume-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/85715168115_1920x1920_59b1e788-cd0f-47d5-b687-209e105ead26.jpg?v=1766594765",
-          "price": 69,
-          "badge": ""
-        },
-        {
-          "name": "Abercrombie & Fitch Authentic Moment Man Eau De Parfum For Men - Woodyâ€‘Amber Perfume 50ml",
-          "handle": "abercrombie-fitch-authentic-moment-man-eau-de-parfum-for-men-woody-amber-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/85715169518_1-1683723040.jpg?v=1766594243",
-          "price": 93,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "NARS",
       "slug": "nars",
       "count": 55,
@@ -5498,6 +5448,56 @@
           "handle": "nars-sycorax-1933-for-women-dual-intensity-eyeshadow-1-5-g",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/8884512_fpx.jpg?v=1624545776",
           "price": 35,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Abercrombie & Fitch",
+      "slug": "abercrombie-fitch",
+      "count": 54,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mp-937311-fierce-eau-de-cologne-spray-for-men-6-7-oz-200-ml-m.jpg?v=1766597388",
+      "preview": [
+        {
+          "name": "Abercrombie & Fitch Fierce Eau De Cologne For Men - Woody Aromatic Perfume 200ml",
+          "handle": "abercrombie-fitch-fierce-eau-de-cologne-for-men-woody-aromatic-perfume-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mp-937311-fierce-eau-de-cologne-spray-for-men-6-7-oz-200-ml-m.jpg?v=1766597388",
+          "price": 349,
+          "badge": ""
+        },
+        {
+          "name": "Abercrombie & Fitch Away Weekend Man Eau De Toilette For Men - Aromatic Fougere Perfume 30ml",
+          "handle": "abercrombie-fitch-away-weekend-man-eau-de-toilette-for-men-aromatic-fougere-perfume-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fitchhhh-resized-Photoroom.png?v=1793007338",
+          "price": 69,
+          "badge": ""
+        },
+        {
+          "name": "Abercrombie & Fitch Away Man Eau De Toilette For Men - Woody Aromatic Perfume 50ml",
+          "handle": "abercrombie-fitch-away-man-eau-de-toilette-for-men-woody-aromatic-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/s-l1600_c16439fd-e3df-4279-8560-d67027e660db.webp?v=1766596008",
+          "price": 87,
+          "badge": ""
+        },
+        {
+          "name": "Abercrombie & Fitch Authentic Woman Eau De Parfum For Women - Floral Woody Musk Perfume 50ml",
+          "handle": "abercrombie-fitch-authentic-woman-eau-de-parfum-for-women-floral-woody-musk-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/c00857t15166524o_-1.webp?v=1766595378",
+          "price": 93,
+          "badge": ""
+        },
+        {
+          "name": "Abercrombie & Fitch Authentic Self Man Eau De Toilette For Men - FougÃ¨reâ€‘Amber Perfume 30ml",
+          "handle": "abercrombie-fitch-authentic-self-man-eau-de-toilette-for-men-fougere-amber-perfume-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/85715168115_1920x1920_59b1e788-cd0f-47d5-b687-209e105ead26.jpg?v=1766594765",
+          "price": 69,
+          "badge": ""
+        },
+        {
+          "name": "Abercrombie & Fitch Authentic Moment Man Eau De Parfum For Men - Woodyâ€‘Amber Perfume 50ml",
+          "handle": "abercrombie-fitch-authentic-moment-man-eau-de-parfum-for-men-woody-amber-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/85715169518_1-1683723040.jpg?v=1766594243",
+          "price": 93,
           "badge": ""
         }
       ]
@@ -10026,7 +10026,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 47,
+          "price": 46,
           "badge": "SALE"
         },
         {
@@ -29422,6 +29422,50 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/sahwat-jawad.jpg?v=1624408874",
           "price": 17,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Caneza",
+      "slug": "caneza",
+      "count": 2,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
+      "preview": [
+        {
+          "name": "Canéza Iconic Sultan Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "caneza-iconic-sultan-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
+          "price": 118,
+          "badge": ""
+        },
+        {
+          "name": "Caneza Iconic Mortal Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "caneza-iconic-mortal-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/can-resized-Photoroom_47bca2b8-f73d-45b9-a3fd-6439e27c40ac.png?v=1797532376",
+          "price": 118,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "de leon",
+      "slug": "de-leon",
+      "count": 2,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/noirr-resized-Photoroom_10484d31-3b91-4b36-a929-d3b086e5687d.png?v=1797529875",
+      "preview": [
+        {
+          "name": "De Leon Noir Extreme Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "de-leon-noir-extreme-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/noirr-resized-Photoroom_10484d31-3b91-4b36-a929-d3b086e5687d.png?v=1797529875",
+          "price": 152,
+          "badge": ""
+        },
+        {
+          "name": "De Leon Noble Oud Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "de-leon-noble-oud-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/de.png?v=1797529470",
+          "price": 152,
+          "badge": ""
         }
       ]
     },
