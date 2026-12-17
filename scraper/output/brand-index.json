@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:58:13.459Z",
-  "total_brands": 892,
+  "generated_at": "2026-12-17T22:44:57.196Z",
+  "total_brands": 891,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -355,9 +355,16 @@
     {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
-      "count": 331,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zubair_Sarookh_Perfume_Combo_Pack_EDP_2_x_100ml.jpg?v=1796884734",
+      "count": 332,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Caneza_Intrepide_Men_01_Hero-resized-Photoroom.png?v=1797533613",
       "preview": [
+        {
+          "name": "Canéza Intrépide Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-intrepide-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Caneza_Intrepide_Men_01_Hero-resized-Photoroom.png?v=1797533613",
+          "price": 109,
+          "badge": ""
+        },
         {
           "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
           "handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1",
@@ -392,20 +399,13 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Hugo_boss_oud_saffron_PFB-71_-1KG-Photoroom.png?v=1793899132",
           "price": 478,
           "badge": ""
-        },
-        {
-          "name": "Samawa Fragrance Oil Inspired By Creed Aventus PFB-64 -1KG",
-          "handle": "samawa-fragrance-oil-inspired-by-creed-aventus-pfb-64-1kg",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Creed_Aventus_PFB-64_-1KG-Photoroom.png?v=1792405941",
-          "price": 525,
-          "badge": ""
         }
       ]
     },
     {
       "name": "Paco Rabanne",
       "slug": "paco-rabanne",
-      "count": 329,
+      "count": 328,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/11-resized-Photoroom_1c10ca1e-cedc-4294-9b2f-bce712842724.png?v=1796123834",
       "preview": [
         {
@@ -653,56 +653,6 @@
       ]
     },
     {
-      "name": "Givenchy",
-      "slug": "givenchy",
-      "count": 253,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
-      "preview": [
-        {
-          "name": "Givenchy Irresistible Nectar Eau de Parfum, Fragrance For Women 12.5ml Refillable",
-          "handle": "givenchy-irresistible-nectar-eau-de-parfum-fragrance-for-women-12-5ml-refillable",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
-          "price": 76,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Gentleman Society Sport Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "givenchy-gentleman-society-sport-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sport-resized-Photoroom.png?v=1795958629",
-          "price": 478,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Gentleman Boisée Eau de Parfum, Fragrance For Men 60ml",
-          "handle": "givenchy-gentleman-boisee-eau-de-parfum-fragrance-for-men-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gen-resized-Photoroom.png?v=1795954594",
-          "price": 278,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Ange ou Démon Le Secret Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "givenchy-ange-ou-demon-le-secret-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lee-resized-Photoroom.png?v=1795954069",
-          "price": 269,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Irresistible Rose Velvet Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "givenchy-irresistible-rose-velvet-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosee-resized-Photoroom_1.png?v=1787862838",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Irresistible Nectar Eau de Parfum, Floral Fruity Gourmand Fragrance For Women 50ml",
-          "handle": "givenchy-irresistible-nectar-eau-de-parfum-floral-fruity-gourmand-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nectar-resized_1_-Photoroom_a742ef2b-2d54-4f68-8bdd-2ff435350d57.png?v=1787861425",
-          "price": 343,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Montale",
       "slug": "montale",
       "count": 252,
@@ -748,6 +698,56 @@
           "handle": "montale-mango-manga-eau-de-parfum-fragrance-for-men-and-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mango-manga-argent-resized-Photoroom.png?v=1788520162",
           "price": 214,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Givenchy",
+      "slug": "givenchy",
+      "count": 252,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
+      "preview": [
+        {
+          "name": "Givenchy Irresistible Nectar Eau de Parfum, Fragrance For Women 12.5ml Refillable",
+          "handle": "givenchy-irresistible-nectar-eau-de-parfum-fragrance-for-women-12-5ml-refillable",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
+          "price": 76,
+          "badge": ""
+        },
+        {
+          "name": "Givenchy Gentleman Society Sport Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "givenchy-gentleman-society-sport-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sport-resized-Photoroom.png?v=1795958629",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Givenchy Gentleman Boisée Eau de Parfum, Fragrance For Men 60ml",
+          "handle": "givenchy-gentleman-boisee-eau-de-parfum-fragrance-for-men-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gen-resized-Photoroom.png?v=1795954594",
+          "price": 278,
+          "badge": ""
+        },
+        {
+          "name": "Givenchy Ange ou Démon Le Secret Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "givenchy-ange-ou-demon-le-secret-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lee-resized-Photoroom.png?v=1795954069",
+          "price": 269,
+          "badge": ""
+        },
+        {
+          "name": "Givenchy Irresistible Rose Velvet Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "givenchy-irresistible-rose-velvet-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosee-resized-Photoroom_1.png?v=1787862838",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Givenchy Irresistible Nectar Eau de Parfum, Floral Fruity Gourmand Fragrance For Women 50ml",
+          "handle": "givenchy-irresistible-nectar-eau-de-parfum-floral-fruity-gourmand-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nectar-resized_1_-Photoroom_a742ef2b-2d54-4f68-8bdd-2ff435350d57.png?v=1787861425",
+          "price": 343,
           "badge": ""
         }
       ]
@@ -955,7 +955,7 @@
     {
       "name": "Guerlain",
       "slug": "guerlain",
-      "count": 239,
+      "count": 238,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vet-resized-Photoroom_4bdf3bf2-cf7f-47c1-9190-73d446d775dc.png?v=1795966994",
       "preview": [
         {
@@ -1305,7 +1305,7 @@
     {
       "name": "MUGLER",
       "slug": "mugler",
-      "count": 197,
+      "count": 196,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mugg-Photoroom.png?v=1796064881",
       "preview": [
         {
@@ -16003,56 +16003,6 @@
       ]
     },
     {
-      "name": "Aramis",
-      "slug": "aramis",
-      "count": 13,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/intu.png?v=1795257672",
-      "preview": [
-        {
-          "name": "Aramis Intuition Intense, Fragrance For Men 100ml",
-          "handle": "aramis-intuition-intense-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/intu.png?v=1795257672",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Aramis Intuition Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "aramis-intuition-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/initi-resized-Photoroom.png?v=1795256694",
-          "price": 325,
-          "badge": ""
-        },
-        {
-          "name": "Aramis For Men Antiperspirant Deo Spray 200ml",
-          "handle": "aramis-for-men-antiperspirant-deo-spray-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/22548008751.jpg?v=1740805255",
-          "price": 56,
-          "badge": ""
-        },
-        {
-          "name": "Aramis New West Skinscent Spray For Men 100ml",
-          "handle": "aramis-new-west-skinscent-spray-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/aramis_new_west_skinscent_spray_100ml.jpg?v=1624491353",
-          "price": 97,
-          "badge": ""
-        },
-        {
-          "name": "Aramis  Calligraphy Saffron for Women Eau de parfum, 100 ml",
-          "handle": "aramis-calligraphy-saffron-for-women-eau-de-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/xx0.jpg?v=1624453403",
-          "price": 300,
-          "badge": ""
-        },
-        {
-          "name": "Aramis Calligraphy Rose Eau de Parfum Spray for Her and Him 100 ml",
-          "handle": "aramis-calligraphy-rose-eau-de-parfum-spray-for-her-and-him-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/zz0.jpg?v=1624453381",
-          "price": 220,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "OMANLUXURY",
       "slug": "omanluxury",
       "count": 13,
@@ -16898,6 +16848,56 @@
           "handle": "reef-lady-reef-eau-de-parfum-for-women-floral-150ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Reef_Lady_Reef_Eau_de_Parfum_For_Women_Floral_150ml-Photoroom.png?v=1790530890",
           "price": 229,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Aramis",
+      "slug": "aramis",
+      "count": 12,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/intu.png?v=1795257672",
+      "preview": [
+        {
+          "name": "Aramis Intuition Intense, Fragrance For Men 100ml",
+          "handle": "aramis-intuition-intense-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/intu.png?v=1795257672",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Aramis Intuition Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "aramis-intuition-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/initi-resized-Photoroom.png?v=1795256694",
+          "price": 325,
+          "badge": ""
+        },
+        {
+          "name": "Aramis For Men Antiperspirant Deo Spray 200ml",
+          "handle": "aramis-for-men-antiperspirant-deo-spray-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/22548008751.jpg?v=1740805255",
+          "price": 56,
+          "badge": ""
+        },
+        {
+          "name": "Aramis New West Skinscent Spray For Men 100ml",
+          "handle": "aramis-new-west-skinscent-spray-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/aramis_new_west_skinscent_spray_100ml.jpg?v=1624491353",
+          "price": 97,
+          "badge": ""
+        },
+        {
+          "name": "Aramis  Calligraphy Saffron for Women Eau de parfum, 100 ml",
+          "handle": "aramis-calligraphy-saffron-for-women-eau-de-parfum-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/xx0.jpg?v=1624453403",
+          "price": 300,
+          "badge": ""
+        },
+        {
+          "name": "Aramis Calligraphy Rose Eau de Parfum Spray for Her and Him 100 ml",
+          "handle": "aramis-calligraphy-rose-eau-de-parfum-spray-for-her-and-him-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/zz0.jpg?v=1624453381",
+          "price": 220,
           "badge": ""
         }
       ]
@@ -21299,6 +21299,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/new_gtr_box_bottle-resized-Photoroom.png?v=1790859326",
           "price": 43,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Caneza",
+      "slug": "caneza",
+      "count": 7,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
+      "preview": [
+        {
+          "name": "Canéza Iconic Hypnotic Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "caneza-iconic-hypnotic-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
+          "price": 118,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Uomo Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-uomo-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomooo.png?v=1797535719",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Uomo Bold Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-uomo-bold-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomo.png?v=1797535389",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Oud Essence Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "caneza-oud-essence-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_defc4846-58e0-446d-9f00-91b1910655cf.png?v=1797535007",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Mezmar Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-mezmar-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mez.png?v=1797534319",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Iconic Sultan Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "caneza-iconic-sultan-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
+          "price": 118,
+          "badge": ""
         }
       ]
     },
@@ -29426,28 +29476,6 @@
       ]
     },
     {
-      "name": "Caneza",
-      "slug": "caneza",
-      "count": 2,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
-      "preview": [
-        {
-          "name": "Canéza Iconic Sultan Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "caneza-iconic-sultan-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
-          "price": 118,
-          "badge": ""
-        },
-        {
-          "name": "Caneza Iconic Mortal Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "caneza-iconic-mortal-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/can-resized-Photoroom_47bca2b8-f73d-45b9-a3fd-6439e27c40ac.png?v=1797532376",
-          "price": 118,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "de leon",
       "slug": "de-leon",
       "count": 2,
@@ -33873,21 +33901,6 @@
           "handle": "french-fragrances-white-secret-for-unisex-100ml-eau-de-parfum",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/6150s5klvxl._sy355.jpg?v=1624405236",
           "price": 20,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "LAUREN JAY PARIS",
-      "slug": "lauren-jay-paris",
-      "count": 1,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l640.png?v=1624405103",
-      "preview": [
-        {
-          "name": "Brown Orchid for Men EDP 80 ml",
-          "handle": "brown-orchid-for-men-edp-80-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l640.png?v=1624405103",
-          "price": 31,
           "badge": ""
         }
       ]
