@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-17T00:48:15.379Z",
+  "generated_at": "2026-12-17T06:56:40.535Z",
   "total_brands": 891,
   "brands": [
     {
       "name": "Amazing Creation",
       "slug": "amazing-creation",
-      "count": 1147,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Customized_gift-set-1_jpg-Photoroom.png?v=1795510396",
+      "count": 1148,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Car_Air_Freshener_Fresh_8ml.png?v=1797486765",
       "preview": [
+        {
+          "name": "Amazing Creation Car Air Freshener Fresh 8ml",
+          "handle": "amazing-creation-car-air-freshener-fresh-8ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Car_Air_Freshener_Fresh_8ml.png?v=1797486765",
+          "price": 29,
+          "badge": "SALE"
+        },
         {
           "name": "Amazing Creation Customized Gift Set 3Pcs x 30ml",
           "handle": "amazing-creation-customized-gift-set-3pcs-x-30ml",
@@ -41,13 +48,6 @@
           "handle": "amazing-creation-premium-his-hers-duo",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Bundle-listing---Premium-His-_-Hers-Duo_jpg.jpg?v=1795500589",
           "price": 240,
-          "badge": "SALE"
-        },
-        {
-          "name": "Amazing Creation Women's Top 3 Bestsellers Bundle",
-          "handle": "amazing-creation-womens-top-3-bestsellers-bundle",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Bundle-listing---Women_s-Top-3-Bestsellers-Bundle_jpg.jpg?v=1795500671",
-          "price": 225,
           "badge": "SALE"
         }
       ]
@@ -4655,7 +4655,7 @@
     {
       "name": "Boucheron",
       "slug": "boucheron",
-      "count": 68,
+      "count": 67,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amber-resized-Photoroom_088db31b-a394-48d0-812b-50c087857073.png?v=1795801411",
       "preview": [
         {
