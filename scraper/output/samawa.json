@@ -1,8 +1,101 @@
 {
-  "scraped_at": "2026-12-18T19:31:15.787Z",
+  "scraped_at": "2026-12-18T23:03:16.157Z",
   "source": "https://samawa.ae",
   "count": 25100,
   "products": [
+    {
+      "name": "Zimaya Black Symphony Eau de Parfum, Fragrance For Men 100ml",
+      "brand": "Zimaya",
+      "category_slug": "homme",
+      "size": "100ml",
+      "price_retail": 52,
+      "price_gros": 52,
+      "stock": 999,
+      "badge": "",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
+      "active": true,
+      "_handle": "zimaya-black-symphony-eau-de-parfum-fragrance-for-men-100ml",
+      "_sku": "6290171072843",
+      "_tags": [
+        "100ml",
+        "Arabic Perfume",
+        "EDP",
+        "Fragrance",
+        "Men"
+      ],
+      "_product_type": "Fragrance",
+      "_url": "https://samawa.ae/products/zimaya-black-symphony-eau-de-parfum-fragrance-for-men-100ml"
+    },
+    {
+      "name": "Zimaya Evolution Eau de Parfum, Fragrance For Men And Women 100ml",
+      "brand": "Zimaya",
+      "category_slug": "homme",
+      "size": "100ml",
+      "price_retail": 52,
+      "price_gros": 52,
+      "stock": 999,
+      "badge": "",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/evo.png?v=1797629833",
+      "active": true,
+      "_handle": "zimaya-evolution-eau-de-parfum-fragrance-for-men-and-women-100ml",
+      "_sku": "6290171072249",
+      "_tags": [
+        "100ml",
+        "Arabic Perfume",
+        "EDP",
+        "Fragrance",
+        "Men",
+        "Women"
+      ],
+      "_product_type": "Fragrance",
+      "_url": "https://samawa.ae/products/zimaya-evolution-eau-de-parfum-fragrance-for-men-and-women-100ml"
+    },
+    {
+      "name": "Zimaya Ghyoom Eau de Parfum, Fragrance For Men 100ml",
+      "brand": "Zimaya",
+      "category_slug": "homme",
+      "size": "100ml",
+      "price_retail": 52,
+      "price_gros": 52,
+      "stock": 999,
+      "badge": "",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ghyoom.png?v=1797629051",
+      "active": true,
+      "_handle": "zimaya-ghyoom-eau-de-parfum-fragrance-for-men-100ml",
+      "_sku": "6290171073703",
+      "_tags": [
+        "100ml",
+        "Arabic Perfume",
+        "EDP",
+        "Fragrance",
+        "Men"
+      ],
+      "_product_type": "Fragrance",
+      "_url": "https://samawa.ae/products/zimaya-ghyoom-eau-de-parfum-fragrance-for-men-100ml"
+    },
+    {
+      "name": "Zimaya Khafaya Femme Eau de Parfum, Fragrance For Women 100ml",
+      "brand": "Zimaya",
+      "category_slug": "homme",
+      "size": "100ml",
+      "price_retail": 52,
+      "price_gros": 52,
+      "stock": 999,
+      "badge": "",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/KhafayaPinkBottle.png?v=1797625102",
+      "active": true,
+      "_handle": "zimaya-khafaya-femme-eau-de-parfum-fragrance-for-women-100ml",
+      "_sku": "6290171074168",
+      "_tags": [
+        "100ml",
+        "Arabic Perfume",
+        "EDP",
+        "Fragrance",
+        "Women"
+      ],
+      "_product_type": "Fragrance",
+      "_url": "https://samawa.ae/products/zimaya-khafaya-femme-eau-de-parfum-fragrance-for-women-100ml"
+    },
     {
       "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
       "brand": "Zimaya",
@@ -30798,7 +30891,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 135,
-      "price_gros": 81,
+      "price_gros": 80,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rayhaan_Wolf_Eau_De_Parfum_For_Men_-_Oriental_Woody_Perfume_100ml-Photoroom.png?v=1787489040",
@@ -245328,7 +245421,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 129,
-      "price_gros": 75,
+      "price_gros": 74,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hayaaaa-resized-Photoroom.png?v=1787739520",
@@ -585282,95 +585375,6 @@
       ],
       "_product_type": "Fragrance",
       "_url": "https://samawa.ae/products/nissan-voyage-perfume-for-men-edt-100ml"
-    },
-    {
-      "name": "Nissan Classic , Perfume for Men, EDT 100ml",
-      "brand": "Nissan",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 60,
-      "price_gros": 30,
-      "stock": 999,
-      "badge": "SALE",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan-resized-Photoroom.png?v=1790973857",
-      "active": true,
-      "_handle": "nissan-classic-perfume-for-men-edt-100ml",
-      "_sku": "8585030070916",
-      "_tags": [
-        "100ml",
-        "Branded Perfumes",
-        "Fragrance",
-        "Men"
-      ],
-      "_product_type": "Fragrance",
-      "_url": "https://samawa.ae/products/nissan-classic-perfume-for-men-edt-100ml"
-    },
-    {
-      "name": "Nissan Oudy , Perfume for Men, EDT 100ml",
-      "brand": "Nissan",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 45,
-      "price_gros": 43,
-      "stock": 999,
-      "badge": "SALE",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_oudy_edt_100ml-resized-Photoroom.png?v=1789824774",
-      "active": true,
-      "_handle": "nissan-oudy-perfume-for-men-edt-100ml",
-      "_sku": "8585030071142",
-      "_tags": [
-        "100ml",
-        "Branded Perfumes",
-        "Fragrance",
-        "Men"
-      ],
-      "_product_type": "Fragrance",
-      "_url": "https://samawa.ae/products/nissan-oudy-perfume-for-men-edt-100ml"
-    },
-    {
-      "name": "Nissan Energy, Perfume for Men, EDT 100ml",
-      "brand": "Nissan",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 52,
-      "price_gros": 43,
-      "stock": 999,
-      "badge": "SALE",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_energy_edt_100ml-resized-Photoroom.png?v=1791376183",
-      "active": true,
-      "_handle": "nissan-energy-perfume-for-men-edt-100ml",
-      "_sku": "8585030071210",
-      "_tags": [
-        "100ml",
-        "Branded Perfumes",
-        "Fragrance",
-        "Men"
-      ],
-      "_product_type": "Fragrance",
-      "_url": "https://samawa.ae/products/nissan-energy-perfume-for-men-edt-100ml"
-    },
-    {
-      "name": "Nissan Patrol , Perfume for Men, EDP 100ml",
-      "brand": "Nissan",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 52,
-      "price_gros": 43,
-      "stock": 999,
-      "badge": "SALE",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/patrol_box_bottle-resized-Photoroom.png?v=1790542868",
-      "active": true,
-      "_handle": "nissan-patrol-perfume-for-men-edp-100ml",
-      "_sku": "8585030070398",
-      "_tags": [
-        "100ml",
-        "Branded Perfumes",
-        "EDP",
-        "Fragrance",
-        "Men"
-      ],
-      "_product_type": "Fragrance",
-      "_url": "https://samawa.ae/products/nissan-patrol-perfume-for-men-edp-100ml"
     }
   ]
 }

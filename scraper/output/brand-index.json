@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:33:07.314Z",
+  "generated_at": "2026-12-18T23:04:52.565Z",
   "total_brands": 890,
   "brands": [
     {
@@ -16803,6 +16803,56 @@
       ]
     },
     {
+      "name": "Zimaya",
+      "slug": "zimaya",
+      "count": 12,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
+      "preview": [
+        {
+          "name": "Zimaya Black Symphony Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-black-symphony-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Evolution Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-evolution-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/evo.png?v=1797629833",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Ghyoom Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-ghyoom-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ghyoom.png?v=1797629051",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Khafaya Femme Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-khafaya-femme-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/KhafayaPinkBottle.png?v=1797625102",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-nawaem-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Red Carpet Paragon Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-red-carpet-paragon-eau-de-parfum-fragrancve",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red.png?v=1797617107",
+          "price": 52,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Reef",
       "slug": "reef",
       "count": 12,
@@ -20298,56 +20348,6 @@
           "handle": "enrico-gi-green-ain-edp-100ml-for-men-women",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/enrico_gi_green_ain_edp_100ml.jpg?v=1624468373",
           "price": 113,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Zimaya",
-      "slug": "zimaya",
-      "count": 8,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
-      "preview": [
-        {
-          "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "zimaya-nawaem-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Red Carpet Paragon Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "zimaya-red-carpet-paragon-eau-de-parfum-fragrancve",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red.png?v=1797617107",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Reflect Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "zimaya-reflect-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ref-resized-Photoroom.png?v=1797616461",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Royal Paragon Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "zimaya-royal-paragon-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/royal.png?v=1797611768",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Wujood Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "zimaya-wujood-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wujood.png?v=1797611512",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Hayam Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "zimaya-hayam-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hayam.png?v=1797611096",
-          "price": 52,
           "badge": ""
         }
       ]
@@ -25955,49 +25955,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l300_4.jpg?v=1624434505",
           "price": 408,
           "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Nissan",
-      "slug": "nissan",
-      "count": 5,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
-      "preview": [
-        {
-          "name": "Nissan Voyage , Perfume for Men,  EDT 100ml",
-          "handle": "nissan-voyage-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
-          "price": 33,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Classic , Perfume for Men, EDT 100ml",
-          "handle": "nissan-classic-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan-resized-Photoroom.png?v=1790973857",
-          "price": 30,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Oudy , Perfume for Men, EDT 100ml",
-          "handle": "nissan-oudy-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_oudy_edt_100ml-resized-Photoroom.png?v=1789824774",
-          "price": 43,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Energy, Perfume for Men, EDT 100ml",
-          "handle": "nissan-energy-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_energy_edt_100ml-resized-Photoroom.png?v=1791376183",
-          "price": 43,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Patrol , Perfume for Men, EDP 100ml",
-          "handle": "nissan-patrol-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/patrol_box_bottle-resized-Photoroom.png?v=1790542868",
-          "price": 43,
-          "badge": "SALE"
         }
       ]
     },
@@ -33901,6 +33858,21 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/baigish_binoculars1_1.jpg?v=1624407929",
           "price": 132,
           "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Nissan",
+      "slug": "nissan",
+      "count": 1,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
+      "preview": [
+        {
+          "name": "Nissan Voyage , Perfume for Men,  EDT 100ml",
+          "handle": "nissan-voyage-perfume-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
+          "price": 33,
+          "badge": "SALE"
         }
       ]
     }
