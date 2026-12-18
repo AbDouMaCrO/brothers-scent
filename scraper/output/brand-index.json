@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:45:02.363Z",
+  "generated_at": "2026-12-18T19:33:07.314Z",
   "total_brands": 890,
   "brands": [
     {
@@ -1303,6 +1303,56 @@
       ]
     },
     {
+      "name": "Mont Blanc",
+      "slug": "mont-blanc",
+      "count": 197,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/legend-resized-Photoroom.png?v=1797609399",
+      "preview": [
+        {
+          "name": "Montblanc Legend Elixir Shower Gel, For Men 100ml",
+          "handle": "montblanc-legend-elixir-shower-gel-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/legend-resized-Photoroom.png?v=1797609399",
+          "price": 28,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Legend Elixir Parfum, Fragrance For Men 50ml",
+          "handle": "montblanc-legend-elixir-parfum-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leg-resized-Photoroom_8a9cf74d-22b5-42a6-a985-2704be0b8e44.png?v=1796063786",
+          "price": 202,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Legend Elixir Parfum, Fragrance For Men 100ml",
+          "handle": "montblanc-legend-elixir-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leeeeeeeee-resized-Photoroom.png?v=1796063554",
+          "price": 303,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Patchouli Ink Gift Set For Men",
+          "handle": "montblanc-patchouli-ink-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
+          "price": 311,
+          "badge": ""
+        },
+        {
+          "name": "Montblanc Extreme Leather Gift Set. For Men",
+          "handle": "montblanc-extreme-leather-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
+          "price": 311,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men By Montblanc",
+          "handle": "montblanc-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
+          "price": 251,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "MUGLER",
       "slug": "mugler",
       "count": 196,
@@ -1348,56 +1398,6 @@
           "handle": "mugler-a-men-stellar-eau-de-parfum-lumineuse-for-men-oriental-fougere-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mug-resized-Photoroom.png?v=1787675609",
           "price": 213.75,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Mont Blanc",
-      "slug": "mont-blanc",
-      "count": 196,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leg-resized-Photoroom_8a9cf74d-22b5-42a6-a985-2704be0b8e44.png?v=1796063786",
-      "preview": [
-        {
-          "name": "Montblanc Legend Elixir Parfum, Fragrance For Men 50ml",
-          "handle": "montblanc-legend-elixir-parfum-fragrance-for-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leg-resized-Photoroom_8a9cf74d-22b5-42a6-a985-2704be0b8e44.png?v=1796063786",
-          "price": 202,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Legend Elixir Parfum, Fragrance For Men 100ml",
-          "handle": "montblanc-legend-elixir-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leeeeeeeee-resized-Photoroom.png?v=1796063554",
-          "price": 303,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Patchouli Ink Gift Set For Men",
-          "handle": "montblanc-patchouli-ink-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ink-resized-Photoroom_92c5f446-8d30-4340-bbbb-a5a6ceb9ab5a.png?v=1795895968",
-          "price": 311,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Extreme Leather Gift Set. For Men",
-          "handle": "montblanc-extreme-leather-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/leather-resized-Photoroom_9cedf425-2005-4b9a-8c34-5dff3d81da30.png?v=1795863557",
-          "price": 311,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men By Montblanc",
-          "handle": "montblanc-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pla-resized-Photoroom_8ba4ec2a-4387-47f9-94f6-8c27d4c501f3.png?v=1795814345",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Montblanc Gift Set For Men",
-          "handle": "montblanc-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mo-resized-Photoroom_79556894-9f12-48e4-8041-ea42ef0a15b8.png?v=1795813950",
-          "price": 251,
           "badge": ""
         }
       ]
@@ -8303,56 +8303,6 @@
       ]
     },
     {
-      "name": "Adidas",
-      "slug": "adidas",
-      "count": 33,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
-      "preview": [
-        {
-          "name": "Adidas Victory League Eau De Toilette For Men - Oriental Woody Perfume 100ml",
-          "handle": "adidas-victory-league-eau-de-toilette-for-men-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Pure Game Eau De Toilette For Men - Woody Spicy Perfume 100ml",
-          "handle": "adidas-pure-game-eau-de-toilette-for-men-woody-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Adidas_Pure_Game_Eau_De_Toilette_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1790916423",
-          "price": 34,
-          "badge": "SALE"
-        },
-        {
-          "name": "Adidas Ice Dive Eau De Toilette For Men - Aromatic Fougere Perfume 100ml",
-          "handle": "adidas-ice-dive-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom_c7e188b5-d7da-4ede-bd79-a3b97289143e.png?v=1789489097",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Dynamic Pulse Eau De Toilette For Men - Aromatic FougÃƒÂ¨re Perfume 100ml",
-          "handle": "adidas-dynamic-pulse-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pul-resized-Photoroom.png?v=1789489227",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Champions League Goal Eau De Toilette For Men - AromaticÃ¢â‚¬ÂFresh Perfume 100ml",
-          "handle": "adidas-champions-league-goal-eau-de-toilette-for-men-aromatic-fresh-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/goal-resized-Photoroom.png?v=1790332497",
-          "price": 34,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Skin Detox Shower Gel 250ml",
-          "handle": "adidas-skin-detox-shower-gel-250ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AdidasSkinDetoxShowerGel250ml.jpg?v=1652167050",
-          "price": 14,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "ARIANA GRANDE",
       "slug": "ariana-grande",
       "count": 32,
@@ -8798,6 +8748,56 @@
           "handle": "michael-kors-pour-homme-for-men-mini-edp-5ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/850049716246_1.jpg?v=1741642426",
           "price": 20,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Adidas",
+      "slug": "adidas",
+      "count": 29,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
+      "preview": [
+        {
+          "name": "Adidas Victory League Eau De Toilette For Men - Oriental Woody Perfume 100ml",
+          "handle": "adidas-victory-league-eau-de-toilette-for-men-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Pure Game Eau De Toilette For Men - Woody Spicy Perfume 100ml",
+          "handle": "adidas-pure-game-eau-de-toilette-for-men-woody-spicy-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Adidas_Pure_Game_Eau_De_Toilette_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1790916423",
+          "price": 34,
+          "badge": "SALE"
+        },
+        {
+          "name": "Adidas Ice Dive Eau De Toilette For Men - Aromatic Fougere Perfume 100ml",
+          "handle": "adidas-ice-dive-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom_c7e188b5-d7da-4ede-bd79-a3b97289143e.png?v=1789489097",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Dynamic Pulse Eau De Toilette For Men - Aromatic FougÃƒÂ¨re Perfume 100ml",
+          "handle": "adidas-dynamic-pulse-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pul-resized-Photoroom.png?v=1789489227",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Champions League Goal Eau De Toilette For Men - AromaticÃ¢â‚¬ÂFresh Perfume 100ml",
+          "handle": "adidas-champions-league-goal-eau-de-toilette-for-men-aromatic-fresh-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/goal-resized-Photoroom.png?v=1790332497",
+          "price": 34,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Skin Detox Shower Gel 250ml",
+          "handle": "adidas-skin-detox-shower-gel-250ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AdidasSkinDetoxShowerGel250ml.jpg?v=1652167050",
+          "price": 14,
           "badge": ""
         }
       ]
@@ -20303,6 +20303,56 @@
       ]
     },
     {
+      "name": "Zimaya",
+      "slug": "zimaya",
+      "count": 8,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
+      "preview": [
+        {
+          "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-nawaem-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Red Carpet Paragon Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-red-carpet-paragon-eau-de-parfum-fragrancve",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red.png?v=1797617107",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Reflect Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-reflect-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ref-resized-Photoroom.png?v=1797616461",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Royal Paragon Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-royal-paragon-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/royal.png?v=1797611768",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Wujood Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-wujood-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wujood.png?v=1797611512",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Hayam Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-hayam-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hayam.png?v=1797611096",
+          "price": 52,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Nasamat",
       "slug": "nasamat",
       "count": 8,
@@ -21249,56 +21299,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/revelatuion.jpg?v=1624452188",
           "price": 24,
           "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Nissan",
-      "slug": "nissan",
-      "count": 8,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
-      "preview": [
-        {
-          "name": "Nissan Voyage , Perfume for Men,  EDT 100ml",
-          "handle": "nissan-voyage-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
-          "price": 33,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Classic , Perfume for Men, EDT 100ml",
-          "handle": "nissan-classic-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan-resized-Photoroom.png?v=1790973857",
-          "price": 30,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Oudy , Perfume for Men, EDT 100ml",
-          "handle": "nissan-oudy-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_oudy_edt_100ml-resized-Photoroom.png?v=1789824774",
-          "price": 43,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Energy, Perfume for Men, EDT 100ml",
-          "handle": "nissan-energy-perfume-for-men-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_energy_edt_100ml-resized-Photoroom.png?v=1791376183",
-          "price": 43,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan Patrol , Perfume for Men, EDP 100ml",
-          "handle": "nissan-patrol-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/patrol_box_bottle-resized-Photoroom.png?v=1790542868",
-          "price": 43,
-          "badge": "SALE"
-        },
-        {
-          "name": "Nissan GTR , Perfume for Men, EDP 100ML",
-          "handle": "nissan-gtr-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/new_gtr_box_bottle-resized-Photoroom.png?v=1790859326",
-          "price": 43,
-          "badge": "SALE"
         }
       ]
     },
@@ -25959,6 +25959,49 @@
       ]
     },
     {
+      "name": "Nissan",
+      "slug": "nissan",
+      "count": 5,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
+      "preview": [
+        {
+          "name": "Nissan Voyage , Perfume for Men,  EDT 100ml",
+          "handle": "nissan-voyage-perfume-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_voyage_edt_100ml-resized-Photoroom.png?v=1789141704",
+          "price": 33,
+          "badge": "SALE"
+        },
+        {
+          "name": "Nissan Classic , Perfume for Men, EDT 100ml",
+          "handle": "nissan-classic-perfume-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan-resized-Photoroom.png?v=1790973857",
+          "price": 30,
+          "badge": "SALE"
+        },
+        {
+          "name": "Nissan Oudy , Perfume for Men, EDT 100ml",
+          "handle": "nissan-oudy-perfume-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_oudy_edt_100ml-resized-Photoroom.png?v=1789824774",
+          "price": 43,
+          "badge": "SALE"
+        },
+        {
+          "name": "Nissan Energy, Perfume for Men, EDT 100ml",
+          "handle": "nissan-energy-perfume-for-men-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nissan_energy_edt_100ml-resized-Photoroom.png?v=1791376183",
+          "price": 43,
+          "badge": "SALE"
+        },
+        {
+          "name": "Nissan Patrol , Perfume for Men, EDP 100ml",
+          "handle": "nissan-patrol-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/patrol_box_bottle-resized-Photoroom.png?v=1790542868",
+          "price": 43,
+          "badge": "SALE"
+        }
+      ]
+    },
+    {
       "name": "L'Atelier Parfum",
       "slug": "latelier-parfum",
       "count": 4,
@@ -29508,28 +29551,6 @@
           "handle": "rule-fragrances-rule-5-magnetic-extrait-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/5-resized-Photoroom_bad88bb3-175e-466e-8b4a-8996d2923075.png?v=1796134765",
           "price": 444,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Zimaya",
-      "slug": "zimaya",
-      "count": 2,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabab-resized-Photoroom.png?v=1796078163",
-      "preview": [
-        {
-          "name": "Zimaya Rabab Pulp Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "zimaya-rabab-pulp-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rabab-resized-Photoroom.png?v=1796078163",
-          "price": 54,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Hawwa Pink Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "zimaya-hawwa-pink-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hosh-resized-Photoroom.png?v=1796077740",
-          "price": 76,
           "badge": ""
         }
       ]
