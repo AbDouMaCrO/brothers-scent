@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:54:52.523Z",
+  "generated_at": "2026-12-19T18:09:23.731Z",
   "total_brands": 889,
   "brands": [
     {
@@ -355,9 +355,16 @@
     {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
-      "count": 333,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hulm-resized-Photoroom.png?v=1797673857",
+      "count": 334,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/priv-resized-Photoroom_1.png?v=1797690481",
       "preview": [
+        {
+          "name": "Riiffs Exclusive Privé Rouge Eau de Parfum, Fragrance For Men And Women 80ml",
+          "handle": "riiffs-exclusive-prive-rouge-eau-de-parfum-fragrance-for-men-and-women-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/priv-resized-Photoroom_1.png?v=1797690481",
+          "price": 106,
+          "badge": ""
+        },
         {
           "name": "Riiffs Hulm Extrait de Parfum, Fragrance For Men And Women 100ml",
           "handle": "riiffs-hulm-extrait-de-parfum-fragrance-for-men-and-women-100ml",
@@ -390,13 +397,6 @@
           "name": "Samawa Fragrance Oil Inspired By ARMANI MY WAY PFB-178 -1KG",
           "handle": "samawa-fragrance-oil-inspired-by-armani-my-way-pfb-178-1kg",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_ARMANI_MY_WAY_PFB-178_-1KG-Photoroom.png?v=1792413986",
-          "price": 478,
-          "badge": ""
-        },
-        {
-          "name": "Samawa Fragrance Oil Inspired By YSL SUPREME BOUQUET PFB-72 -1KG",
-          "handle": "samawa-fragrance-oil-inspired-by-ysl-supreme-bouquet-pfb-72-1kg",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_YSL_SUPREME_BOUQUET_PFB-72_-1KG-Photoroom.png?v=1793643058",
           "price": 478,
           "badge": ""
         }
@@ -433,7 +433,7 @@
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
-          "price": 404,
+          "price": 396,
           "badge": "SALE"
         },
         {
@@ -4605,7 +4605,7 @@
     {
       "name": "Disney",
       "slug": "disney",
-      "count": 72,
+      "count": 69,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
       "preview": [
         {
@@ -7983,7 +7983,7 @@
           "name": "Dolce Melodia By Sospiro Perfume For Men And Women 100ml",
           "handle": "dolce-melodia-by-sospiro-perfume-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dolce_bc026a26-7c42-4a7c-a491-6c73cc75aa6f-resized-Photoroom.png?v=1788131812",
-          "price": 647,
+          "price": 668,
           "badge": "SALE"
         },
         {
@@ -9553,6 +9553,56 @@
       ]
     },
     {
+      "name": "RiiFFS",
+      "slug": "riiffs",
+      "count": 24,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golden-resized-Photoroom.png?v=1797689245",
+      "preview": [
+        {
+          "name": "Riiffs Golden Elixir Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-golden-elixir-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golden-resized-Photoroom.png?v=1797689245",
+          "price": 104,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Golden Elixir Reserve Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-golden-elixir-reserve-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rese-resized-Photoroom.png?v=1797689957",
+          "price": 104,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Honour Pour Homme Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "riiffs-honour-pour-homme-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hono.png?v=1797674219",
+          "price": 79,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Inspiro Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "riiffs-inspiro-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ins-resized-Photoroom.png?v=1797673356",
+          "price": 101,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Lunar Blush Extrait de Parfum, Fragrance For Women 100ml",
+          "handle": "riiffs-lunar-blush-extrait-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blush-resized-Photoroom_220c7a9b-9c27-4774-b282-3cbc727d42ff.png?v=1797673026",
+          "price": 155,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Lunar Pulse Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-lunar-pulse-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lunar_pulse.png?v=1797672798",
+          "price": 155,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "MEMO PARIS",
       "slug": "memo-paris",
       "count": 24,
@@ -10476,7 +10526,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 46,
+          "price": 47,
           "badge": "SALE"
         },
         {
@@ -10598,56 +10648,6 @@
           "handle": "hfc-wrap-me-in-dreams-for-women-parfum-75-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/HFCWrapMeInDreamsforWomenParfum75ml.jpg?v=1640787471",
           "price": 770,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "RiiFFS",
-      "slug": "riiffs",
-      "count": 22,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hono.png?v=1797674219",
-      "preview": [
-        {
-          "name": "Riiffs Honour Pour Homme Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "riiffs-honour-pour-homme-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hono.png?v=1797674219",
-          "price": 79,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Inspiro Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "riiffs-inspiro-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ins-resized-Photoroom.png?v=1797673356",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Lunar Blush Extrait de Parfum, Fragrance For Women 100ml",
-          "handle": "riiffs-lunar-blush-extrait-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blush-resized-Photoroom_220c7a9b-9c27-4774-b282-3cbc727d42ff.png?v=1797673026",
-          "price": 155,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Lunar Pulse Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-lunar-pulse-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lunar_pulse.png?v=1797672798",
-          "price": 155,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Nasma Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-nasma-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nasma.png?v=1797671896",
-          "price": 133,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Virtus Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-virtus-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/VIRTUS-resized-Photoroom.png?v=1794232408",
-          "price": 84,
           "badge": ""
         }
       ]
