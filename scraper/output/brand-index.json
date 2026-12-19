@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:09:23.731Z",
+  "generated_at": "2026-12-19T21:38:48.984Z",
   "total_brands": 889,
   "brands": [
     {
@@ -1205,9 +1205,16 @@
     {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
-      "count": 201,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boss-resized-Photoroom_49519ec5-32ea-46d1-919a-b694afd475e5.png?v=1795971615",
+      "count": 202,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bold-resized-Photoroom.png?v=1797706313",
       "preview": [
+        {
+          "name": "Hugo Boss Bottled Bold Citrus Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "hugo-boss-bottled-bold-citrus-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bold-resized-Photoroom.png?v=1797706313",
+          "price": 303,
+          "badge": ""
+        },
         {
           "name": "Hugo Boss The Scent Pure Accord Eau de Toilette, Fragrance For Women 50ml",
           "handle": "hugo-boss-the-scent-pure-accord-eau-de-toilette-for-women-50ml",
@@ -1241,13 +1248,6 @@
           "handle": "hugo-boss-the-scent-for-her-parfum-for-women-floral-fruity-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hbeu58228629_999_200.jpg?v=1782388236",
           "price": 232,
-          "badge": ""
-        },
-        {
-          "name": "Hugo Boss The Scent Eau De Toilette For Men-Aromatic Spicy  Perfume 200ml Refill",
-          "handle": "hugo-boss-the-scent-eau-de-toilette-for-men-aromatic-spicy-perfume-200ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305040824.jpg?v=1782387239",
-          "price": 222,
           "badge": ""
         }
       ]
@@ -4603,56 +4603,6 @@
       ]
     },
     {
-      "name": "Disney",
-      "slug": "disney",
-      "count": 69,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-      "preview": [
-        {
-          "name": "Disney Cinderella Pink For Women EDP 60ml",
-          "handle": "disney-cinderella-pink-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-          "price": 57,
-          "badge": ""
-        },
-        {
-          "name": "Disney Cinderella Blue For Women EDP 60ml",
-          "handle": "disney-cinderella-blue-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
-          "price": 50,
-          "badge": ""
-        },
-        {
-          "name": "Disney Frozen II Gift Set For Kids",
-          "handle": "disney-frozen-ii-gift-set-for-kids",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Disney Snow White Gift Set For Girls",
-          "handle": "disney-snow-white-gift-set-for-girls",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
-          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
-          "price": 41,
-          "badge": ""
-        },
-        {
-          "name": "Disney Mickey Mouse Red EDT 100ml",
-          "handle": "disney-mickey-mouse-red-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
-          "price": 63,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Boucheron",
       "slug": "boucheron",
       "count": 67,
@@ -4798,6 +4748,56 @@
           "handle": "lalique-soleil-vibrant-perfume-for-women-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LaliqueSoleilVibrant100MlEdp.jpg?v=1731778634",
           "price": 303,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Disney",
+      "slug": "disney",
+      "count": 67,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+      "preview": [
+        {
+          "name": "Disney Cinderella Pink For Women EDP 60ml",
+          "handle": "disney-cinderella-pink-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+          "price": 57,
+          "badge": ""
+        },
+        {
+          "name": "Disney Cinderella Blue For Women EDP 60ml",
+          "handle": "disney-cinderella-blue-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
+          "price": 50,
+          "badge": ""
+        },
+        {
+          "name": "Disney Frozen II Gift Set For Kids",
+          "handle": "disney-frozen-ii-gift-set-for-kids",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
+          "price": 101,
+          "badge": ""
+        },
+        {
+          "name": "Disney Snow White Gift Set For Girls",
+          "handle": "disney-snow-white-gift-set-for-girls",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
+          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
+          "price": 41,
+          "badge": ""
+        },
+        {
+          "name": "Disney Mickey Mouse Red EDT 100ml",
+          "handle": "disney-mickey-mouse-red-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
+          "price": 63,
           "badge": ""
         }
       ]
@@ -9053,6 +9053,56 @@
       ]
     },
     {
+      "name": "RiiFFS",
+      "slug": "riiffs",
+      "count": 27,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inn-resized-Photoroom_50f11735-e45f-4123-a513-55be9b462a81.png?v=1797705806",
+      "preview": [
+        {
+          "name": "Riiffs Exclusive Privé Bleu Intense Eau de Parfum, Fragrance For Men 80ml",
+          "handle": "riiffs-exclusive-prive-bleu-intense-eau-de-parfum-fragrance-for-men-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inn-resized-Photoroom_50f11735-e45f-4123-a513-55be9b462a81.png?v=1797705806",
+          "price": 106,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Exclusive Privé Gold Eau de Parfum, Fragrance For Men 80ml",
+          "handle": "riiffs-exclusive-prive-gold-eau-de-parfum-fragrance-for-men-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gold.png?v=1797705268",
+          "price": 106,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Exclusive Privé Pink Eau de Parfum, Fragrance For Women 80ml",
+          "handle": "riiffs-exclusive-prive-pink-eau-de-parfum-fragrance-for-women-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pinkkkk-resized-Photoroom.png?v=1797691471",
+          "price": 106,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Golden Elixir Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-golden-elixir-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golden-resized-Photoroom.png?v=1797689245",
+          "price": 104,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Golden Elixir Reserve Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-golden-elixir-reserve-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rese-resized-Photoroom.png?v=1797689957",
+          "price": 104,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Honour Pour Homme Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "riiffs-honour-pour-homme-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hono.png?v=1797674219",
+          "price": 79,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Korloff",
       "slug": "korloff",
       "count": 27,
@@ -9553,56 +9603,6 @@
       ]
     },
     {
-      "name": "RiiFFS",
-      "slug": "riiffs",
-      "count": 24,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golden-resized-Photoroom.png?v=1797689245",
-      "preview": [
-        {
-          "name": "Riiffs Golden Elixir Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-golden-elixir-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golden-resized-Photoroom.png?v=1797689245",
-          "price": 104,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Golden Elixir Reserve Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-golden-elixir-reserve-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rese-resized-Photoroom.png?v=1797689957",
-          "price": 104,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Honour Pour Homme Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "riiffs-honour-pour-homme-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hono.png?v=1797674219",
-          "price": 79,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Inspiro Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "riiffs-inspiro-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ins-resized-Photoroom.png?v=1797673356",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Lunar Blush Extrait de Parfum, Fragrance For Women 100ml",
-          "handle": "riiffs-lunar-blush-extrait-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/blush-resized-Photoroom_220c7a9b-9c27-4774-b282-3cbc727d42ff.png?v=1797673026",
-          "price": 155,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Lunar Pulse Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-lunar-pulse-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lunar_pulse.png?v=1797672798",
-          "price": 155,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "MEMO PARIS",
       "slug": "memo-paris",
       "count": 24,
@@ -10053,56 +10053,6 @@
       ]
     },
     {
-      "name": "Marvel",
-      "slug": "marvel",
-      "count": 24,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
-      "preview": [
-        {
-          "name": "Marvel Spider-Man Gift Set For Men",
-          "handle": "marvel-spider-man-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
-          "price": 98,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Captain America Gift Set For Men",
-          "handle": "marvel-captain-america-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelCaptainAmericaEdt100ml_100mlSG_ZipCase_168900fe-15ca-41f1-aed0-1f45724bf827.jpg?v=1716740519",
-          "price": 99,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Iron Man Black Gift Set For Men",
-          "handle": "marvel-iron-man-black-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronManBlack_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646041160",
-          "price": 56,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Iron Man Gift Set For Men",
-          "handle": "marvel-iron-man-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronMan_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646040583",
-          "price": 56,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Deadpool Dark Gift Set For Men",
-          "handle": "marvel-deadpool-dark-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpoolDark_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039891",
-          "price": 55,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Deadpool Gift Set For Men",
-          "handle": "marvel-deadpool-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpool_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039214",
-          "price": 50,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Nasomatto",
       "slug": "nasomatto",
       "count": 24,
@@ -10526,7 +10476,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 47,
+          "price": 46,
           "badge": "SALE"
         },
         {
@@ -11149,6 +11099,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Al_Fakhar_Musk_Malakati_EDP_For_Unisex_100ml.jpg?v=1734001010",
           "price": 12,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Marvel",
+      "slug": "marvel",
+      "count": 22,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
+      "preview": [
+        {
+          "name": "Marvel Spider-Man Gift Set For Men",
+          "handle": "marvel-spider-man-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
+          "price": 98,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Captain America Gift Set For Men",
+          "handle": "marvel-captain-america-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelCaptainAmericaEdt100ml_100mlSG_ZipCase_168900fe-15ca-41f1-aed0-1f45724bf827.jpg?v=1716740519",
+          "price": 99,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Iron Man Black Gift Set For Men",
+          "handle": "marvel-iron-man-black-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronManBlack_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646041160",
+          "price": 56,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Iron Man Gift Set For Men",
+          "handle": "marvel-iron-man-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronMan_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646040583",
+          "price": 56,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Deadpool Dark Gift Set For Men",
+          "handle": "marvel-deadpool-dark-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpoolDark_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039891",
+          "price": 55,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Deadpool Gift Set For Men",
+          "handle": "marvel-deadpool-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpool_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039214",
+          "price": 50,
+          "badge": ""
         }
       ]
     },
