@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-21T04:00:22.260Z",
-  "total_brands": 890,
+  "generated_at": "2026-12-21T11:36:04.015Z",
+  "total_brands": 888,
   "brands": [
     {
       "name": "Amazing Creation",
       "slug": "amazing-creation",
-      "count": 1148,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Car_Air_Freshener_Fresh_8ml.png?v=1797486765",
+      "count": 1158,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Luayy_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788613122",
       "preview": [
         {
-          "name": "Amazing Creation Car Air Freshener Fresh 8ml",
-          "handle": "amazing-creation-car-air-freshener-fresh-8ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Car_Air_Freshener_Fresh_8ml.png?v=1797486765",
-          "price": 29,
-          "badge": "SALE"
+          "name": "Amazing Creation Luayy Perfume For Men and Women EDP 100ml",
+          "handle": "amazing-creation-luayy-perfume-for-men-and-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Luayy_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788613122",
+          "price": 85,
+          "badge": ""
         },
         {
-          "name": "Amazing Creation Customized Gift Set 3Pcs x 30ml",
-          "handle": "amazing-creation-customized-gift-set-3pcs-x-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Customized_gift-set-1_jpg-Photoroom.png?v=1795510396",
-          "price": 76,
-          "badge": "SALE"
+          "name": "Amazing Creation Ghinaa Perfume For Men and Women EDP 100ml",
+          "handle": "amazing-creation-ghinaa-perfume-for-men-and-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Ghinaa_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788612804",
+          "price": 85,
+          "badge": ""
         },
         {
-          "name": "Amazing Creation Women's Bestseller Trio – Luxury Perfume Gift Set (3 × 30ml)",
-          "handle": "amazing-creation-gift-set-for-women-3pcs-x-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Women_gift-set-03_jpg-Photoroom.png?v=1795436279",
-          "price": 76,
-          "badge": "SALE"
+          "name": "Amazing Creation Layl Perfume For Men and Women EDP 100ml",
+          "handle": "amazing-creation-layl-perfume-for-men-and-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Layl_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788610108",
+          "price": 85,
+          "badge": ""
         },
         {
-          "name": "Amazing Creation Men's Bestseller Trio – Luxury Perfume Gift Set (3 × 30ml)",
-          "handle": "amazing-creation-gift-set-for-men-3pcs-x-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Gift_Set_For_Men_3Pcs_x_30ml.jpg?v=1796362271",
-          "price": 76,
-          "badge": "SALE"
+          "name": "Amazing Creation Hoor Perfume For Women EDP 100ml",
+          "handle": "amazing-creation-hoor-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Hoor_Perfume_For_Women_EDP_100ml_1.jpg?v=1788172987",
+          "price": 85,
+          "badge": ""
         },
         {
-          "name": "Amazing Creation His & Hers Perfume Duo",
-          "handle": "amazing-creation-his-hers-perfume-duo",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Bundle-listing---His-_-Hers-Perfume-Duo_jpg.jpg?v=1795500187",
-          "price": 150,
-          "badge": "SALE"
+          "name": "Amazing Creation Sidr Perfume For Men and Women EDP 100ml",
+          "handle": "amazing-creation-sidr-perfume-for-men-and-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Sidr_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788172752",
+          "price": 85,
+          "badge": ""
         },
         {
-          "name": "Amazing Creation Premium His & Hers Duo",
-          "handle": "amazing-creation-premium-his-hers-duo",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Bundle-listing---Premium-His-_-Hers-Duo_jpg.jpg?v=1795500589",
-          "price": 240,
-          "badge": "SALE"
+          "name": "Amazing Creation Luma Perfume For Men and Women EDP 100ml",
+          "handle": "amazing-creation-luma-perfume-for-men-and-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Amazing_Creation_Luma_Perfume_For_Men_and_Women_EDP_100ml_1.jpg?v=1788172562",
+          "price": 85,
+          "badge": ""
         }
       ]
     },
@@ -155,7 +155,7 @@
     {
       "name": "Dolce & Gabbana",
       "slug": "dolce-gabbana",
-      "count": 363,
+      "count": 362,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lii-resized-Photoroom.png?v=1797587809",
       "preview": [
         {
@@ -355,30 +355,9 @@
     {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
-      "count": 334,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/priv-resized-Photoroom_1.png?v=1797690481",
+      "count": 331,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zubair_Sarookh_Perfume_Combo_Pack_EDP_2_x_100ml.jpg?v=1796884734",
       "preview": [
-        {
-          "name": "Riiffs Exclusive Privé Rouge Eau de Parfum, Fragrance For Men And Women 80ml",
-          "handle": "riiffs-exclusive-prive-rouge-eau-de-parfum-fragrance-for-men-and-women-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/priv-resized-Photoroom_1.png?v=1797690481",
-          "price": 106,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Hulm Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-hulm-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hulm-resized-Photoroom.png?v=1797673857",
-          "price": 130,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Intrépide Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "caneza-intrepide-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Caneza_Intrepide_Men_01_Hero-resized-Photoroom.png?v=1797533613",
-          "price": 109,
-          "badge": ""
-        },
         {
           "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
           "handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1",
@@ -398,6 +377,27 @@
           "handle": "samawa-fragrance-oil-inspired-by-armani-my-way-pfb-178-1kg",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_ARMANI_MY_WAY_PFB-178_-1KG-Photoroom.png?v=1792413986",
           "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By YSL SUPREME BOUQUET PFB-72 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-ysl-supreme-bouquet-pfb-72-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_YSL_SUPREME_BOUQUET_PFB-72_-1KG-Photoroom.png?v=1793643058",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Hugo boss oud saffron PFB-71 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-hugo-boss-oud-saffron-pfb-71-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Hugo_boss_oud_saffron_PFB-71_-1KG-Photoroom.png?v=1793899132",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Creed Aventus PFB-64 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-creed-aventus-pfb-64-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Creed_Aventus_PFB-64_-1KG-Photoroom.png?v=1792405941",
+          "price": 525,
           "badge": ""
         }
       ]
@@ -869,7 +869,7 @@
           "name": "Lattafa Khamrah Waha Perfume For Unisex EDP 100ml",
           "handle": "lattafa-khamrah-waha-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Khamrah_Waha_Perfume_For_Unisex_EDP_100ml.png?v=1794386875",
-          "price": 210,
+          "price": 156.25,
           "badge": "SALE"
         },
         {
@@ -1803,6 +1803,56 @@
       ]
     },
     {
+      "name": "Afnan",
+      "slug": "afnan",
+      "count": 161,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
+      "preview": [
+        {
+          "name": "Zimaya Black Symphony Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-black-symphony-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Evolution Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-evolution-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/evo.png?v=1797629833",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Ghyoom Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "zimaya-ghyoom-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ghyoom.png?v=1797629051",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Khafaya Femme Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-khafaya-femme-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/KhafayaPinkBottle.png?v=1797625102",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "zimaya-nawaem-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
+          "price": 52,
+          "badge": ""
+        },
+        {
+          "name": "Zimaya Red Carpet Paragon Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "zimaya-red-carpet-paragon-eau-de-parfum-fragrancve",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red.png?v=1797617107",
+          "price": 52,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Kenzo",
       "slug": "kenzo",
       "count": 160,
@@ -1948,56 +1998,6 @@
           "handle": "mancera-pearl-eau-de-parfum-floral-fragrance-for-women-60ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/PEARL-resized-Photoroom.png?v=1788005906",
           "price": 306,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Afnan",
-      "slug": "afnan",
-      "count": 150,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Afnan_9pm_Night_Out_Extrait_De_Parfum_For_Unisex_100ml-Photoroom.png?v=1787720817",
-      "preview": [
-        {
-          "name": "Afnan 9pm Night Out Extrait De Parfum For Unisex 100ml",
-          "handle": "afnan-9pm-night-out-extrait-de-parfum-for-unisex-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Afnan_9pm_Night_Out_Extrait_De_Parfum_For_Unisex_100ml-Photoroom.png?v=1787720817",
-          "price": 160.31,
-          "badge": "SALE"
-        },
-        {
-          "name": "Afnan Lynked Freedom EDP For Men 100ml",
-          "handle": "afnan-lynked-freedom-edp-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Afnan_Lynked_Freedom_EDP_For_Men_100ml-Photoroom.png?v=1787808539",
-          "price": 212,
-          "badge": ""
-        },
-        {
-          "name": "Afnan Turathi Electric Edp For Men And Women Woody 90ml",
-          "handle": "afnan-turathi-electric-edp-for-men-and-women-woody-90ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/turathi-electric___250604.webp?v=1767546370",
-          "price": 171,
-          "badge": "SALE"
-        },
-        {
-          "name": "Afnan 9pm Elixir Parfum Intense For Unisex -Oriental Spicy Perfume 100ml",
-          "handle": "afnan-9pm-elixir-parfum-intense-for-unisex-oriental-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Afnan_9pm_Elixir_Parfum_Intense_For_Unisex_-Oriental_Spicy_Perfume_100ml-Photoroom.png?v=1787546855",
-          "price": 171,
-          "badge": "SALE"
-        },
-        {
-          "name": "Sharaf The Club By Zimaya Perfume For Men And Women Edp 100ml",
-          "handle": "sharaf-the-club-by-zimaya-perfume-for-men-and-women-edp-100ml-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Sharaf_The_Club_By_Zimaya_Perfume_For_Men_And_Women_Edp_100mlZimayatheclub_1-Photoroom.png?v=1788672825",
-          "price": 90,
-          "badge": "SALE"
-        },
-        {
-          "name": "Zimaya Abadi Blue Perfume For Men EDP 100ml",
-          "handle": "zimaya-abadi-blue-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zimaya_Abadi_Blue_Perfume_For_Men_EDP_100ml-Photoroom.png?v=1789475006",
-          "price": 69,
           "badge": ""
         }
       ]
@@ -3753,6 +3753,56 @@
       ]
     },
     {
+      "name": "Ahmed Perfumes",
+      "slug": "ahmed-perfumes",
+      "count": 89,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
+      "preview": [
+        {
+          "name": "Ahmed Al Maghribi La Rosee Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-la-rosee-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
+          "price": 143,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Garnet Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-garnet-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/garnet-resized-Photoroom.png?v=1797417955",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Ctrine Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "ahmed-al-maghribi-ctrine-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ctrinee-resized-Photoroom.png?v=1797415808",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Magribi Mosaic Perfume For Unisex EDP 100ml",
+          "handle": "ahmed-al-magribi-mosaic-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Magribi_Mosaic_Perfume_For_Unisex_EDP_100ml_1.png?v=1788594573",
+          "price": 65,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Kaaf Pink Extrait De Parfum For Unisex-Floral Fruity Perfume 100ml",
+          "handle": "ahmed-al-maghribi-kaaf-pink-extrait-de-parfum-for-unisex-floral-fruity-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/IMG-1796-Photoroom.png?v=1785077698",
+          "price": 135,
+          "badge": ""
+        },
+        {
+          "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
+          "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
+          "price": 111,
+          "badge": "SALE"
+        }
+      ]
+    },
+    {
       "name": "Atelier Cologne",
       "slug": "atelier-cologne",
       "count": 89,
@@ -4448,56 +4498,6 @@
           "handle": "smashbox-photo-finish-dark-for-women-lid-primer-2-5-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/1-2a3ec358b8-smashbox_lidprimer_dark.jpg?v=1624541838",
           "price": 19,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Ahmed Perfumes",
-      "slug": "ahmed-perfumes",
-      "count": 74,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Magribi_Mosaic_Perfume_For_Unisex_EDP_100ml_1.png?v=1788594573",
-      "preview": [
-        {
-          "name": "Ahmed Al Magribi Mosaic Perfume For Unisex EDP 100ml",
-          "handle": "ahmed-al-magribi-mosaic-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Magribi_Mosaic_Perfume_For_Unisex_EDP_100ml_1.png?v=1788594573",
-          "price": 65,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Black Fumes For Unisex EDP 100ml",
-          "handle": "ahmed-al-maghribi-black-fumes-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Maghribi_Black_Fumes_For_Unisex_EDP_100ml-Photoroom.png?v=1787670265",
-          "price": 74,
-          "badge": "SALE"
-        },
-        {
-          "name": "Ahmed Al Maghribi Niswah Eau de Parfum for Women 75ml",
-          "handle": "ahmed-al-maghribi-niswah-eau-de-parfum-for-women-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Maghribi_Niswah_Eau_de_Parfum_for_Women_75ml-Photoroom.png?v=1789652928",
-          "price": 194,
-          "badge": "SALE"
-        },
-        {
-          "name": "Ahmed Al Maghribi Kawkab Extrait de Parfum For Men And Women Oriental Woody 75ml",
-          "handle": "ahmed-al-maghribi-kawkab-extrait-de-parfum-for-men-and-women-oriental-woody-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kawkab_bottle-Photoroom.png?v=1787696315",
-          "price": 229,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Kaaf Noir Perfume For Unisex EDP 100ml",
-          "handle": "ahmed-al-maghribi-kaaf-noir-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ahmed_Al_Maghribi_Kaaf_Noir_Perfume_For_Unisex_EDP_100ml-Photoroom.png?v=1787489811",
-          "price": 109,
-          "badge": "SALE"
-        },
-        {
-          "name": "Is It Me By Ahmed Al Maghribi Perfume For Men And Women Edp 90ml",
-          "handle": "is-it-me-by-ahmed-al-maghribi-perfume-for-men-and-women-edp-90ml-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/itsme-resized-Photoroom.png?v=1792756911",
-          "price": 91,
           "badge": ""
         }
       ]
@@ -5853,56 +5853,6 @@
       ]
     },
     {
-      "name": "Disney",
-      "slug": "disney",
-      "count": 48,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-      "preview": [
-        {
-          "name": "Disney Cinderella Pink For Women EDP 60ml",
-          "handle": "disney-cinderella-pink-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-          "price": 57,
-          "badge": ""
-        },
-        {
-          "name": "Disney Cinderella Blue For Women EDP 60ml",
-          "handle": "disney-cinderella-blue-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
-          "price": 50,
-          "badge": ""
-        },
-        {
-          "name": "Disney Frozen II Gift Set For Kids",
-          "handle": "disney-frozen-ii-gift-set-for-kids",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Disney Snow White Gift Set For Girls",
-          "handle": "disney-snow-white-gift-set-for-girls",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
-          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
-          "price": 41,
-          "badge": ""
-        },
-        {
-          "name": "Disney Mickey Mouse Red EDT 100ml",
-          "handle": "disney-mickey-mouse-red-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
-          "price": 63,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Rochas",
       "slug": "rochas",
       "count": 47,
@@ -6853,6 +6803,56 @@
       ]
     },
     {
+      "name": "Disney",
+      "slug": "disney",
+      "count": 41,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+      "preview": [
+        {
+          "name": "Disney Cinderella Pink For Women EDP 60ml",
+          "handle": "disney-cinderella-pink-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+          "price": 57,
+          "badge": ""
+        },
+        {
+          "name": "Disney Cinderella Blue For Women EDP 60ml",
+          "handle": "disney-cinderella-blue-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
+          "price": 50,
+          "badge": ""
+        },
+        {
+          "name": "Disney Frozen II Gift Set For Kids",
+          "handle": "disney-frozen-ii-gift-set-for-kids",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
+          "price": 101,
+          "badge": ""
+        },
+        {
+          "name": "Disney Snow White Gift Set For Girls",
+          "handle": "disney-snow-white-gift-set-for-girls",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
+          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
+          "price": 41,
+          "badge": ""
+        },
+        {
+          "name": "Disney Mickey Mouse Red EDT 100ml",
+          "handle": "disney-mickey-mouse-red-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
+          "price": 63,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Juicy Couture",
       "slug": "juicy-couture",
       "count": 40,
@@ -7448,6 +7448,56 @@
           "handle": "ferrari-red-power-ice-3-perfume-for-men-edt-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/FerrariRedPowerIce3_M_Edt75Ml.jpg?v=1659081522",
           "price": 56,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "RiiFFS",
+      "slug": "riiffs",
+      "count": 35,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/per-resized-Photoroom_d5586dd0-5673-4147-845c-96ea4c65c790.png?v=1797774212",
+      "preview": [
+        {
+          "name": "Riiffs Emperor Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "riiffs-emperor-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/per-resized-Photoroom_d5586dd0-5673-4147-845c-96ea4c65c790.png?v=1797774212",
+          "price": 78,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Cecile Rouge Eau de Parfum, Fragrance For Women 80ml",
+          "handle": "riiffs-cecile-rouge-eau-de-parfum-fragrance-for-women-80ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cec-resized-Photoroom.png?v=1797773757",
+          "price": 79,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Bella Rouge Intenso Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "riiffs-bella-rouge-intenso-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bella-resized-Photoroom_431afbf6-3bfe-448f-9b40-c553ea0bc413.png?v=1797773432",
+          "price": 78,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Areebah Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-areebah-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/areebH-resized-Photoroom.png?v=1797773101",
+          "price": 121,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Angelique Extrait de Vanilla Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "riiffs-angelique-extrait-de-vanilla-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angg-resized-Photoroom.png?v=1797771684",
+          "price": 83,
+          "badge": ""
+        },
+        {
+          "name": "Riiffs Angelique Extrait de Plum, Fragrance For Men And Women",
+          "handle": "riiffs-angelique-extrait-de-plum-fragrance-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/anq-resized-Photoroom.png?v=1797771179",
+          "price": 83,
           "badge": ""
         }
       ]
@@ -8148,56 +8198,6 @@
           "handle": "franck-boclet-woodstock-perfume-for-unisex-extrait-de-parfum-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/FranckBocletWoodstock_U_ExtraitDeParfum100Ml.jpg?v=1662034655",
           "price": 309,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "RiiFFS",
-      "slug": "riiffs",
-      "count": 33,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/per-resized-Photoroom_d5586dd0-5673-4147-845c-96ea4c65c790.png?v=1797774212",
-      "preview": [
-        {
-          "name": "Riiffs Emperor Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "riiffs-emperor-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/per-resized-Photoroom_d5586dd0-5673-4147-845c-96ea4c65c790.png?v=1797774212",
-          "price": 78,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Cecile Rouge Eau de Parfum, Fragrance For Women 80ml",
-          "handle": "riiffs-cecile-rouge-eau-de-parfum-fragrance-for-women-80ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cec-resized-Photoroom.png?v=1797773757",
-          "price": 79,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Bella Rouge Intenso Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "riiffs-bella-rouge-intenso-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bella-resized-Photoroom_431afbf6-3bfe-448f-9b40-c553ea0bc413.png?v=1797773432",
-          "price": 78,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Areebah Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-areebah-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/areebH-resized-Photoroom.png?v=1797773101",
-          "price": 121,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Angelique Extrait de Vanilla Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "riiffs-angelique-extrait-de-vanilla-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/angg-resized-Photoroom.png?v=1797771684",
-          "price": 83,
-          "badge": ""
-        },
-        {
-          "name": "Riiffs Angelique Extrait de Plum, Fragrance For Men And Women",
-          "handle": "riiffs-angelique-extrait-de-plum-fragrance-for-men-and-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/anq-resized-Photoroom.png?v=1797771179",
-          "price": 83,
           "badge": ""
         }
       ]
@@ -12103,56 +12103,6 @@
       ]
     },
     {
-      "name": "Marvel",
-      "slug": "marvel",
-      "count": 20,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
-      "preview": [
-        {
-          "name": "Marvel Spider-Man Gift Set For Men",
-          "handle": "marvel-spider-man-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
-          "price": 98,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Captain America Gift Set For Men",
-          "handle": "marvel-captain-america-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelCaptainAmericaEdt100ml_100mlSG_ZipCase_168900fe-15ca-41f1-aed0-1f45724bf827.jpg?v=1716740519",
-          "price": 99,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Iron Man Black Gift Set For Men",
-          "handle": "marvel-iron-man-black-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronManBlack_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646041160",
-          "price": 56,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Iron Man Gift Set For Men",
-          "handle": "marvel-iron-man-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronMan_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646040583",
-          "price": 56,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Deadpool Dark Gift Set For Men",
-          "handle": "marvel-deadpool-dark-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpoolDark_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039891",
-          "price": 55,
-          "badge": ""
-        },
-        {
-          "name": "Marvel Deadpool Gift Set For Men",
-          "handle": "marvel-deadpool-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpool_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039214",
-          "price": 50,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "ROCCOBAROCCO",
       "slug": "roccobarocco",
       "count": 20,
@@ -12648,6 +12598,56 @@
           "handle": "les-indemodables-amber-king-edp-90ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/f81232d7.jpg?v=1624460102",
           "price": 178,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Marvel",
+      "slug": "marvel",
+      "count": 19,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
+      "preview": [
+        {
+          "name": "Marvel Spider-Man Gift Set For Men",
+          "handle": "marvel-spider-man-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelSpider-ManEdt100ml_60mlSG_ZipCase_bd0fc65e-060e-46d8-9ce7-1323e074af2b.jpg?v=1716741203",
+          "price": 98,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Captain America Gift Set For Men",
+          "handle": "marvel-captain-america-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarvelCaptainAmericaEdt100ml_100mlSG_ZipCase_168900fe-15ca-41f1-aed0-1f45724bf827.jpg?v=1716740519",
+          "price": 99,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Iron Man Black Gift Set For Men",
+          "handle": "marvel-iron-man-black-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronManBlack_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646041160",
+          "price": 56,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Iron Man Gift Set For Men",
+          "handle": "marvel-iron-man-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelIronMan_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646040583",
+          "price": 56,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Deadpool Dark Gift Set For Men",
+          "handle": "marvel-deadpool-dark-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpoolDark_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039891",
+          "price": 55,
+          "badge": ""
+        },
+        {
+          "name": "Marvel Deadpool Gift Set For Men",
+          "handle": "marvel-deadpool-gift-set-for-men-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/MarvelDeadpool_M_SetEdt100Ml_AftershaveBalm100Ml_ShowerGel100Ml.jpg?v=1646039214",
+          "price": 50,
           "badge": ""
         }
       ]
@@ -14803,56 +14803,6 @@
       ]
     },
     {
-      "name": "Ahmed Al Maghribi",
-      "slug": "ahmed-al-maghribi",
-      "count": 15,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
-      "preview": [
-        {
-          "name": "Ahmed Al Maghribi La Rosee Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "ahmed-al-maghribi-la-rosee-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-rosee-bottle_0eeb5597-9d7a-43dd-b167-04463dde96c8-resized-Photoroom.png?v=1797436985",
-          "price": 143,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Garnet Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "ahmed-al-maghribi-garnet-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/garnet-resized-Photoroom.png?v=1797417955",
-          "price": 135,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Ctrine Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "ahmed-al-maghribi-ctrine-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ctrinee-resized-Photoroom.png?v=1797415808",
-          "price": 135,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Kaaf Pink Extrait De Parfum For Unisex-Floral Fruity Perfume 100ml",
-          "handle": "ahmed-al-maghribi-kaaf-pink-extrait-de-parfum-for-unisex-floral-fruity-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/IMG-1796-Photoroom.png?v=1785077698",
-          "price": 135,
-          "badge": ""
-        },
-        {
-          "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
-          "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
-          "price": 111,
-          "badge": "SALE"
-        },
-        {
-          "name": "Ahmed Al Maghribi Rawdha Eau De Parfum For Unisex- Oriental Woody Perfume 50ml",
-          "handle": "ahmed-al-maghribi-rawdha-eau-de-parfum-for-unisex-oriental-woody-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rawdha-by-ahmed-Photoroom.png?v=1784964678",
-          "price": 216,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Jacques Bogart",
       "slug": "jacques-bogart",
       "count": 15,
@@ -16748,56 +16698,6 @@
           "handle": "jean-loues-scherrer-2-for-women-edt-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/jean_loues_scherrer_2_for_women_edt_50ml..jpg?v=1624492295",
           "price": 142,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Zimaya",
-      "slug": "zimaya",
-      "count": 12,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
-      "preview": [
-        {
-          "name": "Zimaya Black Symphony Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "zimaya-black-symphony-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/black-resized-Photoroom_08e8c59f-4a89-48eb-8da2-86007de4a5d3.png?v=1797630201",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Evolution Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "zimaya-evolution-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/evo.png?v=1797629833",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Ghyoom Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "zimaya-ghyoom-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Ghyoom.png?v=1797629051",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Khafaya Femme Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "zimaya-khafaya-femme-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/KhafayaPinkBottle.png?v=1797625102",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Nawaem Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "zimaya-nawaem-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nawaem.png?v=1797617574",
-          "price": 52,
-          "badge": ""
-        },
-        {
-          "name": "Zimaya Red Carpet Paragon Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "zimaya-red-carpet-paragon-eau-de-parfum-fragrancve",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/red.png?v=1797617107",
-          "price": 52,
           "badge": ""
         }
       ]
@@ -20353,6 +20253,56 @@
       ]
     },
     {
+      "name": "Caneza",
+      "slug": "caneza",
+      "count": 8,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
+      "preview": [
+        {
+          "name": "Canéza Iconic Hypnotic Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "caneza-iconic-hypnotic-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
+          "price": 118,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Uomo Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-uomo-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomooo.png?v=1797535719",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Uomo Bold Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-uomo-bold-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomo.png?v=1797535389",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Oud Essence Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "caneza-oud-essence-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_defc4846-58e0-446d-9f00-91b1910655cf.png?v=1797535007",
+          "price": 118,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Mezmar Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-mezmar-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mez.png?v=1797534319",
+          "price": 109,
+          "badge": ""
+        },
+        {
+          "name": "Canéza Intrépide Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "caneza-intrepide-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Caneza_Intrepide_Men_01_Hero-resized-Photoroom.png?v=1797533613",
+          "price": 109,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Nasamat",
       "slug": "nasamat",
       "count": 8,
@@ -21348,56 +21298,6 @@
           "handle": "le-falcone-mirsaal-love-letter-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mirsal.png?v=1797759464",
           "price": 109,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Caneza",
-      "slug": "caneza",
-      "count": 7,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
-      "preview": [
-        {
-          "name": "Canéza Iconic Hypnotic Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "caneza-iconic-hypnotic-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hyp.png?v=1797536610",
-          "price": 118,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Uomo Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "caneza-uomo-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomooo.png?v=1797535719",
-          "price": 109,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Uomo Bold Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "caneza-uomo-bold-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/uomo.png?v=1797535389",
-          "price": 109,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Oud Essence Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "caneza-oud-essence-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_defc4846-58e0-446d-9f00-91b1910655cf.png?v=1797535007",
-          "price": 118,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Mezmar Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "caneza-mezmar-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mez.png?v=1797534319",
-          "price": 109,
-          "badge": ""
-        },
-        {
-          "name": "Canéza Iconic Sultan Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "caneza-iconic-sultan-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sul-resized-Photoroom_39b40516-d292-4f1e-b0ae-64b6f85c525f.png?v=1797533272",
-          "price": 118,
           "badge": ""
         }
       ]
