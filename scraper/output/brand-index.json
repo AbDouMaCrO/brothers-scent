@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:36:04.015Z",
+  "generated_at": "2026-12-21T20:51:59.418Z",
   "total_brands": 888,
   "brands": [
     {
@@ -433,7 +433,7 @@
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
-          "price": 396,
+          "price": 405,
           "badge": "SALE"
         },
         {
@@ -8803,56 +8803,6 @@
       ]
     },
     {
-      "name": "Adidas",
-      "slug": "adidas",
-      "count": 29,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
-      "preview": [
-        {
-          "name": "Adidas Victory League Eau De Toilette For Men - Oriental Woody Perfume 100ml",
-          "handle": "adidas-victory-league-eau-de-toilette-for-men-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Pure Game Eau De Toilette For Men - Woody Spicy Perfume 100ml",
-          "handle": "adidas-pure-game-eau-de-toilette-for-men-woody-spicy-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Adidas_Pure_Game_Eau_De_Toilette_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1790916423",
-          "price": 34,
-          "badge": "SALE"
-        },
-        {
-          "name": "Adidas Ice Dive Eau De Toilette For Men - Aromatic Fougere Perfume 100ml",
-          "handle": "adidas-ice-dive-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom_c7e188b5-d7da-4ede-bd79-a3b97289143e.png?v=1789489097",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Dynamic Pulse Eau De Toilette For Men - Aromatic FougÃƒÂ¨re Perfume 100ml",
-          "handle": "adidas-dynamic-pulse-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pul-resized-Photoroom.png?v=1789489227",
-          "price": 32,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Champions League Goal Eau De Toilette For Men - AromaticÃ¢â‚¬ÂFresh Perfume 100ml",
-          "handle": "adidas-champions-league-goal-eau-de-toilette-for-men-aromatic-fresh-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/goal-resized-Photoroom.png?v=1790332497",
-          "price": 34,
-          "badge": ""
-        },
-        {
-          "name": "Adidas Skin Detox Shower Gel 250ml",
-          "handle": "adidas-skin-detox-shower-gel-250ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AdidasSkinDetoxShowerGel250ml.jpg?v=1652167050",
-          "price": 14,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Arabiyat",
       "slug": "arabiyat",
       "count": 28,
@@ -8898,6 +8848,56 @@
           "handle": "arabiyat-prestige-nyla-vani-elle-edp-for-men-and-women-gourmand-80ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Arabiyat_Prestige_Nyla_Vani_Elle_Edp_For_Men_And_Women_Gourmand_80ml-Photoroom.png?v=1789197765",
           "price": 96,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Adidas",
+      "slug": "adidas",
+      "count": 28,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
+      "preview": [
+        {
+          "name": "Adidas Victory League Eau De Toilette For Men - Oriental Woody Perfume 100ml",
+          "handle": "adidas-victory-league-eau-de-toilette-for-men-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom.png?v=1788187237",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Pure Game Eau De Toilette For Men - Woody Spicy Perfume 100ml",
+          "handle": "adidas-pure-game-eau-de-toilette-for-men-woody-spicy-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Adidas_Pure_Game_Eau_De_Toilette_For_Men_-_Woody_Spicy_Perfume_100ml-Photoroom.png?v=1790916423",
+          "price": 34,
+          "badge": "SALE"
+        },
+        {
+          "name": "Adidas Ice Dive Eau De Toilette For Men - Aromatic Fougere Perfume 100ml",
+          "handle": "adidas-ice-dive-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ad-resized-Photoroom_c7e188b5-d7da-4ede-bd79-a3b97289143e.png?v=1789489097",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Dynamic Pulse Eau De Toilette For Men - Aromatic FougÃƒÂ¨re Perfume 100ml",
+          "handle": "adidas-dynamic-pulse-eau-de-toilette-for-men-aromatic-fougere-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pul-resized-Photoroom.png?v=1789489227",
+          "price": 32,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Champions League Goal Eau De Toilette For Men - AromaticÃ¢â‚¬ÂFresh Perfume 100ml",
+          "handle": "adidas-champions-league-goal-eau-de-toilette-for-men-aromatic-fresh-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/goal-resized-Photoroom.png?v=1790332497",
+          "price": 34,
+          "badge": ""
+        },
+        {
+          "name": "Adidas Skin Detox Shower Gel 250ml",
+          "handle": "adidas-skin-detox-shower-gel-250ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/AdidasSkinDetoxShowerGel250ml.jpg?v=1652167050",
+          "price": 14,
           "badge": ""
         }
       ]
@@ -10203,6 +10203,56 @@
       ]
     },
     {
+      "name": "Emper",
+      "slug": "emper",
+      "count": 23,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Epic.png?v=1797881413",
+      "preview": [
+        {
+          "name": "Emper Epic Adventure Eau de Toilette, Fragrance For Men 100ml",
+          "handle": "emper-epic-adventure-eau-de-toilette-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Epic.png?v=1797881413",
+          "price": 88,
+          "badge": ""
+        },
+        {
+          "name": "Emper Legend Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "emper-legend-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Legend_Product_wt_box-resized-Photoroom.png?v=1797589446",
+          "price": 81,
+          "badge": ""
+        },
+        {
+          "name": "Emper Legend  EDT 100ml+250 Shower Gel +200 Deo Set For Men",
+          "handle": "emper-legend-edt-100ml-250-shower-gel-200-deo-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/2s-l1600.jpg?v=1712295602",
+          "price": 96,
+          "badge": "SALE"
+        },
+        {
+          "name": "Emper Prive Arabian Rose Perfume For Unisex EDP 100ml",
+          "handle": "emper-prive-arabian-rose-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperPriveArabianRoseEdp100mlSpy.webp?v=1692342498",
+          "price": 48,
+          "badge": ""
+        },
+        {
+          "name": "Emper Fasio Gift Set For Women",
+          "handle": "emper-fasio-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperFasioWEdp100ml_250mlSG_200Deo.Spy.png?v=1692342093",
+          "price": 80,
+          "badge": ""
+        },
+        {
+          "name": "Emper Chifon Gift Set For Women",
+          "handle": "emper-chifon-gift-set-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperChifonWEdp100ml_250mlSG_200Deo.Set.png?v=1692341549",
+          "price": 83,
+          "badge": "SALE"
+        }
+      ]
+    },
+    {
       "name": "Maison Crivelli",
       "slug": "maison-crivelli",
       "count": 23,
@@ -10476,7 +10526,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 43,
+          "price": 41,
           "badge": "SALE"
         },
         {
@@ -10598,56 +10648,6 @@
           "handle": "hfc-wrap-me-in-dreams-for-women-parfum-75-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/HFCWrapMeInDreamsforWomenParfum75ml.jpg?v=1640787471",
           "price": 770,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Emper",
-      "slug": "emper",
-      "count": 22,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Legend_Product_wt_box-resized-Photoroom.png?v=1797589446",
-      "preview": [
-        {
-          "name": "Emper Legend Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "emper-legend-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Legend_Product_wt_box-resized-Photoroom.png?v=1797589446",
-          "price": 81,
-          "badge": ""
-        },
-        {
-          "name": "Emper Legend  EDT 100ml+250 Shower Gel +200 Deo Set For Men",
-          "handle": "emper-legend-edt-100ml-250-shower-gel-200-deo-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/2s-l1600.jpg?v=1712295602",
-          "price": 96,
-          "badge": "SALE"
-        },
-        {
-          "name": "Emper Prive Arabian Rose Perfume For Unisex EDP 100ml",
-          "handle": "emper-prive-arabian-rose-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperPriveArabianRoseEdp100mlSpy.webp?v=1692342498",
-          "price": 48,
-          "badge": ""
-        },
-        {
-          "name": "Emper Fasio Gift Set For Women",
-          "handle": "emper-fasio-gift-set-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperFasioWEdp100ml_250mlSG_200Deo.Spy.png?v=1692342093",
-          "price": 80,
-          "badge": ""
-        },
-        {
-          "name": "Emper Chifon Gift Set For Women",
-          "handle": "emper-chifon-gift-set-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/EmperChifonWEdp100ml_250mlSG_200Deo.Set.png?v=1692341549",
-          "price": 83,
-          "badge": "SALE"
-        },
-        {
-          "name": "Emper Protocol EDT For Men 100ml",
-          "handle": "emper-protocol-edt-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/71lTN-ZkCWL._AC_SX569_-resized-Photoroom.png?v=1792084067",
-          "price": 78,
           "badge": ""
         }
       ]
@@ -24255,7 +24255,7 @@
           "name": "Rave Now White Perfume For Unisex EDP 100ml",
           "handle": "rave-now-white-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rave_Now_White_Perfume_For_Unisex_EDP_100ml-Photoroom.png?v=1788581830",
-          "price": 54,
+          "price": 58,
           "badge": "SALE"
         },
         {
