@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:48:02.614Z",
+  "generated_at": "2026-12-24T21:54:40.482Z",
   "total_brands": 888,
   "brands": [
     {
@@ -355,9 +355,30 @@
     {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
-      "count": 331,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zubair_Sarookh_Perfume_Combo_Pack_EDP_2_x_100ml.jpg?v=1796884734",
+      "count": 334,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
       "preview": [
+        {
+          "name": "Azzaro The Most Wanted Eau de Toilette Intense, Fragrance For Men 50ml",
+          "handle": "azzaro-the-most-wanted-eau-de-toilette-intense-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
+          "price": 177,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Noble Intense The Originals Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "assaf-noble-intense-the-originals-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/the.png?v=1798139061",
+          "price": 111,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Noble Eau de Parfum, Fragrance For Men And Women 200ml",
+          "handle": "assaf-noble-eau-de-parfum-fragrance-for-men-and-women-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/noble-resized-Photoroom.png?v=1798131475",
+          "price": 130,
+          "badge": ""
+        },
         {
           "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
           "handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1",
@@ -377,27 +398,6 @@
           "handle": "samawa-fragrance-oil-inspired-by-armani-my-way-pfb-178-1kg",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_ARMANI_MY_WAY_PFB-178_-1KG-Photoroom.png?v=1792413986",
           "price": 478,
-          "badge": ""
-        },
-        {
-          "name": "Samawa Fragrance Oil Inspired By YSL SUPREME BOUQUET PFB-72 -1KG",
-          "handle": "samawa-fragrance-oil-inspired-by-ysl-supreme-bouquet-pfb-72-1kg",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_YSL_SUPREME_BOUQUET_PFB-72_-1KG-Photoroom.png?v=1793643058",
-          "price": 478,
-          "badge": ""
-        },
-        {
-          "name": "Samawa Fragrance Oil Inspired By Hugo boss oud saffron PFB-71 -1KG",
-          "handle": "samawa-fragrance-oil-inspired-by-hugo-boss-oud-saffron-pfb-71-1kg",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Hugo_boss_oud_saffron_PFB-71_-1KG-Photoroom.png?v=1793899132",
-          "price": 478,
-          "badge": ""
-        },
-        {
-          "name": "Samawa Fragrance Oil Inspired By Creed Aventus PFB-64 -1KG",
-          "handle": "samawa-fragrance-oil-inspired-by-creed-aventus-pfb-64-1kg",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Creed_Aventus_PFB-64_-1KG-Photoroom.png?v=1792405941",
-          "price": 525,
           "badge": ""
         }
       ]
@@ -555,7 +555,7 @@
     {
       "name": "VERSACE",
       "slug": "versace",
-      "count": 298,
+      "count": 296,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/PatchouliPrcieuxEDP100ml-Atelier_Versace_Fragrances-Versace-online-store_3_1-resized-Photoroom.png?v=1797669699",
       "preview": [
         {
@@ -1003,56 +1003,6 @@
       ]
     },
     {
-      "name": "Burberry",
-      "slug": "burberry",
-      "count": 229,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
-      "preview": [
-        {
-          "name": "Burberry Gift Set For Men",
-          "handle": "burberry-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
-          "price": 389,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Gold Parfum For Women Fruity 100ml",
-          "handle": "burberry-gold-parfum-for-women-fruity-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golddd-resized-Photoroom.png?v=1790356629",
-          "price": 446,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Goddess Amber Vanilla Intense Eau de Parfum For Women Amber 100ml",
-          "handle": "burberry-goddess-amber-vanilla-intense-eau-de-parfum-for-women-amber-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/go.jpg?v=1782532054",
-          "price": 446,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Her Parfum For Women-Oriental Vanilla Perfume 100ml",
-          "handle": "burberry-her-parfum-for-women-oriental-vanilla-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hee-resized-Photoroom_a0ea5134-ca89-43fd-b6d0-5bb292d7eb64.png?v=1792262459",
-          "price": 438,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Hero  Parfum Intense For Men- Woody Spicy Perfume 200ml Refill",
-          "handle": "burberry-hero-parfum-intense-for-men-woody-spicy-perfume-200ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heeeeeee-resized-Photoroom.png?v=1792262622",
-          "price": 497,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Hero Eau De Parfum For Men -Woody Spicy Perfume 200ml Refill",
-          "handle": "burberry-hero-eau-de-parfum-for-men-woody-spicy-perfume-200ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hero-resized-Photoroom_ece49617-cba2-4fb7-a93c-d96a71b8a577.png?v=1792262766",
-          "price": 421,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "XERJOFF",
       "slug": "xerjoff",
       "count": 229,
@@ -1098,6 +1048,56 @@
           "handle": "xerjoff-louis-xv-1722-parfum-for-unisex-oriental-woody-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gallery-xerjoff-louisxv-eau-de-parfum-50ml.png?v=1767178345",
           "price": 820,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Burberry",
+      "slug": "burberry",
+      "count": 228,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
+      "preview": [
+        {
+          "name": "Burberry Gift Set For Men",
+          "handle": "burberry-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
+          "price": 389,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Gold Parfum For Women Fruity 100ml",
+          "handle": "burberry-gold-parfum-for-women-fruity-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golddd-resized-Photoroom.png?v=1790356629",
+          "price": 446,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Goddess Amber Vanilla Intense Eau de Parfum For Women Amber 100ml",
+          "handle": "burberry-goddess-amber-vanilla-intense-eau-de-parfum-for-women-amber-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/go.jpg?v=1782532054",
+          "price": 446,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Her Parfum For Women-Oriental Vanilla Perfume 100ml",
+          "handle": "burberry-her-parfum-for-women-oriental-vanilla-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hee-resized-Photoroom_a0ea5134-ca89-43fd-b6d0-5bb292d7eb64.png?v=1792262459",
+          "price": 438,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Hero  Parfum Intense For Men- Woody Spicy Perfume 200ml Refill",
+          "handle": "burberry-hero-parfum-intense-for-men-woody-spicy-perfume-200ml-refill",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heeeeeee-resized-Photoroom.png?v=1792262622",
+          "price": 497,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Hero Eau De Parfum For Men -Woody Spicy Perfume 200ml Refill",
+          "handle": "burberry-hero-eau-de-parfum-for-men-woody-spicy-perfume-200ml-refill",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hero-resized-Photoroom_ece49617-cba2-4fb7-a93c-d96a71b8a577.png?v=1792262766",
+          "price": 421,
           "badge": ""
         }
       ]
@@ -3133,7 +3133,7 @@
           "name": "Maison Alhambra Dark Aoud For Unisex EDP 80ml",
           "handle": "maison-alhambra-dark-aoud-for-unisex-edp-80ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Maison_Alhambra_Dark_Aoud_For_Unisex_EDP_80ml_1.png?v=1792477804",
-          "price": 73,
+          "price": 63,
           "badge": ""
         },
         {
@@ -3797,7 +3797,7 @@
           "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
           "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
-          "price": 111,
+          "price": 124,
           "badge": "SALE"
         }
       ]
@@ -20253,6 +20253,56 @@
       ]
     },
     {
+      "name": "ASSAF",
+      "slug": "assaf",
+      "count": 8,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hh-resized-Photoroom_98bb50ac-fae0-4ac8-94a3-bbc3ed901b9f.png?v=1798130194",
+      "preview": [
+        {
+          "name": "Assaf Hook Blue Eau de Parfum. Fragrance For Men And Women 200ml",
+          "handle": "assaf-hook-blue-eau-de-parfum-fragrance-for-men-and-women-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hh-resized-Photoroom_98bb50ac-fae0-4ac8-94a3-bbc3ed901b9f.png?v=1798130194",
+          "price": 130,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Alex Enable Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "assaf-alex-enable-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alexxx-resized-Photoroom.png?v=1798128540",
+          "price": 121,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Strike Black Eau de Parfum, Fragrance For Women And Men 125ml",
+          "handle": "assaf-strike-black-eau-de-parfum-woody-spicy-fragrance-for-women-and-men-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/strike-resized-Photoroom.png?v=1794124838",
+          "price": 210,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Gift Set For Men And Women",
+          "handle": "assaf-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/glasses-resized-Photoroom.png?v=1787507562",
+          "price": 315,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Wild Colt Tobacco Eau De Parfum For Unisex - Floral Woody Musk Perfume 200ml",
+          "handle": "assaf-wild-colt-tobacco-eau-de-parfum-for-unisex-floral-woody-musk-perfume-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Wild-Colt-Tobacco-200ml-EDP-by-Assaf-resized-Photoroom.png?v=1790068374",
+          "price": 173,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Wild Colt Eau De Parfum For Unisex -Oriental Woody Perfume 200ml",
+          "handle": "assaf-wild-colt-eau-de-parfum-for-unisex-oriental-woody-perfume-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/WILD-resized-Photoroom_9660ce74-11f3-4a93-8f11-2e2972434411.png?v=1790111444",
+          "price": 173,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Caneza",
       "slug": "caneza",
       "count": 8,
@@ -21248,56 +21298,6 @@
           "handle": "lamuse-revelation-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/revelatuion.jpg?v=1624452188",
           "price": 24,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "ASSAF",
-      "slug": "assaf",
-      "count": 7,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alexxx-resized-Photoroom.png?v=1798128540",
-      "preview": [
-        {
-          "name": "Assaf Alex Enable Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "assaf-alex-enable-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alexxx-resized-Photoroom.png?v=1798128540",
-          "price": 121,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Strike Black Eau de Parfum, Fragrance For Women And Men 125ml",
-          "handle": "assaf-strike-black-eau-de-parfum-woody-spicy-fragrance-for-women-and-men-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/strike-resized-Photoroom.png?v=1794124838",
-          "price": 210,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Gift Set For Men And Women",
-          "handle": "assaf-gift-set-for-men-and-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/glasses-resized-Photoroom.png?v=1787507562",
-          "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Wild Colt Tobacco Eau De Parfum For Unisex - Floral Woody Musk Perfume 200ml",
-          "handle": "assaf-wild-colt-tobacco-eau-de-parfum-for-unisex-floral-woody-musk-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Wild-Colt-Tobacco-200ml-EDP-by-Assaf-resized-Photoroom.png?v=1790068374",
-          "price": 173,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Wild Colt Eau De Parfum For Unisex -Oriental Woody Perfume 200ml",
-          "handle": "assaf-wild-colt-eau-de-parfum-for-unisex-oriental-woody-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/WILD-resized-Photoroom_9660ce74-11f3-4a93-8f11-2e2972434411.png?v=1790111444",
-          "price": 173,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Sherlock Eau De Parfum For Unisex - Oriental Spicy Perfume 200ml",
-          "handle": "assaf-sherlock-eau-de-parfum-for-unisex-oriental-spicy-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ASSAF-Sherlock-Eau-De-Parfum-XOXO-Beauty-Cosmetics-0_1000x_da555e0f-0c40-49ea-938c-07c3d89941f5-resized-Photoroom.png?v=1791063001",
-          "price": 177,
           "badge": ""
         }
       ]
@@ -29013,35 +29013,6 @@
       ]
     },
     {
-      "name": "JUSTIN BIEBER",
-      "slug": "justin-bieber",
-      "count": 3,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gf.jpg?v=1624515927",
-      "preview": [
-        {
-          "name": "JUSTIN BIEBER GIRLFRIEND PERFUME FOR WOMEN EDP 100 ml",
-          "handle": "justin-bieber-girlfriend-perfume-for-women-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gf.jpg?v=1624515927",
-          "price": 117,
-          "badge": ""
-        },
-        {
-          "name": "JUSTIN BIEBER SOMEDAY SUMMER SPECIAL EDITION FOR WOMEN - EAU DE TOILETTE, 100 ML",
-          "handle": "justin-bieber-someday-summer-special-edition-for-women-eau-de-toilette-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/justin-bieber-ladies-someday-edt-3.4-oz-fragrances-719346175005.jpg?v=1624486608",
-          "price": 57,
-          "badge": ""
-        },
-        {
-          "name": "Justin Bieber Collector's For Women 100ml - Eau de Parfum",
-          "handle": "justin-bieber-collectors-for-women-100ml-eau-de-parfum",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/justin_bieber_collector_s_for_women.jpg?v=1624406232",
-          "price": 109,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Ldb",
       "slug": "ldb",
       "count": 3,
@@ -30661,6 +30632,28 @@
           "handle": "xoxo-mi-amore-for-women-236ml-body-mist",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/ac6127e6-94bd-4e4b-a144-572a07a9b0f2_1.ef7db5363d2066e6b542b004fcc4c2c8.jpg?v=1633353257",
           "price": 33,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "JUSTIN BIEBER",
+      "slug": "justin-bieber",
+      "count": 2,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gf.jpg?v=1624515927",
+      "preview": [
+        {
+          "name": "JUSTIN BIEBER GIRLFRIEND PERFUME FOR WOMEN EDP 100 ml",
+          "handle": "justin-bieber-girlfriend-perfume-for-women-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gf.jpg?v=1624515927",
+          "price": 117,
+          "badge": ""
+        },
+        {
+          "name": "JUSTIN BIEBER SOMEDAY SUMMER SPECIAL EDITION FOR WOMEN - EAU DE TOILETTE, 100 ML",
+          "handle": "justin-bieber-someday-summer-special-edition-for-women-eau-de-toilette-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/justin-bieber-ladies-someday-edt-3.4-oz-fragrances-719346175005.jpg?v=1624486608",
+          "price": 57,
           "badge": ""
         }
       ]
