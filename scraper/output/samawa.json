@@ -1,8 +1,31 @@
 {
-  "scraped_at": "2026-12-25T16:47:45.515Z",
+  "scraped_at": "2026-12-25T21:52:03.551Z",
   "source": "https://samawa.ae",
   "count": 25100,
   "products": [
+    {
+      "name": "Christian Dior Sauvage Extrait de Parfum, Fragrance For Men 50ml",
+      "brand": "Christian Dior",
+      "category_slug": "homme",
+      "size": "50ml",
+      "price_retail": 1112,
+      "price_gros": 1112,
+      "stock": 999,
+      "badge": "",
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sau-resized-Photoroom.png?v=1798219748",
+      "active": true,
+      "_handle": "christian-dior-sauvage-extrait-de-parfum-fragrance-for-men-50ml",
+      "_sku": "3348901833219",
+      "_tags": [
+        "50ml",
+        "Branded Perfumes",
+        "Extrait De Parfum",
+        "Fragrance",
+        "Men"
+      ],
+      "_product_type": "Fragrance",
+      "_url": "https://samawa.ae/products/christian-dior-sauvage-extrait-de-parfum-fragrance-for-men-50ml"
+    },
     {
       "name": "Chopard Sparkling Love Eau de Parfum, Fragrance For Women 50ml",
       "brand": "Chopard",
@@ -50343,7 +50366,7 @@
       "category_slug": "homme",
       "size": "50ml",
       "price_retail": 221,
-      "price_gros": 152,
+      "price_gros": 151.25,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/light-resized-Photoroom_a3c3b296-e6fb-4738-881b-9179a37d86bc.png?v=1789572014",
@@ -147409,7 +147432,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 139,
-      "price_gros": 83,
+      "price_gros": 77,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Black_For_Men_EDP_100ml-Photoroom_1.png?v=1787490860",
@@ -218629,8 +218652,8 @@
       "brand": "Benetton",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 16,
-      "price_gros": 16,
+      "price_retail": 23,
+      "price_gros": 23,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BENETT-resized-Photoroom.png?v=1790766247",
@@ -298225,7 +298248,7 @@
       "category_slug": "homme",
       "size": "200ml",
       "price_retail": 220,
-      "price_gros": 104,
+      "price_gros": 101.2,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/do-resized-Photoroom.png?v=1787687925",
@@ -462609,7 +462632,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 385,
-      "price_gros": 273,
+      "price_gros": 267.95,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Stronger_With_You_Intensely.png?v=1792674563",
@@ -565202,7 +565225,7 @@
       "category_slug": "homme",
       "size": "90ml",
       "price_retail": 650,
-      "price_gros": 378,
+      "price_gros": 377,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/YVES_SAINT_LAURENT_LIBRE_FOR_WOMEN_EDP_90_ml-Photoroom.png?v=1787753850",
@@ -585622,28 +585645,6 @@
       ],
       "_product_type": "Fragrance",
       "_url": "https://samawa.ae/products/euphoria-by-calvin-klein-for-men-eau-de-toilette-50ml"
-    },
-    {
-      "name": "Pi by Givenchy for Men - Eau de Toilette, 100 ml",
-      "brand": "Givenchy",
-      "category_slug": "homme",
-      "size": "100ml",
-      "price_retail": 210,
-      "price_gros": 210,
-      "stock": 999,
-      "badge": "",
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/pi_by_givenchy_for_men.jpg?v=1624406364",
-      "active": true,
-      "_handle": "pi-by-givenchy-for-men-eau-de-toilette-100-ml",
-      "_sku": "3274878222568",
-      "_tags": [
-        "100ml",
-        "Branded Perfumes",
-        "Fragrance",
-        "Men"
-      ],
-      "_product_type": "Fragrance",
-      "_url": "https://samawa.ae/products/pi-by-givenchy-for-men-eau-de-toilette-100-ml"
     }
   ]
 }

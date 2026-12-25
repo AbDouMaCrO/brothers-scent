@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:49:09.689Z",
+  "generated_at": "2026-12-25T21:53:23.531Z",
   "total_brands": 888,
   "brands": [
     {
@@ -305,9 +305,16 @@
     {
       "name": "Christian Dior",
       "slug": "christian-dior",
-      "count": 339,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/suaa-resized-Photoroom.png?v=1787445790",
+      "count": 340,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sau-resized-Photoroom.png?v=1798219748",
       "preview": [
+        {
+          "name": "Christian Dior Sauvage Extrait de Parfum, Fragrance For Men 50ml",
+          "handle": "christian-dior-sauvage-extrait-de-parfum-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sau-resized-Photoroom.png?v=1798219748",
+          "price": 1112,
+          "badge": ""
+        },
         {
           "name": "Christian Dior Gift Set, For Men",
           "handle": "christian-dior-gift-set-for-men",
@@ -341,13 +348,6 @@
           "handle": "christian-dior-addict-rosy-glow-eau-de-parfum-for-women-floral-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rose_glow-removebg_8b43bf3e-64f7-4e29-b6af-d0d2b39ff0a4.png?v=1784536844",
           "price": 549,
-          "badge": ""
-        },
-        {
-          "name": "Christian Dior Addict Rosy Glow Eau de Parfum, Floral Fruity Gourmand Fragrance For Women 100ml",
-          "handle": "christian-dior-addict-rosy-glow-eau-de-parfum-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rose_glow-removebg.png?v=1784536564",
-          "price": 805,
           "badge": ""
         }
       ]
@@ -655,7 +655,7 @@
     {
       "name": "Givenchy",
       "slug": "givenchy",
-      "count": 254,
+      "count": 253,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/soc.png?v=1797592180",
       "preview": [
         {
