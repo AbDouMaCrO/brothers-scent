@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:35:20.566Z",
+  "generated_at": "2026-12-26T19:59:41.198Z",
   "total_brands": 888,
   "brands": [
     {
@@ -1105,7 +1105,7 @@
     {
       "name": "Calvin Klein",
       "slug": "calvin-klein",
-      "count": 223,
+      "count": 222,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616304175978_20251203143200.jpg?v=1775992109",
       "preview": [
         {
@@ -1255,7 +1255,7 @@
     {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
-      "count": 203,
+      "count": 202,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/scney.png?v=1797758234",
       "preview": [
         {
@@ -2055,7 +2055,7 @@
     {
       "name": "Azzaro",
       "slug": "azzaro",
-      "count": 144,
+      "count": 143,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
       "preview": [
         {
@@ -3797,7 +3797,7 @@
           "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
           "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
-          "price": 111,
+          "price": 124,
           "badge": "SALE"
         }
       ]
@@ -11153,6 +11153,56 @@
       ]
     },
     {
+      "name": "DKNY",
+      "slug": "dkny",
+      "count": 21,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/piss-resized-Photoroom_81488031-d79c-43bf-b50d-ad636e57fe97.png?v=1798303166",
+      "preview": [
+        {
+          "name": "Donna Karan Be Delicious Latte Pistachio Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "donna-karan-be-delicious-latte-pistachio-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/piss-resized-Photoroom_81488031-d79c-43bf-b50d-ad636e57fe97.png?v=1798303166",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "Donna Karan Be Delicious Latte Matcha Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "donna-karan-be-delicious-latte-matcha-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/latte.png?v=1798302990",
+          "price": 114,
+          "badge": ""
+        },
+        {
+          "name": "Donna Karan Be Delicious Ice Pop Berry Bliss Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "donna-karan-be-delicious-ice-pop-berry-bliss-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice.png?v=1798298085",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "DKNY Nectar Love Perfume For Women EDP 100ml",
+          "handle": "dkny-nectar-love-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nector-resized-Photoroom.png?v=1790020200",
+          "price": 155,
+          "badge": ""
+        },
+        {
+          "name": "DKNY Be Delicious Orchard ST. Perfume For Women EDP 100ml",
+          "handle": "dkny-be-delicious-orchard-st-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DKNYBeDeliciousOrchardST.EDPW100ml-resized-Photoroom.png?v=1790007487",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "DKNY Be Delicious Fresh Blossom Perfume For Women EDP 100ml",
+          "handle": "dkny-be-delicious-fresh-blossom-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dkny-resized-Photoroom.png?v=1787673267",
+          "price": 128,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Rosendo Mateu",
       "slug": "rosendo-mateu",
       "count": 21,
@@ -13148,56 +13198,6 @@
           "handle": "bon-parfumeur-001-fleur-d-oranger-petit-grain-bergamote-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/001orangeblossompetitgrainbergamot30ml_1800x1800_b013049b-f05a-48f9-95d1-3e8707fd93f2.jpg?v=1756478852",
           "price": 216,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "DKNY",
-      "slug": "dkny",
-      "count": 18,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nector-resized-Photoroom.png?v=1790020200",
-      "preview": [
-        {
-          "name": "DKNY Nectar Love Perfume For Women EDP 100ml",
-          "handle": "dkny-nectar-love-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/nector-resized-Photoroom.png?v=1790020200",
-          "price": 155,
-          "badge": ""
-        },
-        {
-          "name": "DKNY Be Delicious Orchard ST. Perfume For Women EDP 100ml",
-          "handle": "dkny-be-delicious-orchard-st-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DKNYBeDeliciousOrchardST.EDPW100ml-resized-Photoroom.png?v=1790007487",
-          "price": 116,
-          "badge": ""
-        },
-        {
-          "name": "DKNY Be Delicious Fresh Blossom Perfume For Women EDP 100ml",
-          "handle": "dkny-be-delicious-fresh-blossom-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dkny-resized-Photoroom.png?v=1787673267",
-          "price": 128,
-          "badge": ""
-        },
-        {
-          "name": "DKNY Be 100% Delicious Perfume For Women EDP 100ml",
-          "handle": "delicious-donna-karan-be-100-delicious-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dkkkkk-resized-Photoroom.png?v=1792514933",
-          "price": 118,
-          "badge": ""
-        },
-        {
-          "name": "DKNY Be Delicious Perfume For Women EDP 100ml",
-          "handle": "dkny-be-delicious-perfume-for-women-edp-100ml-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DKNYBeDeliciousEDPW100ml_e59a8ae4-26b1-402f-9589-82bbc5eaf7c0.webp?v=1716559731",
-          "price": 210,
-          "badge": ""
-        },
-        {
-          "name": "DKNY Be Tempted Perfume For Women EDP 100ml",
-          "handle": "dkny-be-tempted-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DKNYBeTemptedEDPW100ml_48ac8a7f-a786-42b7-bb01-82d713fd3dd7-resized-Photoroom.png?v=1790281106",
-          "price": 155,
           "badge": ""
         }
       ]
