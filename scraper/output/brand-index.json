@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:58:55.179Z",
+  "generated_at": "2026-12-26T15:35:20.566Z",
   "total_brands": 888,
   "brands": [
     {
@@ -155,9 +155,16 @@
     {
       "name": "Dolce & Gabbana",
       "slug": "dolce-gabbana",
-      "count": 361,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lii-resized-Photoroom.png?v=1797587809",
+      "count": 362,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/only.png?v=1798290232",
       "preview": [
+        {
+          "name": "Dolce And Gabbana The Only One Eau de Parfum Intense, Fragrance For Women 50ml",
+          "handle": "dolce-and-gabbana-the-only-one-eau-de-parfum-intense-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/only.png?v=1798290232",
+          "price": 269,
+          "badge": ""
+        },
         {
           "name": "Dolce And Gabbana Light Blue Pour Homme Eau de Parfum, Fragrance For Men 100ml",
           "handle": "dolce-and-gabbana-light-blue-pour-homme-eau-de-parfum-fragrance-for-men-100ml",
@@ -192,13 +199,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/light-resized-Photoroom_fc8e58fd-4241-496d-ae2f-d54cfe7730bf.png?v=1795807066",
           "price": 306,
           "badge": ""
-        },
-        {
-          "name": "Dolce And Gabbana Gift Set For Men",
-          "handle": "dolce-and-gabbana-gift-set-for-men-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kkk-resized-Photoroom_423f5cfa-3ffd-4056-bf2f-573b6b810aee.png?v=1795806510",
-          "price": 325,
-          "badge": ""
         }
       ]
     },
@@ -212,7 +212,7 @@
           "name": "Bvlgari Omnia Amethyste Eau de Toilette, Fragrance For Women 50ml Refillable",
           "handle": "bvlgari-omnia-amethyste-eau-de-toilette-fragrance-for-women-50ml-refillable",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/omniaaaa-resized-Photoroom.png?v=1798195034",
-          "price": 352,
+          "price": 325,
           "badge": ""
         },
         {
@@ -312,7 +312,7 @@
           "name": "Christian Dior Sauvage Extrait de Parfum, Fragrance For Men 50ml",
           "handle": "christian-dior-sauvage-extrait-de-parfum-fragrance-for-men-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sau-resized-Photoroom.png?v=1798219748",
-          "price": 1112,
+          "price": 1002,
           "badge": ""
         },
         {
@@ -326,7 +326,7 @@
           "name": "Christian Dior Gift Set, For Women",
           "handle": "christian-dior-gift-set-for-women",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/miss-resized-Photoroom.png?v=1787445202",
-          "price": 859,
+          "price": 841,
           "badge": ""
         },
         {
@@ -355,30 +355,9 @@
     {
       "name": "samawa perfumes ",
       "slug": "samawa-perfumes",
-      "count": 334,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
+      "count": 331,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Zubair_Sarookh_Perfume_Combo_Pack_EDP_2_x_100ml.jpg?v=1796884734",
       "preview": [
-        {
-          "name": "Azzaro The Most Wanted Eau de Toilette Intense, Fragrance For Men 50ml",
-          "handle": "azzaro-the-most-wanted-eau-de-toilette-intense-fragrance-for-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
-          "price": 177,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Noble Intense The Originals Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "assaf-noble-intense-the-originals-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/the.png?v=1798139061",
-          "price": 111,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Noble Eau de Parfum, Fragrance For Men And Women 200ml",
-          "handle": "assaf-noble-eau-de-parfum-fragrance-for-men-and-women-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/noble-resized-Photoroom.png?v=1798131475",
-          "price": 130,
-          "badge": ""
-        },
         {
           "name": "Zubair Sarookh Perfume Combo Pack EDP 2 x 100ml",
           "handle": "zubair-sarookh-perfume-combo-pack-edp-2-x-100ml-1",
@@ -398,6 +377,27 @@
           "handle": "samawa-fragrance-oil-inspired-by-armani-my-way-pfb-178-1kg",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_ARMANI_MY_WAY_PFB-178_-1KG-Photoroom.png?v=1792413986",
           "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By YSL SUPREME BOUQUET PFB-72 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-ysl-supreme-bouquet-pfb-72-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_YSL_SUPREME_BOUQUET_PFB-72_-1KG-Photoroom.png?v=1793643058",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Hugo boss oud saffron PFB-71 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-hugo-boss-oud-saffron-pfb-71-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Hugo_boss_oud_saffron_PFB-71_-1KG-Photoroom.png?v=1793899132",
+          "price": 478,
+          "badge": ""
+        },
+        {
+          "name": "Samawa Fragrance Oil Inspired By Creed Aventus PFB-64 -1KG",
+          "handle": "samawa-fragrance-oil-inspired-by-creed-aventus-pfb-64-1kg",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Fragrance_Oil_Inspired_By_Creed_Aventus_PFB-64_-1KG-Photoroom.png?v=1792405941",
+          "price": 525,
           "badge": ""
         }
       ]
@@ -1105,7 +1105,7 @@
     {
       "name": "Calvin Klein",
       "slug": "calvin-klein",
-      "count": 224,
+      "count": 223,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616304175978_20251203143200.jpg?v=1775992109",
       "preview": [
         {
@@ -1162,7 +1162,7 @@
           "name": "Tom Ford Figue Eau de Parfum, Fragrance For Men And Women 50ml",
           "handle": "tom-ford-figue-eau-de-parfum-fragrance-for-men-and-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fi-resized-Photoroom_4220d8d7-e47c-43f2-a349-4d321467fb11.png?v=1796139478",
-          "price": 1320,
+          "price": 1241,
           "badge": ""
         },
         {
@@ -1912,7 +1912,7 @@
           "name": "Narciso Rodriguez All of Me Floral Eau de Parfum, Fragrance For Women 50ml",
           "handle": "narciso-rodriguez-all-of-me-floral-eau-de-parfum-fragrance-for-women-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/of-resized-Photoroom_e5bb476b-8ad0-4eb2-9ba3-e9126fda6699.png?v=1796120226",
-          "price": 204,
+          "price": 200,
           "badge": ""
         },
         {
@@ -2055,9 +2055,16 @@
     {
       "name": "Azzaro",
       "slug": "azzaro",
-      "count": 143,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/CHROME_EDP_100ml-resized-Photoroom.png?v=1795288726",
+      "count": 144,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
       "preview": [
+        {
+          "name": "Azzaro The Most Wanted Eau de Toilette Intense, Fragrance For Men 50ml",
+          "handle": "azzaro-the-most-wanted-eau-de-toilette-intense-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
+          "price": 177,
+          "badge": ""
+        },
         {
           "name": "Azzaro Chrome Parfum, Fragrance For Men 50ml",
           "handle": "azzaro-chrome-parfum-fragrance-for-men-50ml",
@@ -2091,13 +2098,6 @@
           "handle": "azzaro-gift-set-for-men-amber-1",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-removebg-preview.png?v=1785261828",
           "price": 380,
-          "badge": ""
-        },
-        {
-          "name": "Azzaro Gift Set For Men",
-          "handle": "azzaro-gift-set-for-men-amber",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-removebg.png?v=1784822151",
-          "price": 269,
           "badge": ""
         }
       ]
@@ -2569,7 +2569,7 @@
           "name": "Lacoste L.12.12 Blanc Deodorant Stick, For Men 75g",
           "handle": "lacoste-l-12-12-blanc-deodorant-stick-for-men-75g",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ll-resized-Photoroom_3666d779-6ea0-42c5-9bff-2c1f64f1c54a.png?v=1795797667",
-          "price": 62,
+          "price": 54,
           "badge": ""
         },
         {
@@ -3003,56 +3003,6 @@
       ]
     },
     {
-      "name": "Jimmy Choo",
-      "slug": "jimmy-choo",
-      "count": 114,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
-      "preview": [
-        {
-          "name": "Jimmy Choo I Want Choo Collector's Edition Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "jimmy-choo-i-want-choo-collectors-edition-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
-          "price": 345,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Woody",
-          "handle": "jimmy-choo-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/manextreme.png?v=1783963184",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Aromatic",
-          "handle": "jimmy-choo-gift-set-for-men-aromatic-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.png?v=1783957356",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Aromatic",
-          "handle": "jimmy-choo-gift-set-for-men-aromatic",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.jpg?v=1772557666",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo I Want Choo With Love Edp Miniature For Women Floral 10ml",
-          "handle": "jimmy-choo-i-want-choo-with-love-edp-miniature-for-women-floral-10ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy-choo-i-want-choo-with-love-edp-for-women-10ml-mini.webp?v=1767800976",
-          "price": 44,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo I Want Choo With Love Edp For Women Floral 100ml",
-          "handle": "jimmy-choo-i-want-choo-with-love-edp-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jimmy_Choo_I_Want_Choo_With_Love_Edp_For_Women_Floral_100ml-Photoroom.png?v=1791616201",
-          "price": 354,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Kilian",
       "slug": "kilian",
       "count": 114,
@@ -3149,6 +3099,56 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Maison_AlHambra_Delilah_Viola_EDP_For_Women_100ml-Photoroom.png?v=1787810040",
           "price": 69,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Choo",
+      "slug": "jimmy-choo",
+      "count": 113,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
+      "preview": [
+        {
+          "name": "Jimmy Choo I Want Choo Collector's Edition Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "jimmy-choo-i-want-choo-collectors-edition-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
+          "price": 345,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Woody",
+          "handle": "jimmy-choo-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/manextreme.png?v=1783963184",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Aromatic",
+          "handle": "jimmy-choo-gift-set-for-men-aromatic-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.png?v=1783957356",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Aromatic",
+          "handle": "jimmy-choo-gift-set-for-men-aromatic",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.jpg?v=1772557666",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo I Want Choo With Love Edp Miniature For Women Floral 10ml",
+          "handle": "jimmy-choo-i-want-choo-with-love-edp-miniature-for-women-floral-10ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy-choo-i-want-choo-with-love-edp-for-women-10ml-mini.webp?v=1767800976",
+          "price": 44,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo I Want Choo With Love Edp For Women Floral 100ml",
+          "handle": "jimmy-choo-i-want-choo-with-love-edp-for-women-floral-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jimmy_Choo_I_Want_Choo_With_Love_Edp_For_Women_Floral_100ml-Photoroom.png?v=1791616201",
+          "price": 354,
+          "badge": ""
         }
       ]
     },
@@ -3612,7 +3612,7 @@
           "name": "Coach Pure Platinum Parfum, Woody Aromatic Fragrance For Men 100ml",
           "handle": "coach-pure-platinum-parfum-woody-aromatic-fragrance-for-men-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/coach-resized-Photoroom.png?v=1787397614",
-          "price": 333,
+          "price": 306,
           "badge": ""
         },
         {
@@ -4053,9 +4053,59 @@
       ]
     },
     {
+      "name": "VIKTOR & ROLF",
+      "slug": "viktor-rolf",
+      "count": 82,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/for-resized-Photoroom_41dd18b5-7fe6-4b12-9f9e-7fcda0f07ee5.png?v=1796076984",
+      "preview": [
+        {
+          "name": "Viktor & Rolf Good Fortune Elixir Intense, Fragrance For Women 50ml",
+          "handle": "viktor-rolf-good-fortune-elixir-intense-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/for-resized-Photoroom_41dd18b5-7fe6-4b12-9f9e-7fcda0f07ee5.png?v=1796076984",
+          "price": 195,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf Gift Set For Men",
+          "handle": "viktor-and-rolf-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/spice-resized-Photoroom_4a5500c1-84a5-4ad1-86bf-e077ae88a95f.png?v=1795899300",
+          "price": 315,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf Spice bomb Metallic Musk Pour Homme Eau de Parfum, Oriental Spicy Fragrance For Men 50ml",
+          "handle": "viktor-and-rolf-spice-bomb-metallic-musk-pour-homme-eau-de-parfum-for-men-spicy-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_And_Rolf_Spice_bomb_Metallic_Musk_Pour_Homme_Eau_de_Parfum_Oriental_Spicy_Fragrance_For_Men_50ml-Photoroom.png?v=1787720154",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf  Flowerbomb Frozen Flower Limited Edition Eau de Parfum, Oriental Floral Fragrance For Women 100ml",
+          "handle": "viktor-and-rolf-flowerbomb-frozen-flower-limited-edition-eau-de-parfum-for-women-floral-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/frozen-removebg-preview.png?v=1784882631",
+          "price": 389,
+          "badge": ""
+        },
+        {
+          "name": "Viktor And Rolf Flower bomb Eau de Parfum, For Women 30ml",
+          "handle": "viktor-and-rolf-flower-bomb-eau-de-parfum-for-women-floral-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/30-removebg-p.png?v=1786612535",
+          "price": 241,
+          "badge": ""
+        },
+        {
+          "name": "Viktor & Rolf Flowerbomb Pretty Peony Eau De Parfum For Women-  Floral Fruity Perfume 50ml",
+          "handle": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-for-women-floral-fruity-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/1771249285-53807800.jpg?v=1781629178",
+          "price": 296,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Dunhill",
       "slug": "dunhill",
-      "count": 83,
+      "count": 82,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dunhil.png?v=1783496575",
       "preview": [
         {
@@ -4098,56 +4148,6 @@
           "handle": "dunhill-desire-red-gift-set-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DunhillDesireRed_M_2pc_EDT100ml_BodySpray226ml_Set.webp?v=1700140384",
           "price": 144,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "VIKTOR & ROLF",
-      "slug": "viktor-rolf",
-      "count": 82,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/for-resized-Photoroom_41dd18b5-7fe6-4b12-9f9e-7fcda0f07ee5.png?v=1796076984",
-      "preview": [
-        {
-          "name": "Viktor & Rolf Good Fortune Elixir Intense, Fragrance For Women 50ml",
-          "handle": "viktor-rolf-good-fortune-elixir-intense-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/for-resized-Photoroom_41dd18b5-7fe6-4b12-9f9e-7fcda0f07ee5.png?v=1796076984",
-          "price": 200,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf Gift Set For Men",
-          "handle": "viktor-and-rolf-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/spice-resized-Photoroom_4a5500c1-84a5-4ad1-86bf-e077ae88a95f.png?v=1795899300",
-          "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf Spice bomb Metallic Musk Pour Homme Eau de Parfum, Oriental Spicy Fragrance For Men 50ml",
-          "handle": "viktor-and-rolf-spice-bomb-metallic-musk-pour-homme-eau-de-parfum-for-men-spicy-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Viktor_And_Rolf_Spice_bomb_Metallic_Musk_Pour_Homme_Eau_de_Parfum_Oriental_Spicy_Fragrance_For_Men_50ml-Photoroom.png?v=1787720154",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf  Flowerbomb Frozen Flower Limited Edition Eau de Parfum, Oriental Floral Fragrance For Women 100ml",
-          "handle": "viktor-and-rolf-flowerbomb-frozen-flower-limited-edition-eau-de-parfum-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/frozen-removebg-preview.png?v=1784882631",
-          "price": 389,
-          "badge": ""
-        },
-        {
-          "name": "Viktor And Rolf Flower bomb Eau de Parfum, For Women 30ml",
-          "handle": "viktor-and-rolf-flower-bomb-eau-de-parfum-for-women-floral-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/30-removebg-p.png?v=1786612535",
-          "price": 241,
-          "badge": ""
-        },
-        {
-          "name": "Viktor & Rolf Flowerbomb Pretty Peony Eau De Parfum For Women-  Floral Fruity Perfume 50ml",
-          "handle": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-for-women-floral-fruity-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/1771249285-53807800.jpg?v=1781629178",
-          "price": 296,
           "badge": ""
         }
       ]
@@ -4503,6 +4503,56 @@
       ]
     },
     {
+      "name": "Davidoff",
+      "slug": "davidoff",
+      "count": 73,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/davidoffcool-resized-Photoroom.png?v=1798289566",
+      "preview": [
+        {
+          "name": "Davidoff Cool Elixir Floral Vanilla Parfum Intense, For Women 50ml",
+          "handle": "davidoff-cool-elixir-floral-vanilla-parfum-intense-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/davidoffcool-resized-Photoroom.png?v=1798289566",
+          "price": 148,
+          "badge": ""
+        },
+        {
+          "name": "Davidoff Indigo Eau de Toilette, Fragrance For Men 60ml",
+          "handle": "davidoff-indigo-eau-de-toilette-fragrance-for-men-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/indigoo-resized-Photoroom.png?v=1795639994",
+          "price": 93,
+          "badge": ""
+        },
+        {
+          "name": "Davidoff Cool Elixir Parfum Intense, Oriental Fougere Fragrance For Women 50ml",
+          "handle": "davidoff-cool-elixir-parfum-intense-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Davidoff_Cool_Elixir_Parfum_Intense_Oriental_Fougere_Fragrance_For_Women_50ml-Photoroom.png?v=1791546983",
+          "price": 158,
+          "badge": ""
+        },
+        {
+          "name": "Davidoff Cool Water Intense Eau De Parfum For Men - Amber Perfume 40ml",
+          "handle": "davidoff-cool-water-intense-eau-de-parfum-for-men-amber-perfume-40ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cool-resized-Photoroom_692e61c3-1c3a-48bb-bbbc-821ccf59cc9e.png?v=1790714209",
+          "price": 84,
+          "badge": ""
+        },
+        {
+          "name": "Davidoff Cool Water Parfum For Men - Earthy & Woody Perfume 50ml",
+          "handle": "davidoff-cool-water-parfum-for-men-earthy-woody-perfume-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/davidoff_cool_water_for_men_parfum_50ml_2_jpg.webp?v=1766826297",
+          "price": 111,
+          "badge": ""
+        },
+        {
+          "name": "Davidoff Cool Water Oceanic Edition For Her Eau De Toilette For Women - Floral Aquatic Perfume 100ml",
+          "handle": "davidoff-cool-water-oceanic-edition-for-her-eau-de-toilette-for-women-floral-aquatic-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305009005.jpg?v=1760522201",
+          "price": 140,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Frederic Malle",
       "slug": "frederic-malle",
       "count": 73,
@@ -4548,56 +4598,6 @@
           "handle": "frederic-malle-leau-dhiver-eau-de-toilette-for-unisex-floral-woody-musk-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/254163-1000961686-1.jpg?v=1763477402",
           "price": 971,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Davidoff",
-      "slug": "davidoff",
-      "count": 72,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/indigoo-resized-Photoroom.png?v=1795639994",
-      "preview": [
-        {
-          "name": "Davidoff Indigo Eau de Toilette, Fragrance For Men 60ml",
-          "handle": "davidoff-indigo-eau-de-toilette-fragrance-for-men-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/indigoo-resized-Photoroom.png?v=1795639994",
-          "price": 93,
-          "badge": ""
-        },
-        {
-          "name": "Davidoff Cool Elixir Parfum Intense, Oriental Fougere Fragrance For Women 50ml",
-          "handle": "davidoff-cool-elixir-parfum-intense-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Davidoff_Cool_Elixir_Parfum_Intense_Oriental_Fougere_Fragrance_For_Women_50ml-Photoroom.png?v=1791546983",
-          "price": 158,
-          "badge": ""
-        },
-        {
-          "name": "Davidoff Cool Water Intense Eau De Parfum For Men - Amber Perfume 40ml",
-          "handle": "davidoff-cool-water-intense-eau-de-parfum-for-men-amber-perfume-40ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cool-resized-Photoroom_692e61c3-1c3a-48bb-bbbc-821ccf59cc9e.png?v=1790714209",
-          "price": 84,
-          "badge": ""
-        },
-        {
-          "name": "Davidoff Cool Water Parfum For Men - Earthy & Woody Perfume 50ml",
-          "handle": "davidoff-cool-water-parfum-for-men-earthy-woody-perfume-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/davidoff_cool_water_for_men_parfum_50ml_2_jpg.webp?v=1766826297",
-          "price": 111,
-          "badge": ""
-        },
-        {
-          "name": "Davidoff Cool Water Oceanic Edition For Her Eau De Toilette For Women - Floral Aquatic Perfume 100ml",
-          "handle": "davidoff-cool-water-oceanic-edition-for-her-eau-de-toilette-for-women-floral-aquatic-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305009005.jpg?v=1760522201",
-          "price": 140,
-          "badge": ""
-        },
-        {
-          "name": "Davidoff Cool Water Oceanic Edition Eau De Toilette For Men - Aromatic Aquatic Perfume 125ml",
-          "handle": "davidoff-cool-water-oceanic-edition-eau-de-toilette-for-men-aromatic-aquatic-perfume-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616305008879.jpg?v=1760519415",
-          "price": 135,
           "badge": ""
         }
       ]
@@ -6162,7 +6162,7 @@
           "name": "Ormonde Jayne Sakura Eau De Parfum For Unisex - Floral Perfume 88ml",
           "handle": "ormonde-jayne-sakura-eau-de-parfum-for-unisex-floral-perfume-88ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sakura-front-flat-resized-Photoroom.png?v=1793010107",
-          "price": 613,
+          "price": 603,
           "badge": ""
         },
         {
@@ -6362,7 +6362,7 @@
           "name": "Escada Brisa Cubana Limited Edition Eau de Toilette Rollerball, Fragrance For Women 10ml",
           "handle": "escada-brisa-cubana-limited-edition-eau-de-toilette-rollerball-fragrance-for-women-10ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/brisaaaa-resized-Photoroom.png?v=1795731062",
-          "price": 48,
+          "price": 44,
           "badge": ""
         },
         {
@@ -7783,7 +7783,7 @@
           "name": "Van Cleef & Arpels Coll Extraordinaire Musc De Soie Perfume For Unisex EDP 75ml",
           "handle": "van-cleef-arpels-coll-extraordinaire-musc-de-soie-perfume-for-unisex-edp-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/cl-resized_2_-Photoroom.png?v=1791269869",
-          "price": 603,
+          "price": 622,
           "badge": ""
         },
         {
@@ -7933,7 +7933,7 @@
           "name": "Floris Golden Amber Eau De Parfum For Unisex - Oriental Perfume 100ml",
           "handle": "floris-golden-amber-eau-de-parfum-for-unisex-oriental-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/886266641047-_bottle.jpg?v=1763459321",
-          "price": 399,
+          "price": 380,
           "badge": ""
         },
         {
@@ -9676,7 +9676,7 @@
           "name": "John Varvatos Xx Intense For Men EDP 75ml",
           "handle": "john-varvatos-xx-intense-for-men-edp-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/z-resized-Photoroom_feb925f3-c985-4119-b4fa-d9048fdee7f1.png?v=1792532688",
-          "price": 130,
+          "price": 126,
           "badge": ""
         },
         {
@@ -11790,7 +11790,7 @@
           "name": "Goldfield & Banks White Sandalwood Perfume For Unisex Perfume Concentrate 100ml",
           "handle": "goldfield-banks-white-sandalwood-perfume-for-unisex-perfume-concentrate-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GOL-BO00101.jpg?v=1746776329",
-          "price": 517,
+          "price": 540,
           "badge": ""
         },
         {
@@ -13653,6 +13653,56 @@
       ]
     },
     {
+      "name": "Comme Des Gracon",
+      "slug": "comme-des-gracon",
+      "count": 17,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/zerooo-resized-Photoroom.png?v=1798289309",
+      "preview": [
+        {
+          "name": "Comme des Garçons Zero Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "comme-des-garcons-zero-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/zerooo-resized-Photoroom.png?v=1798289309",
+          "price": 362,
+          "badge": ""
+        },
+        {
+          "name": "Comme des GarÃ§ons Copper Eau de Parfum For Men And Women Woody 100ml",
+          "handle": "comme-des-garcons-copper-eau-de-parfum-for-men-and-women-woody-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/copper-resized-Photoroom.png?v=1787500576",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In The Futureâ€¦ Eau de Toilette For Men And Women Citrus 100ml",
+          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-the-future-eau-de-toilette-for-men-and-women-citrus-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inthefuture.webp?v=1772551993",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In Fifteen Minutes Everybody Will Be Famous Eau de Toilette For Men And Women Citrus 100ml",
+          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-fifteen-minutes-everybody-will-be-famous-eau-de-toilette-for-men-and-women-citrus-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fifteen.jpg?v=1772551767",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: If Everybody Is Not A Beauty, Then Nobody Is Eau de Toilette For Men And Women Citrus 100ml",
+          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-if-everybody-is-not-a-beauty-then-nobody-is-eau-de-toilette-for-men-and-women-citrus-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/everybody.webp?v=1772551544",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: I Never Read, I Just Look At Pictures Eau de Toilette For Men And Women Citrus 100ml",
+          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-i-never-read-i-just-look-at-pictures-eau-de-toilette-for-men-and-women-citrus-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/read.webp?v=1772551323",
+          "price": 259,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "La Manufacture",
       "slug": "la-manufacture",
       "count": 17,
@@ -13762,7 +13812,7 @@
           "name": "StÃ©phane Humbert Lucas The Queen and the Viper Edp For Men And Women Oriental 50ml",
           "handle": "stephane-humbert-lucas-the-queen-and-the-viper-edp-for-men-and-women-oriental-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Stephane_Humbert_Lucas_The_Queen_and_the_Viper_Edp_For_Men_And_Women_Oriental_50ml-Photoroom.png?v=1791382641",
-          "price": 741,
+          "price": 732,
           "badge": ""
         },
         {
@@ -13776,7 +13826,7 @@
           "name": "StÃ©phane Humbert Lucas Sand Dance Edp For Men And Women Woody 50ml",
           "handle": "stephane-humbert-lucas-sand-dance-edp-for-men-and-women-woody-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sanddance-resized-Photoroom.png?v=1793010595",
-          "price": 741,
+          "price": 732,
           "badge": ""
         },
         {
@@ -13790,14 +13840,14 @@
           "name": "StÃ©phane Humbert Lucas God of Fire Edp For Men Woody 50ml",
           "handle": "stephane-humbert-lucas-god-of-fire-edp-for-men-woody-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/godof-resized-Photoroom.png?v=1793010810",
-          "price": 903,
+          "price": 877,
           "badge": ""
         },
         {
           "name": "Stephane Humbert Lucas Sea My Love Eau De Parfum For Unisex - Woody Aquatic Perfume 50ml",
           "handle": "stephane-humbert-lucas-sea-my-love-eau-de-parfum-for-unisex-woody-aquatic-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Packshot-site-SML-face.png?v=1763303885",
-          "price": 741,
+          "price": 732,
           "badge": ""
         }
       ]
@@ -14353,56 +14403,6 @@
       ]
     },
     {
-      "name": "Comme Des Gracon",
-      "slug": "comme-des-gracon",
-      "count": 16,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/copper-resized-Photoroom.png?v=1787500576",
-      "preview": [
-        {
-          "name": "Comme des GarÃ§ons Copper Eau de Parfum For Men And Women Woody 100ml",
-          "handle": "comme-des-garcons-copper-eau-de-parfum-for-men-and-women-woody-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/copper-resized-Photoroom.png?v=1787500576",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In The Futureâ€¦ Eau de Toilette For Men And Women Citrus 100ml",
-          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-the-future-eau-de-toilette-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inthefuture.webp?v=1772551993",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: In Fifteen Minutes Everybody Will Be Famous Eau de Toilette For Men And Women Citrus 100ml",
-          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-in-fifteen-minutes-everybody-will-be-famous-eau-de-toilette-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fifteen.jpg?v=1772551767",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: If Everybody Is Not A Beauty, Then Nobody Is Eau de Toilette For Men And Women Citrus 100ml",
-          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-if-everybody-is-not-a-beauty-then-nobody-is-eau-de-toilette-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/everybody.webp?v=1772551544",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: I Never Read, I Just Look At Pictures Eau de Toilette For Men And Women Citrus 100ml",
-          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-i-never-read-i-just-look-at-pictures-eau-de-toilette-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/read.webp?v=1772551323",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Comme des GarÃ§ons Andy Warholâ€™s Youâ€™re In: I Never Fall Apartâ€¦ Eau de Toilette For Men And Women Citrus 100ml",
-          "handle": "comme-des-garcons-andy-warhol-s-you-re-in-i-never-fall-apart-eau-de-toilette-for-men-and-women-citrus-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/never-removebg-preview.png?v=1772551049",
-          "price": 259,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Salvador Dali",
       "slug": "salvador-dali",
       "count": 16,
@@ -14862,7 +14862,7 @@
           "name": "Giardini di Toscana Verde Respiro Eau de Parfum, Fragrance For Men And Women 100ml",
           "handle": "giardini-di-toscana-verde-respiro-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ved-resized-Photoroom.png?v=1795953198",
-          "price": 632,
+          "price": 577,
           "badge": ""
         },
         {
@@ -14890,7 +14890,7 @@
           "name": "Giardini Di Toscana Rosso Rubino Perfume For Unisex EDP 100ml",
           "handle": "giardini-di-toscana-rosso-rubino-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/DUCC-resized-Photoroom.png?v=1792758825",
-          "price": 522,
+          "price": 504,
           "badge": ""
         },
         {
@@ -18253,6 +18253,56 @@
       ]
     },
     {
+      "name": "ASSAF",
+      "slug": "assaf",
+      "count": 10,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/the.png?v=1798139061",
+      "preview": [
+        {
+          "name": "Assaf Noble Intense The Originals Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "assaf-noble-intense-the-originals-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/the.png?v=1798139061",
+          "price": 111,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Noble Eau de Parfum, Fragrance For Men And Women 200ml",
+          "handle": "assaf-noble-eau-de-parfum-fragrance-for-men-and-women-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/noble-resized-Photoroom.png?v=1798131475",
+          "price": 130,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Hook Blue Eau de Parfum. Fragrance For Men And Women 200ml",
+          "handle": "assaf-hook-blue-eau-de-parfum-fragrance-for-men-and-women-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hh-resized-Photoroom_98bb50ac-fae0-4ac8-94a3-bbc3ed901b9f.png?v=1798130194",
+          "price": 130,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Alex Enable Eau de Parfum, Fragrance For Men 100ml",
+          "handle": "assaf-alex-enable-eau-de-parfum-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alexxx-resized-Photoroom.png?v=1798128540",
+          "price": 121,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Strike Black Eau de Parfum, Fragrance For Women And Men 125ml",
+          "handle": "assaf-strike-black-eau-de-parfum-woody-spicy-fragrance-for-women-and-men-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/strike-resized-Photoroom.png?v=1794124838",
+          "price": 210,
+          "badge": ""
+        },
+        {
+          "name": "Assaf Gift Set For Men And Women",
+          "handle": "assaf-gift-set-for-men-and-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/glasses-resized-Photoroom.png?v=1787507562",
+          "price": 315,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "MAJOURI",
       "slug": "majouri",
       "count": 10,
@@ -18540,7 +18590,7 @@
           "name": "Marc Antoine Barrois Ganymede Perfume For Unisex EDP 30ml",
           "handle": "marc-antoine-barrois-ganymede-perfume-for-unisex-edp-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/MarcAntoineBarroisGanymede_U_Edp30Ml.jpg?v=1704703584",
-          "price": 500,
+          "price": 640,
           "badge": ""
         },
         {
@@ -20253,56 +20303,6 @@
       ]
     },
     {
-      "name": "ASSAF",
-      "slug": "assaf",
-      "count": 8,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hh-resized-Photoroom_98bb50ac-fae0-4ac8-94a3-bbc3ed901b9f.png?v=1798130194",
-      "preview": [
-        {
-          "name": "Assaf Hook Blue Eau de Parfum. Fragrance For Men And Women 200ml",
-          "handle": "assaf-hook-blue-eau-de-parfum-fragrance-for-men-and-women-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hh-resized-Photoroom_98bb50ac-fae0-4ac8-94a3-bbc3ed901b9f.png?v=1798130194",
-          "price": 130,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Alex Enable Eau de Parfum, Fragrance For Men 100ml",
-          "handle": "assaf-alex-enable-eau-de-parfum-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/alexxx-resized-Photoroom.png?v=1798128540",
-          "price": 121,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Strike Black Eau de Parfum, Fragrance For Women And Men 125ml",
-          "handle": "assaf-strike-black-eau-de-parfum-woody-spicy-fragrance-for-women-and-men-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/strike-resized-Photoroom.png?v=1794124838",
-          "price": 210,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Gift Set For Men And Women",
-          "handle": "assaf-gift-set-for-men-and-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/glasses-resized-Photoroom.png?v=1787507562",
-          "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Wild Colt Tobacco Eau De Parfum For Unisex - Floral Woody Musk Perfume 200ml",
-          "handle": "assaf-wild-colt-tobacco-eau-de-parfum-for-unisex-floral-woody-musk-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Wild-Colt-Tobacco-200ml-EDP-by-Assaf-resized-Photoroom.png?v=1790068374",
-          "price": 173,
-          "badge": ""
-        },
-        {
-          "name": "Assaf Wild Colt Eau De Parfum For Unisex -Oriental Woody Perfume 200ml",
-          "handle": "assaf-wild-colt-eau-de-parfum-for-unisex-oriental-woody-perfume-200ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/WILD-resized-Photoroom_9660ce74-11f3-4a93-8f11-2e2972434411.png?v=1790111444",
-          "price": 173,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Caneza",
       "slug": "caneza",
       "count": 8,
@@ -20490,7 +20490,7 @@
           "name": "Al Malakia Mystery of Happiness Eau De Parfum For Unisex - Fruityâ€‘Floralâ€¯ Perfume 100ml",
           "handle": "al-malakia-mystery-of-happiness-eau-de-parfum-for-unisex-fruity-floral-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/myyy-resized-Photoroom.png?v=1792872606",
-          "price": 162,
+          "price": 167,
           "badge": ""
         },
         {
@@ -22512,42 +22512,42 @@
           "name": "Joyau Unique & Sensoriel Ultrahot Unisex Parfum 100 Ml",
           "handle": "joyau-unique-sensoriel-ultrahot-unisex-parfum-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_ultrahot_u_parfum_100_ml_fr.jpg?v=1633535293",
-          "price": 407,
+          "price": 370,
           "badge": ""
         },
         {
           "name": "Joyau Unique & Sensoriel Superfusion Unisex Parfum 100 Ml",
           "handle": "joyau-unique-sensoriel-superfusion-unisex-parfum-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_superfusion_u_parfum_100_ml_fr.jpg?v=1624501553",
-          "price": 407,
+          "price": 370,
           "badge": ""
         },
         {
           "name": "Joyau Unique & Sensoriel Sopoudrage Unisex Parfum 100 Ml",
           "handle": "joyau-unique-sensoriel-sopoudrage-unisex-parfum-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_sopoudrage_u_parfum_100_ml.jpg?v=1624501531",
-          "price": 407,
+          "price": 370,
           "badge": ""
         },
         {
           "name": "Joyau Unique & Sensoriel Sexycrush Unisex Parfum 100 Ml",
           "handle": "joyau-unique-sensoriel-sexycrush-unisex-parfum-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_sexycrush_u_parfum_100_ml.jpg?v=1624501509",
-          "price": 407,
+          "price": 370,
           "badge": ""
         },
         {
           "name": "Joyau Unique & Sensoriel Rosamonda Unisex Parfum 75 Ml",
           "handle": "joyau-unique-sensoriel-rosamonda-unisex-parfum-75-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_rosamonda_u_parfum_75_ml..jpg?v=1624501495",
-          "price": 463,
+          "price": 418,
           "badge": ""
         },
         {
           "name": "Joyau Unique & Sensoriel Noiressence Unisex Parfum 100 Ml",
           "handle": "joyau-unique-sensoriel-noiressence-unisex-parfum-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_noiressence_u_parfum_100_ml.jpg?v=1624501480",
-          "price": 407,
+          "price": 370,
           "badge": ""
         }
       ]
