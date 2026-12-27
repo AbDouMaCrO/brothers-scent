@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:51:46.228Z",
+  "generated_at": "2026-12-27T21:19:18.641Z",
   "total_brands": 888,
   "brands": [
     {
@@ -255,7 +255,7 @@
     {
       "name": "Bvlgari",
       "slug": "bvlgari",
-      "count": 349,
+      "count": 348,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/omniaaaa-resized-Photoroom.png?v=1798195034",
       "preview": [
         {
@@ -605,9 +605,16 @@
     {
       "name": "Givenchy",
       "slug": "givenchy",
-      "count": 256,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ois-resized-Photoroom.png?v=1798388964",
+      "count": 257,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fete-Photoroom.png?v=1798394937",
       "preview": [
+        {
+          "name": "Givenchy Trouble Fête Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "givenchy-trouble-fete",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fete-Photoroom.png?v=1798394937",
+          "price": 1338,
+          "badge": ""
+        },
         {
           "name": "Givenchy Oiseau Rare Eau de Parfum, Fragrance For Men And Women 100ml",
           "handle": "givenchy-oiseau-rare-eau-de-parfum-fragrance-for-men-and-women-100ml",
@@ -641,13 +648,6 @@
           "handle": "givenchy-l-interdit-eau-de-parfum-fragrance-for-women-12-5ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/givv.png?v=1797591920",
           "price": 64,
-          "badge": ""
-        },
-        {
-          "name": "Givenchy Irresistible Nectar Eau de Parfum, Fragrance For Women 12.5ml Refillable",
-          "handle": "givenchy-irresistible-nectar-eau-de-parfum-fragrance-for-women-12-5ml-refillable",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/irre-resized-Photoroom.png?v=1795958897",
-          "price": 76,
           "badge": ""
         }
       ]
@@ -955,9 +955,16 @@
     {
       "name": "Guerlain",
       "slug": "guerlain",
-      "count": 238,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vet-resized-Photoroom_4bdf3bf2-cf7f-47c1-9190-73d446d775dc.png?v=1795966994",
+      "count": 239,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sha.png?v=1798401560",
       "preview": [
+        {
+          "name": "Guerlain Shalimar L'Essence Eau de Parfum Intense, Fragrance For Women 90ml",
+          "handle": "guerlain-shalimar-lessence-eau-de-parfum-intense-fragrance-for-women-90ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sha.png?v=1798401560",
+          "price": 732,
+          "badge": ""
+        },
         {
           "name": "Guerlain Vétiver Eau de Toilette, Fragrance For Men 150ml",
           "handle": "guerlain-vetiver-eau-de-toilette-fragrance-for-men-150ml",
@@ -991,63 +998,6 @@
           "handle": "guerlain-gift-set-for-women-oriental",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shalimar___250919-resized-Photoroom.png?v=1791060516",
           "price": 444,
-          "badge": ""
-        },
-        {
-          "name": "Guerlain La Petite Robe Noire Eau De Parfum Intense For Women - Floral Fruity Gourmand Perfume 75ml",
-          "handle": "guerlain-la-petite-robe-noire-eau-de-parfum-intense-for-women-floral-fruity-gourmand-perfume-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/robeeee-resized-Photoroom.png?v=1793012077",
-          "price": 259,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Burberry",
-      "slug": "burberry",
-      "count": 229,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vanila-resized-Photoroom_6bc941fa-1d3e-4c02-a5e0-4bad31494400.png?v=1798194499",
-      "preview": [
-        {
-          "name": "Burberry Goddess Amber Vanilla Eau de Parfum Intense, Fragrance For Women 50ml Refillable",
-          "handle": "burberry-goddess-amber-vanilla-eau-de-parfum-intense-fragrance-for-women-50ml-refillable",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vanila-resized-Photoroom_6bc941fa-1d3e-4c02-a5e0-4bad31494400.png?v=1798194499",
-          "price": 352,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Gift Set For Men",
-          "handle": "burberry-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
-          "price": 389,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Gold Parfum For Women Fruity 100ml",
-          "handle": "burberry-gold-parfum-for-women-fruity-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golddd-resized-Photoroom.png?v=1790356629",
-          "price": 446,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Goddess Amber Vanilla Intense Eau de Parfum For Women Amber 100ml",
-          "handle": "burberry-goddess-amber-vanilla-intense-eau-de-parfum-for-women-amber-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/go.jpg?v=1782532054",
-          "price": 446,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Her Parfum For Women-Oriental Vanilla Perfume 100ml",
-          "handle": "burberry-her-parfum-for-women-oriental-vanilla-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hee-resized-Photoroom_a0ea5134-ca89-43fd-b6d0-5bb292d7eb64.png?v=1792262459",
-          "price": 438,
-          "badge": ""
-        },
-        {
-          "name": "Burberry Hero  Parfum Intense For Men- Woody Spicy Perfume 200ml Refill",
-          "handle": "burberry-hero-parfum-intense-for-men-woody-spicy-perfume-200ml-refill",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heeeeeee-resized-Photoroom.png?v=1792262622",
-          "price": 497,
           "badge": ""
         }
       ]
@@ -1098,6 +1048,56 @@
           "handle": "xerjoff-louis-xv-1722-parfum-for-unisex-oriental-woody-perfume-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gallery-xerjoff-louisxv-eau-de-parfum-50ml.png?v=1767178345",
           "price": 820,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Burberry",
+      "slug": "burberry",
+      "count": 227,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vanila-resized-Photoroom_6bc941fa-1d3e-4c02-a5e0-4bad31494400.png?v=1798194499",
+      "preview": [
+        {
+          "name": "Burberry Goddess Amber Vanilla Eau de Parfum Intense, Fragrance For Women 50ml Refillable",
+          "handle": "burberry-goddess-amber-vanilla-eau-de-parfum-intense-fragrance-for-women-50ml-refillable",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vanila-resized-Photoroom_6bc941fa-1d3e-4c02-a5e0-4bad31494400.png?v=1798194499",
+          "price": 352,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Gift Set For Men",
+          "handle": "burberry-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heroo-removebg-preview.png?v=1784820127",
+          "price": 389,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Gold Parfum For Women Fruity 100ml",
+          "handle": "burberry-gold-parfum-for-women-fruity-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/golddd-resized-Photoroom.png?v=1790356629",
+          "price": 446,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Goddess Amber Vanilla Intense Eau de Parfum For Women Amber 100ml",
+          "handle": "burberry-goddess-amber-vanilla-intense-eau-de-parfum-for-women-amber-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/go.jpg?v=1782532054",
+          "price": 446,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Her Parfum For Women-Oriental Vanilla Perfume 100ml",
+          "handle": "burberry-her-parfum-for-women-oriental-vanilla-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hee-resized-Photoroom_a0ea5134-ca89-43fd-b6d0-5bb292d7eb64.png?v=1792262459",
+          "price": 438,
+          "badge": ""
+        },
+        {
+          "name": "Burberry Hero  Parfum Intense For Men- Woody Spicy Perfume 200ml Refill",
+          "handle": "burberry-hero-parfum-intense-for-men-woody-spicy-perfume-200ml-refill",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/heeeeeee-resized-Photoroom.png?v=1792262622",
+          "price": 497,
           "badge": ""
         }
       ]
@@ -3797,7 +3797,7 @@
           "name": "Ahmed Al Maghribi Ghaf Eau De Parfum For Unisex-Oriental Woody Perfume 100ml",
           "handle": "ahmed-al-maghribi-ghaf-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ga-resized-Photoroom.png?v=1787739812",
-          "price": 111,
+          "price": 124,
           "badge": "SALE"
         }
       ]
@@ -4703,56 +4703,6 @@
       ]
     },
     {
-      "name": "Boucheron",
-      "slug": "boucheron",
-      "count": 66,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amber-resized-Photoroom_088db31b-a394-48d0-812b-50c087857073.png?v=1795801411",
-      "preview": [
-        {
-          "name": "Boucheron Ambre d'Alexandrie Perfumed Candle, 140g",
-          "handle": "boucheron-ambre-dalexandrie-perfumed-candle-140g",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amber-resized-Photoroom_088db31b-a394-48d0-812b-50c087857073.png?v=1795801411",
-          "price": 48,
-          "badge": ""
-        },
-        {
-          "name": "Boucheron Quatre Pour Femme Gift Set For Women",
-          "handle": "boucheron-quatre-gift-set-for-women-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/c78c57ae-4073-4f00-8199-558086c92b64-1000x1000-0vBj8ha6dU6kKva17zEfDgq3Lj0jx2ubKxLW6tsn.jpg?v=1767276503",
-          "price": 239,
-          "badge": ""
-        },
-        {
-          "name": "Boucheron Pour Homme For Men Set EDT 100ml + Aftershave Balm 100ml",
-          "handle": "boucheron-pour-homme-for-men-set-edt-100ml-aftershave-balm-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3577582000034_1.jpg?v=1742335035",
-          "price": 124,
-          "badge": ""
-        },
-        {
-          "name": "Boucheron Feve Tonka De Canaima Perfumed Candle 140g",
-          "handle": "boucheron-feve-tonka-de-canaima-perfumed-candle-140g",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460132398.jpg?v=1741809437",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Boucheron Singulier Pour Homme For Men Set EDP 100ml + EDP 7.5 ml + All Over Shower Gel 100ml",
-          "handle": "boucheron-singulier-pour-homme-for-men-set-edp-100ml-edp-7-5-ml-all-over-shower-gel-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460140508_1.jpg?v=1736328122",
-          "price": 216,
-          "badge": ""
-        },
-        {
-          "name": "Boucheron Quatre Iconic Pour Femme For Women Set EDP 100ml + Prfm Body Lotion 100ml + Prfm Bath & Shower Gel 100ml",
-          "handle": "boucheron-quatre-iconic-pour-femme-for-women-set-edp-100ml-prfm-body-lotion-100ml-prfm-bath-shower-gel-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460140478.jpg?v=1736326269",
-          "price": 212,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Swiss Arabian",
       "slug": "swiss-arabian",
       "count": 66,
@@ -4848,6 +4798,56 @@
           "handle": "roberto-cavalli-eau-de-parfum-for-women-oriental-floral-perfume-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/QR7TQ_SQ1_0000000099_N_A_SLf.webp?v=1779720227",
           "price": 136,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Boucheron",
+      "slug": "boucheron",
+      "count": 65,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amber-resized-Photoroom_088db31b-a394-48d0-812b-50c087857073.png?v=1795801411",
+      "preview": [
+        {
+          "name": "Boucheron Ambre d'Alexandrie Perfumed Candle, 140g",
+          "handle": "boucheron-ambre-dalexandrie-perfumed-candle-140g",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amber-resized-Photoroom_088db31b-a394-48d0-812b-50c087857073.png?v=1795801411",
+          "price": 48,
+          "badge": ""
+        },
+        {
+          "name": "Boucheron Quatre Pour Femme Gift Set For Women",
+          "handle": "boucheron-quatre-gift-set-for-women-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/c78c57ae-4073-4f00-8199-558086c92b64-1000x1000-0vBj8ha6dU6kKva17zEfDgq3Lj0jx2ubKxLW6tsn.jpg?v=1767276503",
+          "price": 239,
+          "badge": ""
+        },
+        {
+          "name": "Boucheron Pour Homme For Men Set EDT 100ml + Aftershave Balm 100ml",
+          "handle": "boucheron-pour-homme-for-men-set-edt-100ml-aftershave-balm-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3577582000034_1.jpg?v=1742335035",
+          "price": 124,
+          "badge": ""
+        },
+        {
+          "name": "Boucheron Feve Tonka De Canaima Perfumed Candle 140g",
+          "handle": "boucheron-feve-tonka-de-canaima-perfumed-candle-140g",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460132398.jpg?v=1741809437",
+          "price": 101,
+          "badge": ""
+        },
+        {
+          "name": "Boucheron Singulier Pour Homme For Men Set EDP 100ml + EDP 7.5 ml + All Over Shower Gel 100ml",
+          "handle": "boucheron-singulier-pour-homme-for-men-set-edp-100ml-edp-7-5-ml-all-over-shower-gel-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460140508_1.jpg?v=1736328122",
+          "price": 216,
+          "badge": ""
+        },
+        {
+          "name": "Boucheron Quatre Iconic Pour Femme For Women Set EDP 100ml + Prfm Body Lotion 100ml + Prfm Bath & Shower Gel 100ml",
+          "handle": "boucheron-quatre-iconic-pour-femme-for-women-set-edp-100ml-prfm-body-lotion-100ml-prfm-bath-shower-gel-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3386460140478.jpg?v=1736326269",
+          "price": 212,
           "badge": ""
         }
       ]
@@ -9353,56 +9353,6 @@
       ]
     },
     {
-      "name": "St Dupont",
-      "slug": "st-dupont",
-      "count": 27,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-      "preview": [
-        {
-          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
-          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-          "price": 116,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
-          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
-          "price": 14,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
-          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
-          "price": 204,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
-          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
-          "price": 86,
-          "badge": ""
-        },
-        {
-          "name": "ST Dupont Miss Dupont Edp 75ml",
-          "handle": "st-dupont-miss-dupont-edp-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
-          "price": 97,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
-          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
-          "price": 174,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "L'Artisan",
       "slug": "lartisan",
       "count": 26,
@@ -9448,6 +9398,56 @@
           "handle": "lartisan-parfumeur-il-etait-un-bois-eau-de-parfum-for-men-woody-perfume-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/1PACKSHOT_100ML_149ML_5000X5000_IlEtaitunBois_EDP_100ml_Bottle.png?v=1757658935",
           "price": 781,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "St Dupont",
+      "slug": "st-dupont",
+      "count": 26,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+      "preview": [
+        {
+          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
+          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
+          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
+          "price": 14,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
+          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
+          "price": 204,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
+          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
+          "price": 86,
+          "badge": ""
+        },
+        {
+          "name": "ST Dupont Miss Dupont Edp 75ml",
+          "handle": "st-dupont-miss-dupont-edp-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
+          "price": 97,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
+          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
+          "price": 174,
           "badge": ""
         }
       ]
@@ -10198,6 +10198,56 @@
           "handle": "orlov-paris-red-shield-perfume-for-unisex-edp-75ml-refillable",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/OrlovParisRedShield_U_Edp75MlRefillable.jpg?v=1656313811",
           "price": 278,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "GOLDFIELD & BANKS",
+      "slug": "goldfield-banks",
+      "count": 23,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tales-resized-Photoroom.png?v=1798401306",
+      "preview": [
+        {
+          "name": "Goldfield And Banks Tales of Amber Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "goldfield-and-banks-tales-of-amber-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tales-resized-Photoroom.png?v=1798401306",
+          "price": 795,
+          "badge": ""
+        },
+        {
+          "name": "Goldfield And Banks Rose Magnitude Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "goldfield-and-banks-rose-magnitude-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rose-resized-Photoroom_53806ef1-f773-4b66-83a5-5d38528f3378.png?v=1798400922",
+          "price": 686,
+          "badge": ""
+        },
+        {
+          "name": "Goldfield And Banks Pacific Rock Moss 10th Anniversary Collector Edition Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "goldfield-and-banks-pacific-rock-moss-10th-anniversary-collector-edition-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rock-resized-Photoroom.png?v=1798395667",
+          "price": 567,
+          "badge": ""
+        },
+        {
+          "name": "Goldfield & Banks Pacific Rock Moss Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "goldfield-banks-pacific-rock-moss-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/moss-resized-Photoroom_c21151ee-2451-4a4d-ab29-f3647bc985c0.png?v=1795961146",
+          "price": 585,
+          "badge": ""
+        },
+        {
+          "name": "Goldfield & Banks Pacific Rock Flower Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "goldfield-banks-pacific-rock-flower-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/flo-resized-Photoroom_2ca00b7e-c26f-4007-af45-87677351ba81.png?v=1795959844",
+          "price": 567,
+          "badge": ""
+        },
+        {
+          "name": "Goldfield & Banks Ingenious Ginger Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "goldfield-banks-ingenious-ginger-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inn-resized-Photoroom.png?v=1795959520",
+          "price": 426,
           "badge": ""
         }
       ]
@@ -11798,56 +11848,6 @@
           "handle": "kayali-fleur-majesty-rose-royale-31-eau-de-parfum-floral-fruity-fragrance-for-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/fleu-resized-Photoroom.png?v=1794139287",
           "price": 739,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "GOLDFIELD & BANKS",
-      "slug": "goldfield-banks",
-      "count": 20,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/moss-resized-Photoroom_c21151ee-2451-4a4d-ab29-f3647bc985c0.png?v=1795961146",
-      "preview": [
-        {
-          "name": "Goldfield & Banks Pacific Rock Moss Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "goldfield-banks-pacific-rock-moss-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/moss-resized-Photoroom_c21151ee-2451-4a4d-ab29-f3647bc985c0.png?v=1795961146",
-          "price": 585,
-          "badge": ""
-        },
-        {
-          "name": "Goldfield & Banks Pacific Rock Flower Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "goldfield-banks-pacific-rock-flower-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/flo-resized-Photoroom_2ca00b7e-c26f-4007-af45-87677351ba81.png?v=1795959844",
-          "price": 567,
-          "badge": ""
-        },
-        {
-          "name": "Goldfield & Banks Ingenious Ginger Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "goldfield-banks-ingenious-ginger-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/inn-resized-Photoroom.png?v=1795959520",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Goldfield & Banks Desert Rosewood Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "goldfield-banks-desert-rosewood-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/desert-resized-Photoroom.png?v=1795959205",
-          "price": 540,
-          "badge": ""
-        },
-        {
-          "name": "Goldfield & Banks White Sandalwood Perfume For Unisex Perfume Concentrate 100ml",
-          "handle": "goldfield-banks-white-sandalwood-perfume-for-unisex-perfume-concentrate-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GOL-BO00101.jpg?v=1746776329",
-          "price": 540,
-          "badge": ""
-        },
-        {
-          "name": "Goldfield & Banks Desert Rosewood Perfume For Unisex Perfume Concentrate 100ml",
-          "handle": "goldfield-banks-desert-rosewood-perfume-for-unisex-perfume-concentrate-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Desert_Rosewood_100ml_-_Goldfield_Banks_Australia_-_Eau_de_Parfum.jpg?v=1746773591",
-          "price": 504,
           "badge": ""
         }
       ]
