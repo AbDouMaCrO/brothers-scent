@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:47:17.850Z",
+  "generated_at": "2026-12-28T19:49:42.674Z",
   "total_brands": 888,
   "brands": [
     {
@@ -105,9 +105,16 @@
     {
       "name": "Hermes",
       "slug": "hermes",
-      "count": 386,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tere-resized-Photoroom_a386e307-7e04-4735-9012-43f9d0626e52.png?v=1795967835",
+      "count": 387,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/h24-resized-Photoroom.png?v=1798470649",
       "preview": [
+        {
+          "name": "Hermès H24 Eau de Toilette, Fragrance For Men 175ml",
+          "handle": "hermes-h24-eau-de-toilette-fragrance-for-men-175ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/h24-resized-Photoroom.png?v=1798470649",
+          "price": 399,
+          "badge": ""
+        },
         {
           "name": "Hermès Terre d’Hermès Eau de Parfum Intense, Fragrance For Men 175ml",
           "handle": "hermes-terre-d-hermes-eau-de-parfum-intense-fragrance-for-men-175ml",
@@ -141,13 +148,6 @@
           "handle": "hermes-bel-ami-vetiver-eau-de-toilette-for-men-woody-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bel-removebg-previe.png?v=1785758792",
           "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "HermÃ¨s BarÃ©nia Pleine Fleur Edp, Chypre Fragrance For Women 100ml",
-          "handle": "hermes-barenia-pleine-fleur-edp-for-women-chypre-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/h-removebg.png?v=1786611782",
-          "price": 455,
           "badge": ""
         }
       ]
@@ -5776,7 +5776,7 @@
           "name": "Rayhaan Vantage Eau de Parfum, Fragrance For Men And Women 100ml",
           "handle": "rayhaan-vantage-eau-de-parfum-fragrance-for-men-and-women-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vantage-resized-Photoroom.png?v=1794226373",
-          "price": 98,
+          "price": 106,
           "badge": "SALE"
         },
         {
@@ -20553,56 +20553,6 @@
       ]
     },
     {
-      "name": "Ferragamo",
-      "slug": "ferragamo",
-      "count": 8,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/6ml.jpg?v=1754744553",
-      "preview": [
-        {
-          "name": "Fiamma By Salvatore Ferragamo Perfume For Women Edp 6ml",
-          "handle": "fiamma-by-salvatore-ferragamo-perfume-for-women-edp-6ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/6ml.jpg?v=1754744553",
-          "price": 28,
-          "badge": ""
-        },
-        {
-          "name": "Salvatore Ferragamo Incanto Charms For Women 30ml - Eau de Toilette",
-          "handle": "salvatore-ferragamo-incanto-charms-for-women-30ml-eau-de-toilette",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/charms-resized-Photoroom.png?v=1789553403",
-          "price": 50,
-          "badge": "SALE"
-        },
-        {
-          "name": "Salvatore Ferragamo Incanto Blue - perfume for men, 100 ml - EDT Spray",
-          "handle": "salvatore-ferragamo-incanto-blue-perfume-for-men-100-ml-edt-spray",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_incanto_blue_-_perfume_for_men_100_ml_-_edt_spray.jpg?v=1624476939",
-          "price": 102,
-          "badge": ""
-        },
-        {
-          "name": "Salvatore Ferragamo F by Ferragamo Free Time - perfume for men, 100 ml - EDT Spray",
-          "handle": "salvatore-ferragamo-f-by-ferragamo-free-time-perfume-for-men-100-ml-edt-spray",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/salvatore_ferragamo_f_by_ferragamo_free_time_-_perfume_for_men_100_ml_-_edt_spray-resized-Photoroom.png?v=1791653526",
-          "price": 126,
-          "badge": ""
-        },
-        {
-          "name": "Salvatore Ferragamo Subtil Edt 50 ml",
-          "handle": "salvatore-ferragamo-subtil-edt-50-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_subtil_edt_50_ml.jpg?v=1624453104",
-          "price": 61,
-          "badge": ""
-        },
-        {
-          "name": "Salvatore Ferragamo Incanto Amity Edt 30 ml For Women.",
-          "handle": "salvatore-ferragamo-incanto-amity-edt-30-ml-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_incanto_amity_edt_30_ml.jpg?v=1624453087",
-          "price": 47,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Cherigan",
       "slug": "cherigan",
       "count": 8,
@@ -21598,6 +21548,56 @@
           "handle": "hackett-essential-deo-spray-for-men-150ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/hacket-resized-Photoroom.png?v=1788528502",
           "price": 40,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Ferragamo",
+      "slug": "ferragamo",
+      "count": 7,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/6ml.jpg?v=1754744553",
+      "preview": [
+        {
+          "name": "Fiamma By Salvatore Ferragamo Perfume For Women Edp 6ml",
+          "handle": "fiamma-by-salvatore-ferragamo-perfume-for-women-edp-6ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/6ml.jpg?v=1754744553",
+          "price": 28,
+          "badge": ""
+        },
+        {
+          "name": "Salvatore Ferragamo Incanto Charms For Women 30ml - Eau de Toilette",
+          "handle": "salvatore-ferragamo-incanto-charms-for-women-30ml-eau-de-toilette",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/charms-resized-Photoroom.png?v=1789553403",
+          "price": 50,
+          "badge": "SALE"
+        },
+        {
+          "name": "Salvatore Ferragamo Incanto Blue - perfume for men, 100 ml - EDT Spray",
+          "handle": "salvatore-ferragamo-incanto-blue-perfume-for-men-100-ml-edt-spray",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_incanto_blue_-_perfume_for_men_100_ml_-_edt_spray.jpg?v=1624476939",
+          "price": 102,
+          "badge": ""
+        },
+        {
+          "name": "Salvatore Ferragamo F by Ferragamo Free Time - perfume for men, 100 ml - EDT Spray",
+          "handle": "salvatore-ferragamo-f-by-ferragamo-free-time-perfume-for-men-100-ml-edt-spray",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/salvatore_ferragamo_f_by_ferragamo_free_time_-_perfume_for_men_100_ml_-_edt_spray-resized-Photoroom.png?v=1791653526",
+          "price": 126,
+          "badge": ""
+        },
+        {
+          "name": "Salvatore Ferragamo Subtil Edt 50 ml",
+          "handle": "salvatore-ferragamo-subtil-edt-50-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_subtil_edt_50_ml.jpg?v=1624453104",
+          "price": 61,
+          "badge": ""
+        },
+        {
+          "name": "Salvatore Ferragamo Incanto Amity Edt 30 ml For Women.",
+          "handle": "salvatore-ferragamo-incanto-amity-edt-30-ml-for-women",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/salvatore_ferragamo_incanto_amity_edt_30_ml.jpg?v=1624453087",
+          "price": 47,
           "badge": ""
         }
       ]
