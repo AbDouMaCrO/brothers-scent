@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:49:52.388Z",
+  "generated_at": "2026-12-29T10:29:43.006Z",
   "total_brands": 889,
   "brands": [
     {
@@ -433,7 +433,7 @@
           "name": "Paco Rabanne 1 Million Black Eau de Parfum, Oriental Vanilla Fragrance For Men 100ml",
           "handle": "paco-rabanne-1-million-black-eau-de-parfum-for-men-amber-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Paco_Rabanne_1_Million_Black_Eau_de_Parfum_Oriental_Vanilla_Fragrance_For_Men_100ml..jpg?v=1796362433",
-          "price": 435,
+          "price": 429,
           "badge": "SALE"
         },
         {
@@ -862,7 +862,7 @@
           "name": "Lattafa Yara Elixir Perfume For Women EDP 100ml",
           "handle": "lattafa-yara-elixir-perfume-for-women-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Yara_Elixir_Perfume_For_Women_EDP_100ml.png?v=1797320416",
-          "price": 101,
+          "price": 99,
           "badge": "SALE"
         },
         {
@@ -1055,7 +1055,7 @@
     {
       "name": "Burberry",
       "slug": "burberry",
-      "count": 227,
+      "count": 226,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/vanila-resized-Photoroom_6bc941fa-1d3e-4c02-a5e0-4bad31494400.png?v=1798194499",
       "preview": [
         {
@@ -1105,7 +1105,7 @@
     {
       "name": "Calvin Klein",
       "slug": "calvin-klein",
-      "count": 222,
+      "count": 221,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3616304175978_20251203143200.jpg?v=1775992109",
       "preview": [
         {
@@ -3103,56 +3103,6 @@
       ]
     },
     {
-      "name": "Jimmy Choo",
-      "slug": "jimmy-choo",
-      "count": 113,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
-      "preview": [
-        {
-          "name": "Jimmy Choo I Want Choo Collector's Edition Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "jimmy-choo-i-want-choo-collectors-edition-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
-          "price": 345,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Woody",
-          "handle": "jimmy-choo-gift-set-for-men-woody",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/manextreme.png?v=1783963184",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Aromatic",
-          "handle": "jimmy-choo-gift-set-for-men-aromatic-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.png?v=1783957356",
-          "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo Gift Set For Men Aromatic",
-          "handle": "jimmy-choo-gift-set-for-men-aromatic",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.jpg?v=1772557666",
-          "price": 259,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo I Want Choo With Love Edp Miniature For Women Floral 10ml",
-          "handle": "jimmy-choo-i-want-choo-with-love-edp-miniature-for-women-floral-10ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy-choo-i-want-choo-with-love-edp-for-women-10ml-mini.webp?v=1767800976",
-          "price": 44,
-          "badge": ""
-        },
-        {
-          "name": "Jimmy Choo I Want Choo With Love Edp For Women Floral 100ml",
-          "handle": "jimmy-choo-i-want-choo-with-love-edp-for-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jimmy_Choo_I_Want_Choo_With_Love_Edp_For_Women_Floral_100ml-Photoroom.png?v=1791616201",
-          "price": 354,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Samawa",
       "slug": "samawa",
       "count": 113,
@@ -3198,6 +3148,56 @@
           "handle": "samawa-perfumes-gift-card",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Samawa_Gift_Card.png?v=1765432873",
           "price": 100,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Choo",
+      "slug": "jimmy-choo",
+      "count": 112,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
+      "preview": [
+        {
+          "name": "Jimmy Choo I Want Choo Collector's Edition Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "jimmy-choo-i-want-choo-collectors-edition-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/choo.png?v=1797758644",
+          "price": 345,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Woody",
+          "handle": "jimmy-choo-gift-set-for-men-woody",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/manextreme.png?v=1783963184",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Aromatic",
+          "handle": "jimmy-choo-gift-set-for-men-aromatic-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.png?v=1783957356",
+          "price": 251,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo Gift Set For Men Aromatic",
+          "handle": "jimmy-choo-gift-set-for-men-aromatic",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy.jpg?v=1772557666",
+          "price": 259,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo I Want Choo With Love Edp Miniature For Women Floral 10ml",
+          "handle": "jimmy-choo-i-want-choo-with-love-edp-miniature-for-women-floral-10ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jimmy-choo-i-want-choo-with-love-edp-for-women-10ml-mini.webp?v=1767800976",
+          "price": 44,
+          "badge": ""
+        },
+        {
+          "name": "Jimmy Choo I Want Choo With Love Edp For Women Floral 100ml",
+          "handle": "jimmy-choo-i-want-choo-with-love-edp-for-women-floral-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jimmy_Choo_I_Want_Choo_With_Love_Edp_For_Women_Floral_100ml-Photoroom.png?v=1791616201",
+          "price": 354,
           "badge": ""
         }
       ]
@@ -10853,56 +10853,6 @@
       ]
     },
     {
-      "name": "Bentley",
-      "slug": "bentley",
-      "count": 22,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bentley-become-edp-60-ml-erkek-parfum-bentley-12074-18-B-resized-Photoroom.png?v=1791293483",
-      "preview": [
-        {
-          "name": "Bentley Become Eau De Parfum For Men - Woody Aromatic Perfume 60ml",
-          "handle": "bentley-become-eau-de-parfum-for-men-woody-aromatic-perfume-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bentley-become-edp-60-ml-erkek-parfum-bentley-12074-18-B-resized-Photoroom.png?v=1791293483",
-          "price": 145,
-          "badge": ""
-        },
-        {
-          "name": "Bentley Become Eau De Parfum For Men - Woody Aromatic Perfume 100ml",
-          "handle": "bentley-become-eau-de-parfum-for-men-woody-aromatic-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/benn-resized-Photoroom.png?v=1791211565",
-          "price": 182,
-          "badge": ""
-        },
-        {
-          "name": "Bentley Beyond The Collection Vibrant Hibiscus Perfume For Women EDP 100ml",
-          "handle": "bentley-beyond-the-collection-vibrant-hibiscus-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundVHibiscusHer100MlEdp_4035e80d-e061-45f7-8ecf-8e6110f4abc3.jpg?v=1727678860",
-          "price": 295,
-          "badge": ""
-        },
-        {
-          "name": "Bentley Beyond The Collection Wild Vetiver Perfume For Unisex EDP 100ml",
-          "handle": "bentley-beyond-the-collection-wild-vetiver-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundTheCoWildVetiver100MlEdp_4eb2eb08-8f65-4a72-8705-57211b76e391.webp?v=1727678190",
-          "price": 349,
-          "badge": ""
-        },
-        {
-          "name": "Bentley Beyond The Collection Radiant Osmanthus Perfume For Unisex EDP 100ml",
-          "handle": "bentley-beyond-the-collection-radiant-osmanthus-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundROsmantus100MlEdp_b25db962-c6e3-41e7-970b-c31875afbdc6.jpg?v=1727677790",
-          "price": 301,
-          "badge": ""
-        },
-        {
-          "name": "Bentley Beyond The Collection Mellow Heliotrope Perfume For Women EDP 100ml",
-          "handle": "bentley-beyond-the-collection-mellow-heliotrope-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundMHeliotropeHer100MlEdp_016923af-272e-49d9-98ce-b2c1fea0ec3e.jpg?v=1727677323",
-          "price": 349,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "NAUTICA",
       "slug": "nautica",
       "count": 22,
@@ -11348,6 +11298,56 @@
           "handle": "atelier-des-ors-riviera-sunrise-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3760027140932.jpg?v=1740069111",
           "price": 504,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Bentley",
+      "slug": "bentley",
+      "count": 21,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bentley-become-edp-60-ml-erkek-parfum-bentley-12074-18-B-resized-Photoroom.png?v=1791293483",
+      "preview": [
+        {
+          "name": "Bentley Become Eau De Parfum For Men - Woody Aromatic Perfume 60ml",
+          "handle": "bentley-become-eau-de-parfum-for-men-woody-aromatic-perfume-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bentley-become-edp-60-ml-erkek-parfum-bentley-12074-18-B-resized-Photoroom.png?v=1791293483",
+          "price": 145,
+          "badge": ""
+        },
+        {
+          "name": "Bentley Become Eau De Parfum For Men - Woody Aromatic Perfume 100ml",
+          "handle": "bentley-become-eau-de-parfum-for-men-woody-aromatic-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/benn-resized-Photoroom.png?v=1791211565",
+          "price": 182,
+          "badge": ""
+        },
+        {
+          "name": "Bentley Beyond The Collection Vibrant Hibiscus Perfume For Women EDP 100ml",
+          "handle": "bentley-beyond-the-collection-vibrant-hibiscus-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundVHibiscusHer100MlEdp_4035e80d-e061-45f7-8ecf-8e6110f4abc3.jpg?v=1727678860",
+          "price": 295,
+          "badge": ""
+        },
+        {
+          "name": "Bentley Beyond The Collection Wild Vetiver Perfume For Unisex EDP 100ml",
+          "handle": "bentley-beyond-the-collection-wild-vetiver-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundTheCoWildVetiver100MlEdp_4eb2eb08-8f65-4a72-8705-57211b76e391.webp?v=1727678190",
+          "price": 349,
+          "badge": ""
+        },
+        {
+          "name": "Bentley Beyond The Collection Radiant Osmanthus Perfume For Unisex EDP 100ml",
+          "handle": "bentley-beyond-the-collection-radiant-osmanthus-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundROsmantus100MlEdp_b25db962-c6e3-41e7-970b-c31875afbdc6.jpg?v=1727677790",
+          "price": 301,
+          "badge": ""
+        },
+        {
+          "name": "Bentley Beyond The Collection Mellow Heliotrope Perfume For Women EDP 100ml",
+          "handle": "bentley-beyond-the-collection-mellow-heliotrope-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BentlyByBeyoundMHeliotropeHer100MlEdp_016923af-272e-49d9-98ce-b2c1fea0ec3e.jpg?v=1727677323",
+          "price": 349,
           "badge": ""
         }
       ]
@@ -24103,6 +24103,49 @@
       ]
     },
     {
+      "name": "LAVERNE",
+      "slug": "laverne",
+      "count": 5,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/love-resized-Photoroom_4446799f-58b1-46f7-847a-23abf826376d.png?v=1798537549",
+      "preview": [
+        {
+          "name": "Laverne In Love Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "laverne-in-love-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/love-resized-Photoroom_4446799f-58b1-46f7-847a-23abf826376d.png?v=1798537549",
+          "price": 140,
+          "badge": ""
+        },
+        {
+          "name": "Laverne I Was Here Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "laverne-i-was-here-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/was-resized-Photoroom.png?v=1798537247",
+          "price": 148,
+          "badge": ""
+        },
+        {
+          "name": "Laverne Glamour Eau de Parfum, Fragrance For Women 75ml",
+          "handle": "laverne-glamour-eau-de-parfum-fragrance-for-women-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/gla-resized-Photoroom_3ffd685f-8b57-4115-9e29-876f65ccba46.png?v=1798536742",
+          "price": 130,
+          "badge": ""
+        },
+        {
+          "name": "Laverne Declare  Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "laverne-declare-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dec-resized-Photoroom.png?v=1798535375",
+          "price": 158,
+          "badge": ""
+        },
+        {
+          "name": "Laverne Dare 7:00 AM Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "laverne-dare-7-00-am-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dare-resized-Photoroom.png?v=1798495866",
+          "price": 121,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Amaran",
       "slug": "amaran",
       "count": 5,
@@ -31139,21 +31182,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/large_4087_212perfumeset.jpg?v=1633068124",
           "price": 17,
           "badge": "SALE"
-        }
-      ]
-    },
-    {
-      "name": "LAVERNE",
-      "slug": "laverne",
-      "count": 1,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dare-resized-Photoroom.png?v=1798495866",
-      "preview": [
-        {
-          "name": "Laverne Dare 7:00 AM Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "laverne-dare-7-00-am-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dare-resized-Photoroom.png?v=1798495866",
-          "price": 121,
-          "badge": ""
         }
       ]
     },
