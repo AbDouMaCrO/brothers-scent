@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T19:49:42.674Z",
-  "total_brands": 888,
+  "generated_at": "2026-12-29T02:49:52.388Z",
+  "total_brands": 889,
   "brands": [
     {
       "name": "Amazing Creation",
@@ -105,9 +105,16 @@
     {
       "name": "Hermes",
       "slug": "hermes",
-      "count": 387,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/h24-resized-Photoroom.png?v=1798470649",
+      "count": 388,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/be.png?v=1798489329",
       "preview": [
+        {
+          "name": "Hermès Barénia Eau de Parfum Intense, Fragrance For Women 30ml Refillable",
+          "handle": "hermes-barenia-eau-de-parfum-intense-fragrance-for-women-30ml-refillable",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/be.png?v=1798489329",
+          "price": 251,
+          "badge": ""
+        },
         {
           "name": "Hermès H24 Eau de Toilette, Fragrance For Men 175ml",
           "handle": "hermes-h24-eau-de-toilette-fragrance-for-men-175ml",
@@ -141,13 +148,6 @@
           "handle": "hermes-eau-des-merveilles-hair-mist-for-women-woody-50ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eau-removebg-preview.png?v=1784576416",
           "price": 251,
-          "badge": ""
-        },
-        {
-          "name": "HermÃ¨s Bel Ami VÃ©tiver  Eau de Toilette, For Men 100ml",
-          "handle": "hermes-bel-ami-vetiver-eau-de-toilette-for-men-woody-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bel-removebg-previe.png?v=1785758792",
-          "price": 426,
           "badge": ""
         }
       ]
@@ -1355,7 +1355,7 @@
     {
       "name": "MUGLER",
       "slug": "mugler",
-      "count": 196,
+      "count": 195,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mugg-Photoroom.png?v=1796064881",
       "preview": [
         {
@@ -1855,7 +1855,7 @@
     {
       "name": "Kenzo",
       "slug": "kenzo",
-      "count": 160,
+      "count": 158,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/kenzo_2-removebg-preview.png?v=1784796603",
       "preview": [
         {
@@ -2053,56 +2053,6 @@
       ]
     },
     {
-      "name": "Azzaro",
-      "slug": "azzaro",
-      "count": 143,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
-      "preview": [
-        {
-          "name": "Azzaro The Most Wanted Eau de Toilette Intense, Fragrance For Men 50ml",
-          "handle": "azzaro-the-most-wanted-eau-de-toilette-intense-fragrance-for-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
-          "price": 177,
-          "badge": ""
-        },
-        {
-          "name": "Azzaro Chrome Parfum, Fragrance For Men 50ml",
-          "handle": "azzaro-chrome-parfum-fragrance-for-men-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/CHROME_EDP_100ml-resized-Photoroom.png?v=1795288726",
-          "price": 157,
-          "badge": ""
-        },
-        {
-          "name": "Azzaro Forever Wanted Absolu Parfum, Oriental Woody Fragrance For Men 100ml",
-          "handle": "azzaro-forever-wanted-absolu-parfum-oriental-woody-fragrance-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Azzaro_Forever_Wanted_Absolu_Parfum_Oriental_Woody_Fragrance_For_Men_100ml.jpg?v=1789110952",
-          "price": 354,
-          "badge": ""
-        },
-        {
-          "name": "Azzaro Gift Set, For Men",
-          "handle": "azzaro-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-resized-Photoroom.png?v=1787444622",
-          "price": 370,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Men-Azzaro",
-          "handle": "azzaro-gift-set-for-men-amber-2",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wantedd-removebg-preview.png?v=1785266731",
-          "price": 343,
-          "badge": ""
-        },
-        {
-          "name": "Azzaro Gift Set For Men",
-          "handle": "azzaro-gift-set-for-men-amber-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-removebg-preview.png?v=1785261828",
-          "price": 380,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Creed",
       "slug": "creed",
       "count": 142,
@@ -2148,6 +2098,56 @@
           "handle": "creed-green-irish-tweed-perfumed-soap-for-men-150g",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iri-Photoroom.png?v=1795794541",
           "price": 195,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Azzaro",
+      "slug": "azzaro",
+      "count": 141,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
+      "preview": [
+        {
+          "name": "Azzaro The Most Wanted Eau de Toilette Intense, Fragrance For Men 50ml",
+          "handle": "azzaro-the-most-wanted-eau-de-toilette-intense-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzar-resized-Photoroom.png?v=1798139964",
+          "price": 177,
+          "badge": ""
+        },
+        {
+          "name": "Azzaro Chrome Parfum, Fragrance For Men 50ml",
+          "handle": "azzaro-chrome-parfum-fragrance-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/CHROME_EDP_100ml-resized-Photoroom.png?v=1795288726",
+          "price": 157,
+          "badge": ""
+        },
+        {
+          "name": "Azzaro Forever Wanted Absolu Parfum, Oriental Woody Fragrance For Men 100ml",
+          "handle": "azzaro-forever-wanted-absolu-parfum-oriental-woody-fragrance-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Azzaro_Forever_Wanted_Absolu_Parfum_Oriental_Woody_Fragrance_For_Men_100ml.jpg?v=1789110952",
+          "price": 354,
+          "badge": ""
+        },
+        {
+          "name": "Azzaro Gift Set, For Men",
+          "handle": "azzaro-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-resized-Photoroom.png?v=1787444622",
+          "price": 370,
+          "badge": ""
+        },
+        {
+          "name": "Gift Set For Men-Azzaro",
+          "handle": "azzaro-gift-set-for-men-amber-2",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/wantedd-removebg-preview.png?v=1785266731",
+          "price": 343,
+          "badge": ""
+        },
+        {
+          "name": "Azzaro Gift Set For Men",
+          "handle": "azzaro-gift-set-for-men-amber-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/azzaro-removebg-preview.png?v=1785261828",
+          "price": 380,
           "badge": ""
         }
       ]
@@ -2353,6 +2353,56 @@
       ]
     },
     {
+      "name": "Issey Miyake",
+      "slug": "issey-miyake",
+      "count": 133,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sel-resized-Photoroom_d59013c5-309e-4023-b647-a8c7b54fe361.png?v=1798489632",
+      "preview": [
+        {
+          "name": "Issey Miyake Le Sel d'Issey Parfum, For Men 50ml",
+          "handle": "issey-miyake-le-sel-dissey-parfum-for-men-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sel-resized-Photoroom_d59013c5-309e-4023-b647-a8c7b54fe361.png?v=1798489632",
+          "price": 306,
+          "badge": ""
+        },
+        {
+          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
+          "price": 241,
+          "badge": ""
+        },
+        {
+          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_7054716b-0459-44ec-be18-2d5c2fbcb731.png?v=1795979657",
+          "price": 325,
+          "badge": ""
+        },
+        {
+          "name": "Issey Miyake L’Eau d’Issey Pour Homme Eau de Parfum, Fragrance For Men 75ml",
+          "handle": "issey-miyake-l-eau-d-issey-pour-homme-eau-de-parfum-fragrance-for-men-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lll-resized-Photoroom_e741c666-97f0-48db-ac97-711240c912f3.png?v=1795979278",
+          "price": 168,
+          "badge": ""
+        },
+        {
+          "name": "Issey Miyake L’Eau d’Issey Eau Essentielle Eau de Parfum, Fragrance For Women 100ml",
+          "handle": "issey-miyake-l-eau-d-issey-eau-essentielle-eau-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eau-resized-Photoroom_2d43c7ca-bf7a-4fd8-9b8c-9578aa5b2e46.png?v=1795979056",
+          "price": 333,
+          "badge": ""
+        },
+        {
+          "name": "Issey Miyake Gift Set For Women",
+          "handle": "issey-miyake-gift-set-for-women-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/luu-resized-Photoroom.png?v=1795811915",
+          "price": 399,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Victoria Secret",
       "slug": "victoria-secret",
       "count": 133,
@@ -2399,56 +2449,6 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/victoria-resized-Photoroom.png?v=1790793111",
           "price": 114,
           "badge": "SALE"
-        }
-      ]
-    },
-    {
-      "name": "Issey Miyake",
-      "slug": "issey-miyake",
-      "count": 133,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
-      "preview": [
-        {
-          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_6bce2f61-3143-45fd-9feb-d88bb0c587bc.png?v=1795980076",
-          "price": 241,
-          "badge": ""
-        },
-        {
-          "name": "Issey Miyake Lumière d’Issey Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "issey-miyake-lumiere-d-issey-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/iss-resized-Photoroom_7054716b-0459-44ec-be18-2d5c2fbcb731.png?v=1795979657",
-          "price": 325,
-          "badge": ""
-        },
-        {
-          "name": "Issey Miyake L’Eau d’Issey Pour Homme Eau de Parfum, Fragrance For Men 75ml",
-          "handle": "issey-miyake-l-eau-d-issey-pour-homme-eau-de-parfum-fragrance-for-men-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lll-resized-Photoroom_e741c666-97f0-48db-ac97-711240c912f3.png?v=1795979278",
-          "price": 168,
-          "badge": ""
-        },
-        {
-          "name": "Issey Miyake L’Eau d’Issey Eau Essentielle Eau de Parfum, Fragrance For Women 100ml",
-          "handle": "issey-miyake-l-eau-d-issey-eau-essentielle-eau-de-parfum-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/eau-resized-Photoroom_2d43c7ca-bf7a-4fd8-9b8c-9578aa5b2e46.png?v=1795979056",
-          "price": 333,
-          "badge": ""
-        },
-        {
-          "name": "Issey Miyake Gift Set For Women",
-          "handle": "issey-miyake-gift-set-for-women-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/luu-resized-Photoroom.png?v=1795811915",
-          "price": 399,
-          "badge": ""
-        },
-        {
-          "name": "Gift Set For Women By Issey Miyake",
-          "handle": "issey-miyake-gift-set-for-women",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/duo-Photoroom.png?v=1795811475",
-          "price": 269,
-          "badge": ""
         }
       ]
     },
@@ -3455,7 +3455,7 @@
     {
       "name": "Trussardi",
       "slug": "trussardi",
-      "count": 94,
+      "count": 93,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/land-resized-Photoroom.png?v=1796140504",
       "preview": [
         {
@@ -3855,7 +3855,7 @@
     {
       "name": "Elizabeth Arden",
       "slug": "elizabeth-arden",
-      "count": 87,
+      "count": 86,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/tea-resized-Photoroom_19b7fb8d-a802-44d3-a02b-a0a6fb4ead61.png?v=1798369427",
       "preview": [
         {
@@ -5103,6 +5103,56 @@
       ]
     },
     {
+      "name": "JULIETTE HAS A GUN",
+      "slug": "juliette-has-a-gun",
+      "count": 58,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mang-Photoroom.png?v=1798495348",
+      "preview": [
+        {
+          "name": "Juliette Has a Gun Magnolia Bliss Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "juliette-has-a-gun-magnolia-bliss-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mang-Photoroom.png?v=1798495348",
+          "price": 222,
+          "badge": ""
+        },
+        {
+          "name": "Juliette Has a Gun Ex Vetiver Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "juliette-has-a-gun-ex-vetiver-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ex-Photoroom.png?v=1798494905",
+          "price": 288,
+          "badge": ""
+        },
+        {
+          "name": "Juliette Has a Gun Lili Fantasy Eau de Parfum, Fragrance For Women 50ml",
+          "handle": "juliette-has-a-gun-lili-fantasy-eau-de-parfum-fragrance-for-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lili-resized-Photoroom.png?v=1795986303",
+          "price": 222,
+          "badge": ""
+        },
+        {
+          "name": "Juliette Has a Gun Ego Stratis Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "juliette-has-a-gun-ego-stratis-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ego-resized-Photoroom_b7add1e5-7775-4bf4-9f5b-eac663dd92b7.png?v=1795985367",
+          "price": 222,
+          "badge": ""
+        },
+        {
+          "name": "Juliette Has a Gun Ego Stratis Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "juliette-has-a-gun-ego-stratis-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ego-resized-Photoroom.png?v=1795985016",
+          "price": 325,
+          "badge": ""
+        },
+        {
+          "name": "Juliette Has A Gun Powder Love Eau de Parfum, Oriental Vanilla Fragrance For Women 100ml",
+          "handle": "juliette-has-a-gun-powder-love-eau-de-parfum-oriental-vanilla-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/POWDER-resized-Photoroom.png?v=1787917129",
+          "price": 315,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "VILHELM PARFUMERIE",
       "slug": "vilhelm-parfumerie",
       "count": 57,
@@ -5148,56 +5198,6 @@
           "handle": "vilhelm-parfumerie-room-service-perfume-for-women-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/VilhelmParfumerieRoomService_W_Edp100Ml.jpg?v=1676092714",
           "price": 672,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "JULIETTE HAS A GUN",
-      "slug": "juliette-has-a-gun",
-      "count": 56,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lili-resized-Photoroom.png?v=1795986303",
-      "preview": [
-        {
-          "name": "Juliette Has a Gun Lili Fantasy Eau de Parfum, Fragrance For Women 50ml",
-          "handle": "juliette-has-a-gun-lili-fantasy-eau-de-parfum-fragrance-for-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lili-resized-Photoroom.png?v=1795986303",
-          "price": 222,
-          "badge": ""
-        },
-        {
-          "name": "Juliette Has a Gun Ego Stratis Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "juliette-has-a-gun-ego-stratis-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ego-resized-Photoroom_b7add1e5-7775-4bf4-9f5b-eac663dd92b7.png?v=1795985367",
-          "price": 222,
-          "badge": ""
-        },
-        {
-          "name": "Juliette Has a Gun Ego Stratis Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "juliette-has-a-gun-ego-stratis-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ego-resized-Photoroom.png?v=1795985016",
-          "price": 325,
-          "badge": ""
-        },
-        {
-          "name": "Juliette Has A Gun Powder Love Eau de Parfum, Oriental Vanilla Fragrance For Women 100ml",
-          "handle": "juliette-has-a-gun-powder-love-eau-de-parfum-oriental-vanilla-fragrance-for-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/POWDER-resized-Photoroom.png?v=1787917129",
-          "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Juliette Has A Gun Miami Shake Eau de Parfum Pour Femme, Floral FruitÃ© Gourmand For Women 100ml",
-          "handle": "juliette-has-a-gun-miami-shake-eau-de-parfum-for-women-gourmand-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/shakee-removebg-preview.png?v=1784885877",
-          "price": 315,
-          "badge": ""
-        },
-        {
-          "name": "Juliette Has A Gun Lust for Sun Eau de Parfum, Floral Fruity Fragrance For Men And Women 100ml",
-          "handle": "juliette-has-a-gun-lust-for-sun-eau-de-parfum-for-men-and-women-floral-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/lust-removebg-preview.png?v=1784885562",
-          "price": 315,
           "badge": ""
         }
       ]
@@ -7353,56 +7353,6 @@
       ]
     },
     {
-      "name": "Gres",
-      "slug": "gres",
-      "count": 36,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochard_W_Edt100Ml.jpg?v=1698077608",
-      "preview": [
-        {
-          "name": "Gres Cabochard Perfume For Women EDT 100ml",
-          "handle": "gres-cabochard-perfume-for-women-edt-100ml-1",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochard_W_Edt100Ml.jpg?v=1698077608",
-          "price": 64,
-          "badge": ""
-        },
-        {
-          "name": "Gres Cabochard Cherie Perfume For Women EDP 100ml",
-          "handle": "gres-cabochard-cherie-perfume-for-women-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochardCherie_W_Edp100Ml.jpg?v=1697458547",
-          "price": 77,
-          "badge": ""
-        },
-        {
-          "name": "GRES CABOCHARD Perfume For Women EDT 100ml",
-          "handle": "gres-cabochard-perfume-for-women-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/GRESCABOCHARD_W_EDT100mlFR.jpg?v=1638805665",
-          "price": 75,
-          "badge": ""
-        },
-        {
-          "name": "Gres Etat De Grace - Perfume For Women - EDP 100 ml",
-          "handle": "gres-etat-de-grace-perfume-for-women-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/etat_de_grace_by_gres_eau_de_parfum_spray_100_ml_women.jpg?v=1624521766",
-          "price": 48,
-          "badge": ""
-        },
-        {
-          "name": "GRES LES SIGNES DE GRES FRUIT DE LA CREATIVITE - PERFUME FOR UNISEX - EDP 100 ml",
-          "handle": "gres-les-signes-de-gres-fruit-de-la-creativite-perfume-for-unisex-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gres_les_signes_de_gres_fruit_de_la_creativite_u_edp_100_ml_fr.jpg?v=1624519238",
-          "price": 48,
-          "badge": ""
-        },
-        {
-          "name": "GRES LES SIGNES DE GRES EXTREME PURETE - PERFUME FOR WOMEN - EDP 100 ml",
-          "handle": "gres-les-signes-de-gres-extreme-purete-perfume-for-women-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gres_les_signes_de_gres_extreme_purete_w_edp_100_ml_fr.jpg?v=1624519227",
-          "price": 48,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Ferrari",
       "slug": "ferrari",
       "count": 36,
@@ -7648,6 +7598,56 @@
           "handle": "paris-corner-liberte-perfume-for-women-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/6423080723562.png?v=1739099373",
           "price": 46,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Gres",
+      "slug": "gres",
+      "count": 35,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochard_W_Edt100Ml.jpg?v=1698077608",
+      "preview": [
+        {
+          "name": "Gres Cabochard Perfume For Women EDT 100ml",
+          "handle": "gres-cabochard-perfume-for-women-edt-100ml-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochard_W_Edt100Ml.jpg?v=1698077608",
+          "price": 64,
+          "badge": ""
+        },
+        {
+          "name": "Gres Cabochard Cherie Perfume For Women EDP 100ml",
+          "handle": "gres-cabochard-cherie-perfume-for-women-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/GresCabochardCherie_W_Edp100Ml.jpg?v=1697458547",
+          "price": 77,
+          "badge": ""
+        },
+        {
+          "name": "GRES CABOCHARD Perfume For Women EDT 100ml",
+          "handle": "gres-cabochard-perfume-for-women-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/GRESCABOCHARD_W_EDT100mlFR.jpg?v=1638805665",
+          "price": 75,
+          "badge": ""
+        },
+        {
+          "name": "Gres Etat De Grace - Perfume For Women - EDP 100 ml",
+          "handle": "gres-etat-de-grace-perfume-for-women-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/etat_de_grace_by_gres_eau_de_parfum_spray_100_ml_women.jpg?v=1624521766",
+          "price": 48,
+          "badge": ""
+        },
+        {
+          "name": "GRES LES SIGNES DE GRES FRUIT DE LA CREATIVITE - PERFUME FOR UNISEX - EDP 100 ml",
+          "handle": "gres-les-signes-de-gres-fruit-de-la-creativite-perfume-for-unisex-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gres_les_signes_de_gres_fruit_de_la_creativite_u_edp_100_ml_fr.jpg?v=1624519238",
+          "price": 48,
+          "badge": ""
+        },
+        {
+          "name": "GRES LES SIGNES DE GRES EXTREME PURETE - PERFUME FOR WOMEN - EDP 100 ml",
+          "handle": "gres-les-signes-de-gres-extreme-purete-perfume-for-women-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/gres_les_signes_de_gres_extreme_purete_w_edp_100_ml_fr.jpg?v=1624519227",
+          "price": 48,
           "badge": ""
         }
       ]
@@ -9403,56 +9403,6 @@
       ]
     },
     {
-      "name": "St Dupont",
-      "slug": "st-dupont",
-      "count": 26,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-      "preview": [
-        {
-          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
-          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-          "price": 116,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
-          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
-          "price": 14,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
-          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
-          "price": 204,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
-          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
-          "price": 86,
-          "badge": ""
-        },
-        {
-          "name": "ST Dupont Miss Dupont Edp 75ml",
-          "handle": "st-dupont-miss-dupont-edp-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
-          "price": 97,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
-          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
-          "price": 174,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Attar Collection",
       "slug": "attar-collection",
       "count": 25,
@@ -9548,6 +9498,56 @@
           "handle": "women-secret-passionate-treasure-body-mist-for-women-250ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/WomenSecretPassionateTreasureBodyMist250ml.jpg?v=1676381835",
           "price": 33,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "St Dupont",
+      "slug": "st-dupont",
+      "count": 25,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+      "preview": [
+        {
+          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
+          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
+          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
+          "price": 14,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
+          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
+          "price": 204,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
+          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
+          "price": 86,
+          "badge": ""
+        },
+        {
+          "name": "ST Dupont Miss Dupont Edp 75ml",
+          "handle": "st-dupont-miss-dupont-edp-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
+          "price": 97,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
+          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
+          "price": 174,
           "badge": ""
         }
       ]
@@ -10576,7 +10576,7 @@
           "name": "Louis Cardin Sacred Perfume For Unisex EDP 100ml",
           "handle": "louis-cardin-sacred-perfume-for-unisex-edp-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/LouisCardinSacredEdp100mlSpy-resized-Photoroom.png?v=1788127993",
-          "price": 41,
+          "price": 43,
           "badge": "SALE"
         },
         {
@@ -16703,6 +16703,56 @@
       ]
     },
     {
+      "name": "JEROBOAM",
+      "slug": "jeroboam",
+      "count": 12,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/insu-resized-Photoroom.png?v=1798490575",
+      "preview": [
+        {
+          "name": "Jeroboam Insulo Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "jeroboam-insulo-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/insu-resized-Photoroom.png?v=1798490575",
+          "price": 903,
+          "badge": ""
+        },
+        {
+          "name": "Jeroboam Boha Extrait de Parfum, Fragrance For Women 100ml",
+          "handle": "jeroboam-boha-extrait-de-parfum-fragrance-for-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/boha-resized-Photoroom.png?v=1798490181",
+          "price": 1048,
+          "badge": ""
+        },
+        {
+          "name": "Jeroboam Your Oudhness Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "jeroboam-your-oudhness-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_1e29c22c-67da-4c3b-85fb-364cca245189.png?v=1795981600",
+          "price": 1120,
+          "badge": ""
+        },
+        {
+          "name": "Jeroboam Oriento Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "jeroboam-oriento-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/orie-resized-Photoroom.png?v=1795981353",
+          "price": 993,
+          "badge": ""
+        },
+        {
+          "name": "Jeroboam Ambra Extrait de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "jeroboam-ambra-extrait-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/je-resized-Photoroom_ee051c46-9bdb-47f9-a709-99db4633e190.png?v=1795980847",
+          "price": 939,
+          "badge": ""
+        },
+        {
+          "name": "Jeroboam Vespero Extrait De Parfum For Men-Oriental Fougere Perfume 30ml",
+          "handle": "jeroboam-vespero-extrait-de-parfum-for-men-oriental-fougere-perfume-30ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UP3760156770277.jpg?v=1781360438",
+          "price": 426,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "Reef",
       "slug": "reef",
       "count": 12,
@@ -18253,6 +18303,56 @@
       ]
     },
     {
+      "name": "Joyau Unique & Sensoriel",
+      "slug": "joyau-unique-sensoriel",
+      "count": 10,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pop-resized-Photoroom_3760c138-de2a-417b-8619-47d491fee8c8.png?v=1798494540",
+      "preview": [
+        {
+          "name": "Joyau Unique And Sensoriel Springpop Parfum, For Men And Women 100ml Refillable",
+          "handle": "joyau-unique-and-sensoriel-springpop-parfum-for-men-and-women-100ml-refillable",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/pop-resized-Photoroom_3760c138-de2a-417b-8619-47d491fee8c8.png?v=1798494540",
+          "price": 407,
+          "badge": ""
+        },
+        {
+          "name": "Joyau Unique And Sensoriel Bloomastral Parfum, For Men And Women 100ml Refillable",
+          "handle": "joyau-unique-and-sensoriel-parfum-for-men-and-women-100ml-refillable-1",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/bloom-resized-Photoroom_4b307cd5-2d14-4e50-9533-84d4a67078f1.png?v=1798493526",
+          "price": 407,
+          "badge": ""
+        },
+        {
+          "name": "Joyau Unique And Sensoriel Parfum, For Men And Women 100ml Refillable",
+          "handle": "joyau-unique-and-sensoriel-parfum-for-men-and-women-100ml-refillable",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/amb.png?v=1798493019",
+          "price": 407,
+          "badge": ""
+        },
+        {
+          "name": "Joyau Unique & Sensoriel Ultrahot Unisex Parfum 100 Ml",
+          "handle": "joyau-unique-sensoriel-ultrahot-unisex-parfum-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_ultrahot_u_parfum_100_ml_fr.jpg?v=1633535293",
+          "price": 370,
+          "badge": ""
+        },
+        {
+          "name": "Joyau Unique & Sensoriel Superfusion Unisex Parfum 100 Ml",
+          "handle": "joyau-unique-sensoriel-superfusion-unisex-parfum-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_superfusion_u_parfum_100_ml_fr.jpg?v=1624501553",
+          "price": 370,
+          "badge": ""
+        },
+        {
+          "name": "Joyau Unique & Sensoriel Sopoudrage Unisex Parfum 100 Ml",
+          "handle": "joyau-unique-sensoriel-sopoudrage-unisex-parfum-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_sopoudrage_u_parfum_100_ml.jpg?v=1624501531",
+          "price": 370,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "ASSAF",
       "slug": "assaf",
       "count": 10,
@@ -18348,56 +18448,6 @@
           "handle": "majouri-oriental-soul-eau-de-parfum-for-unisex-oriental-perfume-75ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ori-resized-Photoroom.png?v=1790329523",
           "price": 150,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "JEROBOAM",
-      "slug": "jeroboam",
-      "count": 10,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_1e29c22c-67da-4c3b-85fb-364cca245189.png?v=1795981600",
-      "preview": [
-        {
-          "name": "Jeroboam Your Oudhness Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "jeroboam-your-oudhness-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/oud-resized-Photoroom_1e29c22c-67da-4c3b-85fb-364cca245189.png?v=1795981600",
-          "price": 1120,
-          "badge": ""
-        },
-        {
-          "name": "Jeroboam Oriento Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "jeroboam-oriento-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/orie-resized-Photoroom.png?v=1795981353",
-          "price": 993,
-          "badge": ""
-        },
-        {
-          "name": "Jeroboam Ambra Extrait de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "jeroboam-ambra-extrait-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/je-resized-Photoroom_ee051c46-9bdb-47f9-a709-99db4633e190.png?v=1795980847",
-          "price": 939,
-          "badge": ""
-        },
-        {
-          "name": "Jeroboam Vespero Extrait De Parfum For Men-Oriental Fougere Perfume 30ml",
-          "handle": "jeroboam-vespero-extrait-de-parfum-for-men-oriental-fougere-perfume-30ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/UP3760156770277.jpg?v=1781360438",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Jeroboam Vespero Extrait De Parfum For Men- Oriental Fougere Perfume 100ml",
-          "handle": "jeroboam-vespero-extrait-de-parfum-for-men-oriental-fougere-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jeorboam_-_Vespero_-_100ml_8b3ef0bc-8eb8-49fe-a83b-da9e7fa68b81.png?v=1781353413",
-          "price": 903,
-          "badge": ""
-        },
-        {
-          "name": "Jeroboam Unue Extrait De Parfum For Women-Woody Musk Perfume 100ml",
-          "handle": "jeroboam-unue-extrait-de-parfum-for-women-woody-musk-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Jeroboam_Unue_Extrait_De_Parfum_For_Women-Woody_Musk_Perfume_100ml.png?v=1786704782",
-          "price": 1030,
           "badge": ""
         }
       ]
@@ -22498,56 +22548,6 @@
           "handle": "parfums-de-la-bastide-eclatant-unisex-edp-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/parfums_de_la_bastide_eclatant_u_edp_100_ml.jpg?v=1624502705",
           "price": 217,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Joyau Unique & Sensoriel",
-      "slug": "joyau-unique-sensoriel",
-      "count": 7,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_ultrahot_u_parfum_100_ml_fr.jpg?v=1633535293",
-      "preview": [
-        {
-          "name": "Joyau Unique & Sensoriel Ultrahot Unisex Parfum 100 Ml",
-          "handle": "joyau-unique-sensoriel-ultrahot-unisex-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_ultrahot_u_parfum_100_ml_fr.jpg?v=1633535293",
-          "price": 370,
-          "badge": ""
-        },
-        {
-          "name": "Joyau Unique & Sensoriel Superfusion Unisex Parfum 100 Ml",
-          "handle": "joyau-unique-sensoriel-superfusion-unisex-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_superfusion_u_parfum_100_ml_fr.jpg?v=1624501553",
-          "price": 370,
-          "badge": ""
-        },
-        {
-          "name": "Joyau Unique & Sensoriel Sopoudrage Unisex Parfum 100 Ml",
-          "handle": "joyau-unique-sensoriel-sopoudrage-unisex-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_sopoudrage_u_parfum_100_ml.jpg?v=1624501531",
-          "price": 370,
-          "badge": ""
-        },
-        {
-          "name": "Joyau Unique & Sensoriel Sexycrush Unisex Parfum 100 Ml",
-          "handle": "joyau-unique-sensoriel-sexycrush-unisex-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_sexycrush_u_parfum_100_ml.jpg?v=1624501509",
-          "price": 370,
-          "badge": ""
-        },
-        {
-          "name": "Joyau Unique & Sensoriel Rosamonda Unisex Parfum 75 Ml",
-          "handle": "joyau-unique-sensoriel-rosamonda-unisex-parfum-75-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_rosamonda_u_parfum_75_ml..jpg?v=1624501495",
-          "price": 418,
-          "badge": ""
-        },
-        {
-          "name": "Joyau Unique & Sensoriel Noiressence Unisex Parfum 100 Ml",
-          "handle": "joyau-unique-sensoriel-noiressence-unisex-parfum-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/joyau_unique_sensoriel_noiressence_u_parfum_100_ml.jpg?v=1624501480",
-          "price": 370,
           "badge": ""
         }
       ]
@@ -31139,6 +31139,21 @@
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/large_4087_212perfumeset.jpg?v=1633068124",
           "price": 17,
           "badge": "SALE"
+        }
+      ]
+    },
+    {
+      "name": "LAVERNE",
+      "slug": "laverne",
+      "count": 1,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dare-resized-Photoroom.png?v=1798495866",
+      "preview": [
+        {
+          "name": "Laverne Dare 7:00 AM Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "laverne-dare-7-00-am-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/dare-resized-Photoroom.png?v=1798495866",
+          "price": 121,
+          "badge": ""
         }
       ]
     },
