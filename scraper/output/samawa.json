@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T01:16:11.639Z",
+  "scraped_at": "2026-12-31T08:21:24.880Z",
   "source": "https://samawa.ae",
   "count": 25101,
   "products": [
@@ -30221,8 +30221,8 @@
       "brand": "Lattafa",
       "category_slug": "homme",
       "size": "100ml",
-      "price_retail": 170,
-      "price_gros": 170,
+      "price_retail": 162,
+      "price_gros": 162,
       "stock": 999,
       "badge": "",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Lattafa_Pride_Peace_Love_EDP_For_Unisex_100ml-Photoroom_36a25c90-952c-4aa7-b665-40c797c5c47d.png?v=1789798113",
@@ -50147,8 +50147,8 @@
       "brand": "Yves Saint Laurent",
       "category_slug": "homme",
       "size": "60ml",
-      "price_retail": 446,
-      "price_gros": 334,
+      "price_retail": 525,
+      "price_gros": 446,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ysl-resized-Photoroom_ff5d456b-d951-4aff-a3ee-15461f4ae35f.png?v=1790423721",
@@ -50157,11 +50157,9 @@
       "_sku": "3614274329391",
       "_tags": [
         "60ml",
-        "badge_DSF Mega Sale",
         "Branded Perfumes",
         "Fragrance",
         "Men",
-        "Offer Product",
         "Parfum"
       ],
       "_product_type": "Fragrance",
@@ -134959,7 +134957,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 221,
-      "price_gros": 112.5,
+      "price_gros": 121,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Rasasi_Hawas_Fire_for_Him_EDP_100ml-Photoroom.png?v=1787666318",
@@ -208062,8 +208060,8 @@
       "brand": "Yves Saint Laurent",
       "category_slug": "homme",
       "size": "60ml",
-      "price_retail": 379,
-      "price_gros": 284,
+      "price_retail": 425,
+      "price_gros": 379,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/YSLMyslfEdp60mlSpyRefillable-resized-Photoroom.png?v=1792189855",
@@ -208072,12 +208070,10 @@
       "_sku": "3614273852821",
       "_tags": [
         "60ml",
-        "badge_DSF Mega Sale",
         "Branded Perfumes",
         "EDP",
         "Fragrance",
-        "Men",
-        "Offer Product"
+        "Men"
       ],
       "_product_type": "Fragrance",
       "_url": "https://samawa.ae/products/yves-saint-laurent-myslf-perfume-for-men-edp-60ml-refillable"
@@ -567827,7 +567823,7 @@
       "category_slug": "homme",
       "size": "100ml",
       "price_retail": 98,
-      "price_gros": 69,
+      "price_gros": 61,
       "stock": 999,
       "badge": "SALE",
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Nautica_Voyage_Perfume_For_Men_EDT_100ml.jpg?v=1796454276",
