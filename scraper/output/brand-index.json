@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:06:11.988Z",
+  "generated_at": "2026-12-31T01:17:37.699Z",
   "total_brands": 889,
   "brands": [
     {
@@ -155,7 +155,7 @@
     {
       "name": "Dolce & Gabbana",
       "slug": "dolce-gabbana",
-      "count": 362,
+      "count": 361,
       "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/only.png?v=1798290232",
       "preview": [
         {
@@ -2505,9 +2505,16 @@
     {
       "name": "Maison Francis Kurkdjian",
       "slug": "maison-francis-kurkdjian",
-      "count": 129,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/apom-resized-Photoroom.png?v=1798648056",
+      "count": 130,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge-resized-Photoroom.png?v=1798666830",
       "preview": [
+        {
+          "name": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 Eau de Parfum. Fragrance For Men And Women 200ml",
+          "handle": "maison-francis-kurkdjian-paris-baccarat-rouge-540-eau-de-parfum-fragrance-for-men-and-women-200ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rouge-resized-Photoroom.png?v=1798666830",
+          "price": 2556,
+          "badge": ""
+        },
         {
           "name": "Maison Francis Kurkdjian Paris APOM Eau de Parfum, Fragrance For Men And Women 35ml",
           "handle": "maison-francis-kurkdjian-paris-apom-eau-de-parfum-fragrance-for-men-and-women-35ml",
@@ -2541,13 +2548,6 @@
           "handle": "maison-francis-kurkdjian-paris-gentle-fluidity-silver-eau-de-parfum-for-unisex-aromatic-spicy-perfume-70ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/02xfzoaspz.jpg?v=1773081199",
           "price": 1164,
-          "badge": ""
-        },
-        {
-          "name": "Maison Francis Kurkdjian Paris Gentle Fluidity Gold Eau De Parfum For Unisex - Oriental Perfume 35ml",
-          "handle": "maison-francis-kurkdjian-paris-gentle-fluidity-gold-eau-de-parfum-for-unisex-oriental-perfume-35ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/BLL660_in_xl.jpg?v=1773080595",
-          "price": 622,
           "badge": ""
         }
       ]
@@ -5753,6 +5753,56 @@
       ]
     },
     {
+      "name": "Maison Margiela",
+      "slug": "maison-margiela",
+      "count": 49,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/reppp-resized-Photoroom.png?v=1798671777",
+      "preview": [
+        {
+          "name": "Maison Margiela Replica Chasing Sunsets Eau de Toilette, Fragrance For Men And Women 100ml",
+          "handle": "maison-margiela-replica-chasing-sunsets-eau-de-toilette-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/reppp-resized-Photoroom.png?v=1798671777",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Maison Margiela REPLICA Celestial Whispers Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "maison-margiela-replica-celestial-whispers-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rep-resized-Photoroom_9387ec9b-c082-4e4d-8305-2d2b199a1762.png?v=1798671357",
+          "price": 504,
+          "badge": ""
+        },
+        {
+          "name": "Maison Margiela Replica Jazz Club Gift Set For Men",
+          "handle": "maison-margiela-replica-jazz-club-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/images_4e59d72c-217e-42c1-97a5-47ba192d25cd.webp?v=1763972661",
+          "price": 527,
+          "badge": ""
+        },
+        {
+          "name": "Maison Margiela Replica By The Fireplace Gift Set For Unisex",
+          "handle": "maison-margiela-replica-by-the-fireplace-gift-set-for-unisex",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/D13115.jpg?v=1763971532",
+          "price": 313,
+          "badge": ""
+        },
+        {
+          "name": "Maison Margiela Replica Never-Ending Summer Eau De Toilette For Unisex - Citrus Gourmand Perfume 100ml",
+          "handle": "maison-margiela-replica-never-ending-summer-eau-de-toilette-for-unisex-citrus-gourmand-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274347586_20250319180700.jpg?v=1763719472",
+          "price": 426,
+          "badge": ""
+        },
+        {
+          "name": "Maison Margiela Replica Ideal One Eau De Parfum For Unisex - Oriental Woody Perfume 100ml",
+          "handle": "maison-margiela-replica-ideal-one-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/images_2fa94dc8-a313-408d-bee8-a8509eda38b6.webp?v=1763718293",
+          "price": 557,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "LIQUIDES IMAGINAIRES",
       "slug": "liquides-imaginaires",
       "count": 49,
@@ -5948,56 +5998,6 @@
           "handle": "rochas-moustache-gift-set-for-men",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/SetRochasMoustache125MlEdp_As100Ml_Sg100Ml.webp?v=1734164480",
           "price": 362,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "Maison Margiela",
-      "slug": "maison-margiela",
-      "count": 47,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/images_4e59d72c-217e-42c1-97a5-47ba192d25cd.webp?v=1763972661",
-      "preview": [
-        {
-          "name": "Maison Margiela Replica Jazz Club Gift Set For Men",
-          "handle": "maison-margiela-replica-jazz-club-gift-set-for-men",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/images_4e59d72c-217e-42c1-97a5-47ba192d25cd.webp?v=1763972661",
-          "price": 527,
-          "badge": ""
-        },
-        {
-          "name": "Maison Margiela Replica By The Fireplace Gift Set For Unisex",
-          "handle": "maison-margiela-replica-by-the-fireplace-gift-set-for-unisex",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/D13115.jpg?v=1763971532",
-          "price": 313,
-          "badge": ""
-        },
-        {
-          "name": "Maison Margiela Replica Never-Ending Summer Eau De Toilette For Unisex - Citrus Gourmand Perfume 100ml",
-          "handle": "maison-margiela-replica-never-ending-summer-eau-de-toilette-for-unisex-citrus-gourmand-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/3614274347586_20250319180700.jpg?v=1763719472",
-          "price": 426,
-          "badge": ""
-        },
-        {
-          "name": "Maison Margiela Replica Ideal One Eau De Parfum For Unisex - Oriental Woody Perfume 100ml",
-          "handle": "maison-margiela-replica-ideal-one-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/images_2fa94dc8-a313-408d-bee8-a8509eda38b6.webp?v=1763718293",
-          "price": 557,
-          "badge": ""
-        },
-        {
-          "name": "Maison Margiela Replica Lazy Sunday Morning Perfumed Body Lotion For Women 400ml",
-          "handle": "maison-margiela-replica-lazy-sunday-morning-perfumed-body-lotion-for-women-400ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/replica-lazy-sunday-morning-body-lotion-901100468-resized-Photoroom.png?v=1790068141",
-          "price": 227,
-          "badge": ""
-        },
-        {
-          "name": "Maison Margiela Replica Lazy Sunday Morning  Perfumed Shower Gel For Women 400ml",
-          "handle": "maison-margiela-replica-lazy-sunday-morning-perfumed-shower-gel-for-women-400ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/la-resized_1_-Photoroom.png?v=1791272984",
-          "price": 195,
           "badge": ""
         }
       ]
@@ -6753,56 +6753,6 @@
       ]
     },
     {
-      "name": "Disney",
-      "slug": "disney",
-      "count": 41,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-      "preview": [
-        {
-          "name": "Disney Cinderella Pink For Women EDP 60ml",
-          "handle": "disney-cinderella-pink-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
-          "price": 57,
-          "badge": ""
-        },
-        {
-          "name": "Disney Cinderella Blue For Women EDP 60ml",
-          "handle": "disney-cinderella-blue-for-women-edp-60ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
-          "price": 50,
-          "badge": ""
-        },
-        {
-          "name": "Disney Frozen II Gift Set For Kids",
-          "handle": "disney-frozen-ii-gift-set-for-kids",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
-          "price": 101,
-          "badge": ""
-        },
-        {
-          "name": "Disney Snow White Gift Set For Girls",
-          "handle": "disney-snow-white-gift-set-for-girls",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
-          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
-          "price": 41,
-          "badge": ""
-        },
-        {
-          "name": "Disney Mickey Mouse Red EDT 100ml",
-          "handle": "disney-mickey-mouse-red-edt-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
-          "price": 63,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Escada",
       "slug": "escada",
       "count": 40,
@@ -6848,6 +6798,56 @@
           "handle": "escada-sorbetto-rosso-limited-edition-perfume-for-women-edt-100ml-1",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/a832fc065d44d64f9dc957814c0774fe.webp?v=1746356197",
           "price": 144,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Disney",
+      "slug": "disney",
+      "count": 40,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+      "preview": [
+        {
+          "name": "Disney Cinderella Pink For Women EDP 60ml",
+          "handle": "disney-cinderella-pink-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/810876033275.jpg?v=1728739744",
+          "price": 57,
+          "badge": ""
+        },
+        {
+          "name": "Disney Cinderella Blue For Women EDP 60ml",
+          "handle": "disney-cinderella-blue-for-women-edp-60ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/ice-resized-Photoroom_631125ec-ce46-4fcd-87e7-d7102f70ca93.png?v=1790335401",
+          "price": 50,
+          "badge": ""
+        },
+        {
+          "name": "Disney Frozen II Gift Set For Kids",
+          "handle": "disney-frozen-ii-gift-set-for-kids",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneyFrozenIIEdt100ml_7mlLG_ZipCaseSet.jpg?v=1679033909",
+          "price": 101,
+          "badge": ""
+        },
+        {
+          "name": "Disney Snow White Gift Set For Girls",
+          "handle": "disney-snow-white-gift-set-for-girls",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/DisneySnowWhite_W_SetEdt50Ml_ShowerGel75Ml.jpg?v=1657614833",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Disney Minnie Mouse by for Kids EDT Spray 100ml",
+          "handle": "disney-minnie-mouse-by-for-kids-edt-spray-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/disney-minnie-mouse-eau-de-toilette-100ml.jpg?v=1652158768",
+          "price": 41,
+          "badge": ""
+        },
+        {
+          "name": "Disney Mickey Mouse Red EDT 100ml",
+          "handle": "disney-mickey-mouse-red-edt-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l500_9f870c4a-637e-4521-852f-130eaed167d3.jpg?v=1652158361",
+          "price": 63,
           "badge": ""
         }
       ]
@@ -9503,56 +9503,6 @@
       ]
     },
     {
-      "name": "St Dupont",
-      "slug": "st-dupont",
-      "count": 25,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-      "preview": [
-        {
-          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
-          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
-          "price": 116,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
-          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
-          "price": 14,
-          "badge": ""
-        },
-        {
-          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
-          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
-          "price": 204,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
-          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
-          "price": 86,
-          "badge": ""
-        },
-        {
-          "name": "ST Dupont Miss Dupont Edp 75ml",
-          "handle": "st-dupont-miss-dupont-edp-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
-          "price": 97,
-          "badge": ""
-        },
-        {
-          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
-          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
-          "price": 174,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "MORESQUE",
       "slug": "moresque",
       "count": 25,
@@ -10148,6 +10098,56 @@
           "handle": "nasamat-scotland-leather-edp-100-ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/3700796900238.jpg?v=1624458794",
           "price": 492,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "St Dupont",
+      "slug": "st-dupont",
+      "count": 24,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+      "preview": [
+        {
+          "name": "S.T. Dupont Exceptional Perfume For Men EDP 100ml",
+          "handle": "s-t-dupont-exceptional-perfume-for-men-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/S.T.DupontExceptional_M_Edp100Ml.jpg?v=1686658078",
+          "price": 116,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont 58Th Avenue Montaigne For Men EDT Miniture 5ml",
+          "handle": "s-t-dupont-58th-avenue-montaigne-for-men-edt-miniture-5ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/e389ad7fefce1b4cc79f378b5bf1d4a60031b047.jpg?v=1624930632",
+          "price": 14,
+          "badge": ""
+        },
+        {
+          "name": "S.T. Dupont Perfect Tobacco EDP 100ml",
+          "handle": "s-t-dupont-perfect-tobacco-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_perfect_tobacco_edp_100ml..jpg?v=1624493062",
+          "price": 204,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT A LA FRANCAISE FOR  EAU DE PARFUM FOR MEN 100ML",
+          "handle": "s-t-dupont-a-la-francaise-for-eau-de-parfum-for-men-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s-l1600grw.jpg?v=1624485892",
+          "price": 86,
+          "badge": ""
+        },
+        {
+          "name": "ST Dupont Miss Dupont Edp 75ml",
+          "handle": "st-dupont-miss-dupont-edp-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t.-dupont-miss-dupont-eau-de-perfume-75-ml-for-woman-3386460025034-1.jpg?v=1624483076",
+          "price": 97,
+          "badge": ""
+        },
+        {
+          "name": "S.T. DUPONT GOLDEN WOOD UNISEX EDP 100 ml",
+          "handle": "s-t-dupont-golden-wood-unisex-edp-100-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/s.t._dupont_golden_wood_u_edp_100_ml.jpg?v=1624482582",
+          "price": 174,
           "badge": ""
         }
       ]
