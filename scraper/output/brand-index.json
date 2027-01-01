@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:33:00.220Z",
+  "generated_at": "2027-01-01T03:09:03.966Z",
   "total_brands": 884,
   "brands": [
     {
@@ -1453,56 +1453,6 @@
       ]
     },
     {
-      "name": "Gucci",
-      "slug": "gucci",
-      "count": 192,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
-      "preview": [
-        {
-          "name": "Gucci Guilty Pour Homme Gift Set For Men EDP 90ml + Shower Gel 50ml + Deodorant Stick 75ml",
-          "handle": "gucci-guilty-pour-homme-gift-set-for-men-edp90ml-shower-gel-50ml-deodorant-stick-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
-          "price": 370,
-          "badge": "SALE"
-        },
-        {
-          "name": "Gucci The Voice of the Snake Eau de Parfum, Fragrance For Men And Women 50ml",
-          "handle": "gucci-the-voice-of-the-snake-eau-de-parfum-fragrance-for-men-and-women-50ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/of-resized-Photoroom_32f13f0a-3385-4e1a-9b22-8f5a29a0f27a.png?v=1795965895",
-          "price": 714,
-          "badge": ""
-        },
-        {
-          "name": "Gucci The Voice of the Snake Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "gucci-the-voice-of-the-snake-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/voice-resized-Photoroom_00dd3722-a111-429e-a6d6-8136e06ca2c9.png?v=1795965395",
-          "price": 895,
-          "badge": ""
-        },
-        {
-          "name": "Gucci Rosa Sublime Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "gucci-rosa-sublime-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sub-resized-Photoroom_7950b5b3-fa06-4fb4-9eee-dfe36467da7f.png?v=1795964486",
-          "price": 975,
-          "badge": ""
-        },
-        {
-          "name": "Gucci Rosa Incandescente Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "gucci-rosa-incandescente-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosa-resized-Photoroom.png?v=1795964148",
-          "price": 903,
-          "badge": ""
-        },
-        {
-          "name": "Gucci Muschio Mineralis Eau de Parfum, Fragrance For Men And Women 100ml",
-          "handle": "gucci-muschio-mineralis-eau-de-parfum-fragrance-for-men-and-women-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mus-resized-Photoroom.png?v=1795963647",
-          "price": 885,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Acqua Di Parma",
       "slug": "acqua-di-parma",
       "count": 192,
@@ -1548,6 +1498,56 @@
           "handle": "acqua-di-parma-gelsomino-a-freddo-edp-for-men-and-women-floral-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/abc.jpg?v=1777374025",
           "price": 686,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Gucci",
+      "slug": "gucci",
+      "count": 191,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
+      "preview": [
+        {
+          "name": "Gucci Guilty Pour Homme Gift Set For Men EDP 90ml + Shower Gel 50ml + Deodorant Stick 75ml",
+          "handle": "gucci-guilty-pour-homme-gift-set-for-men-edp90ml-shower-gel-50ml-deodorant-stick-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/Gucci_Guilty_Pour_Homme_Gift_Set_For_Men_EDP_90ml_Shower_Gel_50ml_Deodorant_Stick_75ml.png?v=1796724915",
+          "price": 370,
+          "badge": "SALE"
+        },
+        {
+          "name": "Gucci The Voice of the Snake Eau de Parfum, Fragrance For Men And Women 50ml",
+          "handle": "gucci-the-voice-of-the-snake-eau-de-parfum-fragrance-for-men-and-women-50ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/of-resized-Photoroom_32f13f0a-3385-4e1a-9b22-8f5a29a0f27a.png?v=1795965895",
+          "price": 714,
+          "badge": ""
+        },
+        {
+          "name": "Gucci The Voice of the Snake Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "gucci-the-voice-of-the-snake-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/voice-resized-Photoroom_00dd3722-a111-429e-a6d6-8136e06ca2c9.png?v=1795965395",
+          "price": 895,
+          "badge": ""
+        },
+        {
+          "name": "Gucci Rosa Sublime Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "gucci-rosa-sublime-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/sub-resized-Photoroom_7950b5b3-fa06-4fb4-9eee-dfe36467da7f.png?v=1795964486",
+          "price": 975,
+          "badge": ""
+        },
+        {
+          "name": "Gucci Rosa Incandescente Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "gucci-rosa-incandescente-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/rosa-resized-Photoroom.png?v=1795964148",
+          "price": 903,
+          "badge": ""
+        },
+        {
+          "name": "Gucci Muschio Mineralis Eau de Parfum, Fragrance For Men And Women 100ml",
+          "handle": "gucci-muschio-mineralis-eau-de-parfum-fragrance-for-men-and-women-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/mus-resized-Photoroom.png?v=1795963647",
+          "price": 885,
           "badge": ""
         }
       ]
@@ -9353,6 +9353,56 @@
       ]
     },
     {
+      "name": "John Varvatos",
+      "slug": "john-varvatos",
+      "count": 26,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artisam-resized-Photoroom.png?v=1798756559",
+      "preview": [
+        {
+          "name": "John Varvatos XX Artisan Teal Gift Set For Men",
+          "handle": "john-varvatos-xx-artisan-teal-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artisam-resized-Photoroom.png?v=1798756559",
+          "price": 185,
+          "badge": ""
+        },
+        {
+          "name": "John Varvatos XX Gift Set For Men",
+          "handle": "john-varvatos-xx-gift-set-for-men",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/xxx-resized-Photoroom_e84c9995-e9b2-439c-9840-9314ce79e8db.png?v=1798756283",
+          "price": 195,
+          "badge": ""
+        },
+        {
+          "name": "John Varvatos Artisan Forest Eau de Parfum, Woody Aromatic Fragrance For Men 75ml",
+          "handle": "john-varvatos-artisan-forest-eau-de-parfum-woody-aromatic-fragrance-for-men-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artism-resized-Photoroom_8fa6de12-af50-47e2-b261-33b11ff01347.png?v=1787905587",
+          "price": 121,
+          "badge": ""
+        },
+        {
+          "name": "John Varvatos Artisan Forest Eau de Parfum, Woody Aromatic Fragrance For Men 125ml",
+          "handle": "john-varvatos-artisan-forest-eau-de-parfum-woody-aromatic-fragrance-for-men-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artism-resized-Photoroom_2b744405-48ff-48c2-ba3d-ba20b567e1e3.png?v=1787905211",
+          "price": 150,
+          "badge": ""
+        },
+        {
+          "name": "John Varvatos Xx Intense For Men EDP 75ml",
+          "handle": "john-varvatos-xx-intense-for-men-edp-75ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/z-resized-Photoroom_feb925f3-c985-4119-b4fa-d9048fdee7f1.png?v=1792532688",
+          "price": 126,
+          "badge": ""
+        },
+        {
+          "name": "John Varvatos XX Intense For Men EDP 125ml",
+          "handle": "john-varvatos-xx-intense-for-men-edp-125ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/xxxxx-resized_1_-Photoroom.png?v=1790710521",
+          "price": 195,
+          "badge": ""
+        }
+      ]
+    },
+    {
       "name": "L'Artisan",
       "slug": "lartisan",
       "count": 26,
@@ -9648,56 +9698,6 @@
           "handle": "memo-cuirs-nomades-irish-leather-eau-de-parfum-for-unisex-leather-perfume-30ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/37-resized-Photoroom.png?v=1787746170",
           "price": 325,
-          "badge": ""
-        }
-      ]
-    },
-    {
-      "name": "John Varvatos",
-      "slug": "john-varvatos",
-      "count": 24,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artism-resized-Photoroom_8fa6de12-af50-47e2-b261-33b11ff01347.png?v=1787905587",
-      "preview": [
-        {
-          "name": "John Varvatos Artisan Forest Eau de Parfum, Woody Aromatic Fragrance For Men 75ml",
-          "handle": "john-varvatos-artisan-forest-eau-de-parfum-woody-aromatic-fragrance-for-men-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artism-resized-Photoroom_8fa6de12-af50-47e2-b261-33b11ff01347.png?v=1787905587",
-          "price": 121,
-          "badge": ""
-        },
-        {
-          "name": "John Varvatos Artisan Forest Eau de Parfum, Woody Aromatic Fragrance For Men 125ml",
-          "handle": "john-varvatos-artisan-forest-eau-de-parfum-woody-aromatic-fragrance-for-men-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/artism-resized-Photoroom_2b744405-48ff-48c2-ba3d-ba20b567e1e3.png?v=1787905211",
-          "price": 150,
-          "badge": ""
-        },
-        {
-          "name": "John Varvatos Xx Intense For Men EDP 75ml",
-          "handle": "john-varvatos-xx-intense-for-men-edp-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/z-resized-Photoroom_feb925f3-c985-4119-b4fa-d9048fdee7f1.png?v=1792532688",
-          "price": 126,
-          "badge": ""
-        },
-        {
-          "name": "John Varvatos XX Intense For Men EDP 125ml",
-          "handle": "john-varvatos-xx-intense-for-men-edp-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/xxxxx-resized_1_-Photoroom.png?v=1790710521",
-          "price": 195,
-          "badge": ""
-        },
-        {
-          "name": "John Varvatos XX Artisan Teal For Men EDT 125ml",
-          "handle": "john-varvatos-xx-artisan-teal-for-men-edt-125ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/John_Varvatos_XX_Artisan_Teal_For_Men_EDT_125ml-Photoroom.png?v=1791868212",
-          "price": 163,
-          "badge": ""
-        },
-        {
-          "name": "John Varvatos XX Artisan Teal For Men EDT 75ml",
-          "handle": "john-varvatos-xx-artisan-teal-for-men-edt-75ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/719346253277_1.jpg?v=1740161789",
-          "price": 123,
           "badge": ""
         }
       ]
@@ -13853,56 +13853,6 @@
       ]
     },
     {
-      "name": "Jovan",
-      "slug": "jovan",
-      "count": 17,
-      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61Y020K0HhL.jpg?v=1761416165",
-      "preview": [
-        {
-          "name": "Jovan Musk Oil Eau De Parfum For Unisex - Floriental Perfume 59ml",
-          "handle": "jovan-musk-oil-eau-de-parfum-for-unisex-floriental-perfume-59ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61Y020K0HhL.jpg?v=1761416165",
-          "price": 55,
-          "badge": ""
-        },
-        {
-          "name": "Jovan Skin I'M In Fresh Musk Perfume For Unisex EDP 100ml",
-          "handle": "jovan-skin-im-in-fresh-musk-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61oY0GtqFuL.jpg?v=1753083874",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Jovan Make Them Talk Captivating Musk Perfume For Unisex EDP 100ml",
-          "handle": "jovan-make-them-talk-captivating-musk-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61duwVYXjsL.jpg?v=1753078790",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Jovan I Want You To Want Me Sensual Musk Perfume For Unisex EDP 100ml",
-          "handle": "jovan-i-want-you-to-want-me-sensual-musk-perfume-for-unisex-edp-100ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61cWe9hbkmL.jpg?v=1753077709",
-          "price": 40,
-          "badge": ""
-        },
-        {
-          "name": "Jovan White Musk For Women Perfume For Women Cologne Concentree 59ml",
-          "handle": "jovan-white-musk-for-women-perfume-for-women-cologne-concentree-59ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jovann-resized-Photoroom.png?v=1788128819",
-          "price": 44,
-          "badge": ""
-        },
-        {
-          "name": "Jovan Sex Appeal For Men Deo Body Spray 150 ml",
-          "handle": "jovan-sex-appeal-for-men-deo-body-spray-150-ml",
-          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/jovan_sex_appeal_for_men_m_deo_body_spray_150_ml_pt.jpg?v=1624546035",
-          "price": 13,
-          "badge": ""
-        }
-      ]
-    },
-    {
       "name": "Surrati",
       "slug": "surrati",
       "count": 17,
@@ -14398,6 +14348,56 @@
           "handle": "salvador-dali-dalia-more-perfume-for-women-edt-100ml",
           "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/SalvadorDaliDaliaMore_W_Edt100MlFr.jpg?v=1634713798",
           "price": 94,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "name": "Jovan",
+      "slug": "jovan",
+      "count": 16,
+      "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61Y020K0HhL.jpg?v=1761416165",
+      "preview": [
+        {
+          "name": "Jovan Musk Oil Eau De Parfum For Unisex - Floriental Perfume 59ml",
+          "handle": "jovan-musk-oil-eau-de-parfum-for-unisex-floriental-perfume-59ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61Y020K0HhL.jpg?v=1761416165",
+          "price": 55,
+          "badge": ""
+        },
+        {
+          "name": "Jovan Skin I'M In Fresh Musk Perfume For Unisex EDP 100ml",
+          "handle": "jovan-skin-im-in-fresh-musk-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61oY0GtqFuL.jpg?v=1753083874",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Jovan Make Them Talk Captivating Musk Perfume For Unisex EDP 100ml",
+          "handle": "jovan-make-them-talk-captivating-musk-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61duwVYXjsL.jpg?v=1753078790",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Jovan I Want You To Want Me Sensual Musk Perfume For Unisex EDP 100ml",
+          "handle": "jovan-i-want-you-to-want-me-sensual-musk-perfume-for-unisex-edp-100ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/61cWe9hbkmL.jpg?v=1753077709",
+          "price": 40,
+          "badge": ""
+        },
+        {
+          "name": "Jovan White Musk For Women Perfume For Women Cologne Concentree 59ml",
+          "handle": "jovan-white-musk-for-women-perfume-for-women-cologne-concentree-59ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/files/jovann-resized-Photoroom.png?v=1788128819",
+          "price": 44,
+          "badge": ""
+        },
+        {
+          "name": "Jovan Sex Appeal For Men Deo Body Spray 150 ml",
+          "handle": "jovan-sex-appeal-for-men-deo-body-spray-150-ml",
+          "img": "https://cdn.shopify.com/s/files/1/0573/6241/5800/products/jovan_sex_appeal_for_men_m_deo_body_spray_150_ml_pt.jpg?v=1624546035",
+          "price": 13,
           "badge": ""
         }
       ]
